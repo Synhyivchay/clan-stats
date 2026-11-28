@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 678609,
-  "raids": 7,
-  "attacks": 169,
-  "districts": 62,
+  "loot": 695895,
+  "raids": 8,
+  "attacks": 175,
+  "districts": 63,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -171,6 +171,13 @@
     "a": 6,
     "lim": 6,
     "loot": 17653
+   },
+   {
+    "tag": "#YC9G9Y0YQ",
+    "name": "чёрт",
+    "a": 6,
+    "lim": 6,
+    "loot": 17286
    },
    {
     "tag": "#YJ9UPVQ2G",
