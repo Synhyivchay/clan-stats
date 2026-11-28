@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 532562,
-  "raids": 6,
-  "attacks": 132,
-  "districts": 49,
+  "loot": 613104,
+  "raids": 7,
+  "attacks": 155,
+  "districts": 56,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -45,6 +45,13 @@
     "a": 6,
     "lim": 6,
     "loot": 30110
+   },
+   {
+    "tag": "#VV02PYVV",
+    "name": "Patrik",
+    "a": 6,
+    "lim": 6,
+    "loot": 28691
    },
    {
     "tag": "#GVYYYUG29",
@@ -103,6 +110,13 @@
     "loot": 21522
    },
    {
+    "tag": "#GC0V2V2Y0",
+    "name": "sgrassi",
+    "a": 6,
+    "lim": 6,
+    "loot": 20982
+   },
+   {
     "tag": "#2P0JQ09CY",
     "name": "grootich",
     "a": 6,
@@ -122,6 +136,13 @@
     "a": 6,
     "lim": 6,
     "loot": 19031
+   },
+   {
+    "tag": "#G88ULYV9Y",
+    "name": "дмитрий",
+    "a": 6,
+    "lim": 6,
+    "loot": 18592
    },
    {
     "tag": "#QG29GRYJR",
@@ -145,6 +166,13 @@
     "loot": 16858
    },
    {
+    "tag": "#YUUQCGL2J",
+    "name": "SanixX",
+    "a": 6,
+    "lim": 6,
+    "loot": 16305
+   },
+   {
     "tag": "#GUPY0JL0C",
     "name": "салфетка",
     "a": 6,
@@ -159,18 +187,18 @@
     "loot": 13992
    },
    {
-    "tag": "#GC0V2V2Y0",
-    "name": "sgrassi",
-    "a": 3,
-    "lim": 6,
-    "loot": 11678
-   },
-   {
     "tag": "#GRULLYL0L",
     "name": "alijon",
     "a": 3,
     "lim": 5,
     "loot": 8555
+   },
+   {
+    "tag": "#LVVCQ82L0",
+    "name": "uchiha_obito",
+    "a": 2,
+    "lim": 6,
+    "loot": 7650
    },
    {
     "tag": "#GLCVPCCQ2",

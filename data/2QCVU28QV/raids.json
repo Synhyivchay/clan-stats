@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 396503,
-  "raids": 4,
-  "attacks": 104,
-  "districts": 34,
+  "loot": 429425,
+  "raids": 5,
+  "attacks": 113,
+  "districts": 36,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -75,6 +75,13 @@
     "loot": 22597
    },
    {
+    "tag": "#22L9YGQ2U",
+    "name": "slory",
+    "a": 4,
+    "lim": 6,
+    "loot": 21846
+   },
+   {
     "tag": "#8LCP8GR2L",
     "name": "Leon",
     "a": 6,
@@ -101,6 +108,13 @@
     "a": 6,
     "lim": 6,
     "loot": 20473
+   },
+   {
+    "tag": "#YQLLCGP0",
+    "name": "Lennart",
+    "a": 6,
+    "lim": 6,
+    "loot": 18892
    },
    {
     "tag": "#P9C8Q9RCR",
@@ -131,11 +145,11 @@
     "loot": 16274
    },
    {
-    "tag": "#22L9YGQ2U",
-    "name": "slory",
-    "a": 2,
+    "tag": "#2RJ9YL8Y0",
+    "name": "ThomasCzika",
+    "a": 1,
     "lim": 6,
-    "loot": 11546
+    "loot": 3730
    }
   ]
  },
