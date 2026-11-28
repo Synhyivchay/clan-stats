@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 5,
-   "pct": 6.03,
-   "attacks": 2
+   "stars": 10,
+   "pct": 11.83,
+   "attacks": 4
   },
   "them": {
    "tag": "#92QUCULV",
    "name": "KryptoniteKrewe",
    "badge": "https://api-assets.clashofclans.com/badges/200/kKmZJRgMN5VrO1fUXLYvaxdSjMWknoEKcvuXJxfBHH4.png",
    "level": 29,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 3,
+   "pct": 3.33,
+   "attacks": 1
   },
   "members": [
    {
@@ -235,7 +235,30 @@
     "name": "Ｍ Λ Ｘ",
     "th": 19,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#CUGV892C",
+      "dn": "DJ",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 4,
+      "n": 3,
+      "dur": 140
+     },
+     {
+      "d": "#YUC9Y080R",
+      "dn": "Aeternion",
+      "dpos": 9,
+      "dth": 19,
+      "s": 2,
+      "p": 74,
+      "o": 5,
+      "n": 2,
+      "dur": 173
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -261,9 +284,9 @@
     "pos": 18,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -411,7 +434,7 @@
     }
    }
   ],
-  "snap": "2026-11-28T22:25:07Z"
+  "snap": "2026-11-28T22:45:36Z"
  },
  {
   "id": "war_20261125T215151Z_2P8LYQJL9",
