@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 666900,
+  "loot": 669835,
   "raids": 7,
-  "attacks": 166,
+  "attacks": 167,
   "districts": 61,
   "offReward": 0,
   "defReward": 0,
@@ -220,6 +220,13 @@
     "a": 1,
     "lim": 5,
     "loot": 5730
+   },
+   {
+    "tag": "#LCRPUCU2V",
+    "name": "Хранитель",
+    "a": 1,
+    "lim": 5,
+    "loot": 2935
    }
   ]
  },
