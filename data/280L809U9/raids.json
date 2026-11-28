@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 520400,
+  "loot": 532562,
   "raids": 6,
-  "attacks": 128,
-  "districts": 48,
+  "attacks": 132,
+  "districts": 49,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -145,6 +145,13 @@
     "loot": 16858
    },
    {
+    "tag": "#GUPY0JL0C",
+    "name": "салфетка",
+    "a": 6,
+    "lim": 6,
+    "loot": 16060
+   },
+   {
     "tag": "#GUPG2L9RL",
     "name": "Х҉А҉О҉С҉",
     "a": 6,
@@ -178,13 +185,6 @@
     "a": 1,
     "lim": 5,
     "loot": 5730
-   },
-   {
-    "tag": "#GUPY0JL0C",
-    "name": "салфетка",
-    "a": 2,
-    "lim": 6,
-    "loot": 3898
    }
   ]
  },
