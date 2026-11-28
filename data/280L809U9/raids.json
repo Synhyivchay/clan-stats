@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 613104,
+  "loot": 625113,
   "raids": 7,
-  "attacks": 155,
-  "districts": 56,
+  "attacks": 158,
+  "districts": 57,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -185,6 +185,13 @@
     "a": 6,
     "lim": 6,
     "loot": 13992
+   },
+   {
+    "tag": "#GLL20U2Q9",
+    "name": "ㅤㅤㅤㅤ",
+    "a": 3,
+    "lim": 6,
+    "loot": 12009
    },
    {
     "tag": "#GRULLYL0L",
