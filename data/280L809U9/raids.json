@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 641548,
+  "loot": 645328,
   "raids": 7,
-  "attacks": 161,
+  "attacks": 162,
   "districts": 58,
   "offReward": 0,
   "defReward": 0,
@@ -194,6 +194,13 @@
     "loot": 13992
    },
    {
+    "tag": "#GLCVPCCQ2",
+    "name": "Ragnar",
+    "a": 3,
+    "lim": 6,
+    "loot": 11388
+   },
+   {
     "tag": "#GRULLYL0L",
     "name": "alijon",
     "a": 3,
@@ -206,13 +213,6 @@
     "a": 2,
     "lim": 6,
     "loot": 7650
-   },
-   {
-    "tag": "#GLCVPCCQ2",
-    "name": "Ragnar",
-    "a": 2,
-    "lim": 6,
-    "loot": 7608
    },
    {
     "tag": "#LGRVJULJJ",
