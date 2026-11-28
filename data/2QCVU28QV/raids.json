@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 488221,
+  "loot": 493459,
   "raids": 5,
-  "attacks": 125,
-  "districts": 39,
+  "attacks": 126,
+  "districts": 40,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -152,18 +152,18 @@
     "loot": 16274
    },
    {
+    "tag": "#RLGUULPP",
+    "name": "Ampletrex",
+    "a": 3,
+    "lim": 6,
+    "loot": 11658
+   },
+   {
     "tag": "#LG8YC2Y92",
     "name": "Kingdingeling",
     "a": 2,
     "lim": 6,
     "loot": 10265
-   },
-   {
-    "tag": "#RLGUULPP",
-    "name": "Ampletrex",
-    "a": 2,
-    "lim": 5,
-    "loot": 6420
    },
    {
     "tag": "#2RJ9YL8Y0",
