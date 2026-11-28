@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 5,
+   "pct": 6.03,
+   "attacks": 2
   },
   "them": {
    "tag": "#92QUCULV",
@@ -152,7 +152,30 @@
     "name": "Bigmac's sohn",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#288R9RVY",
+      "dn": "Julian",
+      "dpos": 2,
+      "dth": 19,
+      "s": 2,
+      "p": 81,
+      "o": 1,
+      "n": 2,
+      "dur": 138
+     },
+     {
+      "d": "#92CRGGL8G",
+      "dn": "J₳Ӿ",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 2,
+      "n": 3,
+      "dur": 92
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -388,7 +411,7 @@
     }
    }
   ],
-  "snap": "2026-11-28T21:55:07Z"
+  "snap": "2026-11-28T22:05:07Z"
  },
  {
   "id": "war_20261125T215151Z_2P8LYQJL9",
