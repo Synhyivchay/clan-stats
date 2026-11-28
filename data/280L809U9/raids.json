@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 516502,
+  "loot": 520400,
   "raids": 6,
-  "attacks": 126,
-  "districts": 47,
+  "attacks": 128,
+  "districts": 48,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -178,6 +178,13 @@
     "a": 1,
     "lim": 5,
     "loot": 5730
+   },
+   {
+    "tag": "#GUPY0JL0C",
+    "name": "салфетка",
+    "a": 2,
+    "lim": 6,
+    "loot": 3898
    }
   ]
  },
