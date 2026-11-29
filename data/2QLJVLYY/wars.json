@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 30,
-   "pct": 43.96,
-   "attacks": 13
+   "stars": 33,
+   "pct": 47.96,
+   "attacks": 14
   },
   "them": {
    "tag": "#2QRQ820YV",
@@ -435,7 +435,19 @@
     "name": "Alinyaa",
     "th": 14,
     "pos": 24,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QPQ99QVGU",
+      "dn": "冬楓",
+      "dpos": 23,
+      "dth": 14,
+      "s": 3,
+      "p": 100,
+      "o": 19,
+      "n": 3,
+      "dur": 78
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -478,7 +490,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T16:53:38Z"
+  "snap": "2026-11-29T17:03:38Z"
  },
  {
   "id": "war_20261125T203120Z_YYQRUV0P",
