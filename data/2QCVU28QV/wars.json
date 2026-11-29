@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 28,
-   "pct": 34.43,
-   "attacks": 12
+   "stars": 31,
+   "pct": 37.77,
+   "attacks": 13
   },
   "them": {
    "tag": "#92QUCULV",
@@ -198,7 +198,19 @@
     "name": "@Michi@",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LYVQGVUQ0",
+      "dn": "rey",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 42,
+      "n": 3,
+      "dur": 112
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -527,7 +539,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T09:25:46Z"
+  "snap": "2026-11-29T09:30:46Z"
  },
  {
   "id": "war_20261125T215151Z_2P8LYQJL9",
