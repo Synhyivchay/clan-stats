@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 680674,
+  "loot": 685664,
   "raids": 8,
-  "attacks": 172,
-  "districts": 57,
+  "attacks": 173,
+  "districts": 58,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -17,6 +17,13 @@
     "a": 6,
     "lim": 6,
     "loot": 32746
+   },
+   {
+    "tag": "#PJP0008CV",
+    "name": "AnoNymous",
+    "a": 6,
+    "lim": 6,
+    "loot": 31712
    },
    {
     "tag": "#YL0QYGP0V",
@@ -45,13 +52,6 @@
     "a": 6,
     "lim": 6,
     "loot": 27589
-   },
-   {
-    "tag": "#PJP0008CV",
-    "name": "AnoNymous",
-    "a": 5,
-    "lim": 6,
-    "loot": 26722
    },
    {
     "tag": "#LRV88C0RQ",
