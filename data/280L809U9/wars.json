@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 24,
-   "pct": 42.95,
-   "attacks": 9
+   "stars": 26,
+   "pct": 45.95,
+   "attacks": 10
   },
   "them": {
    "tag": "#9J0PL2VV",
@@ -364,7 +364,19 @@
     "name": "Champ",
     "th": 12,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GLR0CLPVC",
+      "dn": "Kapit4n",
+      "dpos": 19,
+      "dth": 12,
+      "s": 2,
+      "p": 60,
+      "o": 14,
+      "n": 2,
+      "dur": 99
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -372,7 +384,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T17:28:38Z"
+  "snap": "2026-11-29T17:38:38Z"
  },
  {
   "id": "war_20261125T203445Z_2GV0VLL2J",
