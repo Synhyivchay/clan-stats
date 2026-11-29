@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 42,
-   "pct": 59.96,
-   "attacks": 17
+   "stars": 48,
+   "pct": 67.96,
+   "attacks": 19
   },
   "them": {
    "tag": "#2QRQ820YV",
@@ -68,7 +68,19 @@
     "name": "■◇LEGENDARNIY◇■",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QG9VUL28",
+      "dn": "おれさま",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 26,
+      "n": 3,
+      "dur": 101
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -174,7 +186,19 @@
     "name": "Super Men",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#20RVPV22P",
+      "dn": "Mercury",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 27,
+      "n": 3,
+      "dur": 87
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -525,7 +549,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T17:43:38Z"
+  "snap": "2026-11-29T17:48:38Z"
  },
  {
   "id": "war_20261125T203120Z_YYQRUV0P",
