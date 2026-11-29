@@ -2,7 +2,7 @@
  {
   "id": "war_20261128T153540Z_2QRQ820YV",
   "type": "war",
-  "state": "preparation",
+  "state": "inWar",
   "prep": "2026-11-28T15:35:40Z",
   "start": "2026-11-29T14:35:40Z",
   "end": "2026-11-30T14:35:40Z",
@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 3,
+   "pct": 4.0,
+   "attacks": 1
   },
   "them": {
    "tag": "#2QRQ820YV",
@@ -320,7 +320,19 @@
     "name": "ТЕЛЕПУЗИК",
     "th": 13,
     "pos": 25,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QG2QVJ892",
+      "dn": "ネルチ(*･ω･)",
+      "dpos": 25,
+      "dth": 12,
+      "s": 3,
+      "p": 100,
+      "o": 1,
+      "n": 3,
+      "dur": 39
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -328,7 +340,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T14:28:38Z"
+  "snap": "2026-11-29T14:38:38Z"
  },
  {
   "id": "war_20261125T203120Z_YYQRUV0P",
