@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 762792,
+  "loot": 765682,
   "raids": 9,
-  "attacks": 192,
+  "attacks": 193,
   "districts": 69,
   "offReward": 0,
   "defReward": 0,
@@ -103,6 +103,13 @@
     "loot": 24574
    },
    {
+    "tag": "#82QQ2QY0V",
+    "name": "Дракс",
+    "a": 6,
+    "lim": 6,
+    "loot": 24541
+   },
+   {
     "tag": "#9LLUUULPG",
     "name": "F.A.N.T.O.M",
     "a": 6,
@@ -129,13 +136,6 @@
     "a": 6,
     "lim": 6,
     "loot": 22167
-   },
-   {
-    "tag": "#82QQ2QY0V",
-    "name": "Дракс",
-    "a": 5,
-    "lim": 6,
-    "loot": 21651
    },
    {
     "tag": "#PLGRC9Q0V",
