@@ -22,9 +22,9 @@
    "name": "❦Princess neo❦",
    "badge": "https://api-assets.clashofclans.com/badges/200/Mxl3SUvW9lEzZVBUjc6fRz3Gn7Wen02tOYiQCptq0b8.png",
    "level": 16,
-   "stars": 21,
-   "pct": 28.0,
-   "attacks": 7
+   "stars": 22,
+   "pct": 31.52,
+   "attacks": 8
   },
   "members": [
    {
@@ -58,9 +58,9 @@
     "pos": 3,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 88
     }
    },
    {
@@ -502,7 +502,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T17:23:38Z"
+  "snap": "2026-11-29T17:28:38Z"
  },
  {
   "id": "war_20261125T203120Z_YYQRUV0P",
