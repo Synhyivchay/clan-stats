@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 34,
-   "pct": 41.1,
-   "attacks": 14
+   "stars": 72,
+   "pct": 85.67,
+   "attacks": 29
   },
   "them": {
    "tag": "#92QUCULV",
    "name": "KryptoniteKrewe",
    "badge": "https://api-assets.clashofclans.com/badges/200/kKmZJRgMN5VrO1fUXLYvaxdSjMWknoEKcvuXJxfBHH4.png",
    "level": 29,
-   "stars": 72,
-   "pct": 85.5,
-   "attacks": 29
+   "stars": 79,
+   "pct": 95.7,
+   "attacks": 38
   },
   "members": [
    {
@@ -115,7 +115,30 @@
     "name": "Marc",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QULV28GUR",
+      "dn": "❀.*:.☆ㄒᗪ☆.:*.❀",
+      "dpos": 18,
+      "dth": 19,
+      "s": 2,
+      "p": 86,
+      "o": 60,
+      "n": 2,
+      "dur": 180
+     },
+     {
+      "d": "#9GG0QLGLU",
+      "dn": "Legendry Khan",
+      "dpos": 21,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 61,
+      "n": 3,
+      "dur": 150
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -268,7 +291,30 @@
     "name": "Lennart",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8ULUQQ800",
+      "dn": "Samiul",
+      "dpos": 15,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 58,
+      "n": 3,
+      "dur": 101
+     },
+     {
+      "d": "#L002J2JQR",
+      "dn": "Tzar Rob",
+      "dpos": 16,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 59,
+      "n": 3,
+      "dur": 124
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -282,9 +328,9 @@
     "pos": 13,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 98
     }
    },
    {
@@ -341,7 +387,7 @@
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 1,
      "p": 92
     }
@@ -401,9 +447,9 @@
     "pos": 20,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -411,11 +457,34 @@
     "name": "LokiPhil",
     "th": 19,
     "pos": 21,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PRL0LPL",
+      "dn": "Seigel",
+      "dpos": 19,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 51,
+      "n": 3,
+      "dur": 138
+     },
+     {
+      "d": "#C8808LJY",
+      "dn": "Anh Hiến",
+      "dpos": 20,
+      "dth": 19,
+      "s": 2,
+      "p": 85,
+      "o": 52,
+      "n": 2,
+      "dur": 164
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 92
     }
    },
    {
@@ -447,11 +516,34 @@
     "name": "受理freestyle",
     "th": 19,
     "pos": 24,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#P2R0CJU0",
+      "dn": "Free",
+      "dpos": 6,
+      "dth": 19,
+      "s": 2,
+      "p": 94,
+      "o": 47,
+      "n": 2,
+      "dur": 171
+     },
+     {
+      "d": "#2GLQ809YJ",
+      "dn": "BOT_TF⚡",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 49,
+      "n": 1,
+      "dur": 152
+     }
+    ],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 84
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -459,7 +551,30 @@
     "name": "Monkey D. Lorik",
     "th": 19,
     "pos": 25,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#22YY8RGL9",
+      "dn": "VenomG",
+      "dpos": 25,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 44,
+      "n": 3,
+      "dur": 102
+     },
+     {
+      "d": "#QL8J22V0Q",
+      "dn": "Apophis",
+      "dpos": 26,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 45,
+      "n": 3,
+      "dur": 136
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -471,7 +586,30 @@
     "name": "Bassko",
     "th": 19,
     "pos": 26,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G22JUUU9Y",
+      "dn": "Anh Steppa",
+      "dpos": 23,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 53,
+      "n": 3,
+      "dur": 146
+     },
+     {
+      "d": "#90LUJC0CG",
+      "dn": "Ari’s Mikey",
+      "dpos": 22,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 54,
+      "n": 3,
+      "dur": 136
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -508,7 +646,7 @@
      }
     ],
     "def": {
-     "n": 1,
+     "n": 4,
      "s": 2,
      "p": 99
     }
@@ -518,7 +656,30 @@
     "name": "Hornbär",
     "th": 19,
     "pos": 28,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#98PCJRUGP",
+      "dn": "DBZ4Life",
+      "dpos": 28,
+      "dth": 19,
+      "s": 2,
+      "p": 73,
+      "o": 62,
+      "n": 2,
+      "dur": 180
+     },
+     {
+      "d": "#PVCY99928",
+      "dn": "Rocco 2.0",
+      "dpos": 27,
+      "dth": 19,
+      "s": 2,
+      "p": 95,
+      "o": 64,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -542,7 +703,19 @@
     "name": "Shaun Ryan",
     "th": 19,
     "pos": 30,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8RCQCLGVC",
+      "dn": "Emperor",
+      "dpos": 29,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 55,
+      "n": 3,
+      "dur": 160
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -550,7 +723,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T09:55:46Z"
+  "snap": "2026-11-29T13:18:38Z"
  },
  {
   "id": "war_20261125T215151Z_2P8LYQJL9",

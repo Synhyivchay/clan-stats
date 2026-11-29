@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 717031,
-  "raids": 8,
-  "attacks": 181,
-  "districts": 64,
+  "loot": 741141,
+  "raids": 9,
+  "attacks": 187,
+  "districts": 67,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -108,6 +108,13 @@
     "a": 6,
     "lim": 6,
     "loot": 24484
+   },
+   {
+    "tag": "#GQLRPL8Q0",
+    "name": "Jamshid",
+    "a": 6,
+    "lim": 6,
+    "loot": 24110
    },
    {
     "tag": "#2Q8JLJGCJ",

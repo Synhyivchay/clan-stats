@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 511698,
-  "raids": 5,
-  "attacks": 132,
-  "districts": 44,
+  "loot": 547920,
+  "raids": 6,
+  "attacks": 141,
+  "districts": 47,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -68,6 +68,13 @@
     "loot": 24334
    },
    {
+    "tag": "#2CCJVQ08V",
+    "name": "Shaun Ryan",
+    "a": 6,
+    "lim": 6,
+    "loot": 24208
+   },
+   {
     "tag": "#CCLJJJ80",
     "name": "受理freestyle",
     "a": 6,
@@ -87,6 +94,13 @@
     "a": 6,
     "lim": 6,
     "loot": 22597
+   },
+   {
+    "tag": "#LG8YC2Y92",
+    "name": "Kingdingeling",
+    "a": 5,
+    "lim": 6,
+    "loot": 22279
    },
    {
     "tag": "#8LCP8GR2L",
@@ -164,13 +178,6 @@
     "a": 3,
     "lim": 6,
     "loot": 11658
-   },
-   {
-    "tag": "#LG8YC2Y92",
-    "name": "Kingdingeling",
-    "a": 2,
-    "lim": 6,
-    "loot": 10265
    },
    {
     "tag": "#2RJ9YL8Y0",

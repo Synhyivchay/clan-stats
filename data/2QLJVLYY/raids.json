@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 561225,
+  "loot": 586110,
   "raids": 7,
-  "attacks": 145,
-  "districts": 51,
+  "attacks": 151,
+  "districts": 53,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -73,6 +73,13 @@
     "a": 6,
     "lim": 6,
     "loot": 24977
+   },
+   {
+    "tag": "#YRVR292UG",
+    "name": "Адик",
+    "a": 6,
+    "lim": 6,
+    "loot": 24885
    },
    {
     "tag": "#2LCGCPR80",
