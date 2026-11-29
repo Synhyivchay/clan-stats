@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 39,
-   "pct": 55.96,
-   "attacks": 16
+   "stars": 42,
+   "pct": 59.96,
+   "attacks": 17
   },
   "them": {
    "tag": "#2QRQ820YV",
@@ -115,6 +115,17 @@
       "o": 24,
       "n": 3,
       "dur": 87
+     },
+     {
+      "d": "#9VV0Y8C9G",
+      "dn": "孫悟空",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 25,
+      "n": 3,
+      "dur": 102
      }
     ],
     "def": {
@@ -514,7 +525,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T17:38:38Z"
+  "snap": "2026-11-29T17:43:38Z"
  },
  {
   "id": "war_20261125T203120Z_YYQRUV0P",
