@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 830979,
-  "raids": 10,
-  "attacks": 207,
-  "districts": 71,
+  "loot": 843467,
+  "raids": 11,
+  "attacks": 211,
+  "districts": 72,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -215,6 +215,13 @@
     "loot": 18892
    },
    {
+    "tag": "#QUVCCUY9J",
+    "name": "RudiV4",
+    "a": 6,
+    "lim": 6,
+    "loot": 18798
+   },
+   {
     "tag": "#P9C8Q9RCR",
     "name": "Hattrickser",
     "a": 6,
@@ -255,13 +262,6 @@
     "a": 2,
     "lim": 6,
     "loot": 7669
-   },
-   {
-    "tag": "#QUVCCUY9J",
-    "name": "RudiV4",
-    "a": 2,
-    "lim": 5,
-    "loot": 6310
    }
   ]
  },
