@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 593750,
-  "raids": 7,
-  "attacks": 153,
-  "districts": 53,
+  "loot": 599881,
+  "raids": 8,
+  "attacks": 155,
+  "districts": 54,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -80,6 +80,13 @@
     "a": 6,
     "lim": 6,
     "loot": 24885
+   },
+   {
+    "tag": "#GRLLYQQLV",
+    "name": "WOLF",
+    "a": 6,
+    "lim": 6,
+    "loot": 24054
    },
    {
     "tag": "#2LCGCPR80",
@@ -157,13 +164,6 @@
     "a": 6,
     "lim": 6,
     "loot": 18032
-   },
-   {
-    "tag": "#GRLLYQQLV",
-    "name": "WOLF",
-    "a": 4,
-    "lim": 6,
-    "loot": 17923
    },
    {
     "tag": "#G0PL9VUP2",

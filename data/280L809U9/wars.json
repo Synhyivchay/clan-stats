@@ -22,9 +22,9 @@
    "name": "pasodeblasclan",
    "badge": "https://api-assets.clashofclans.com/badges/200/bUm_c9G416NQf2gCKqLf6qotSYK2RwTKe92DGtpG9L8.png",
    "level": 30,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 2,
+   "pct": 4.8,
+   "attacks": 1
   },
   "members": [
    {
@@ -118,9 +118,9 @@
     "pos": 8,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 96
     }
    },
    {
@@ -314,7 +314,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T15:38:38Z"
+  "snap": "2026-11-29T15:43:38Z"
  },
  {
   "id": "war_20261125T203445Z_2GV0VLL2J",
