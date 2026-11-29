@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 13,
-   "pct": 18.72,
-   "attacks": 5
+   "stars": 21,
+   "pct": 30.68,
+   "attacks": 8
   },
   "them": {
    "tag": "#2QRQ820YV",
@@ -272,7 +272,30 @@
     "name": "алексей3",
     "th": 17,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GLVVQ02GL",
+      "dn": "月神妃莹",
+      "dpos": 19,
+      "dth": 18,
+      "s": 2,
+      "p": 99,
+      "o": 11,
+      "n": 2,
+      "dur": 180
+     },
+     {
+      "d": "#QUL2VLQLY",
+      "dn": "サン",
+      "dpos": 21,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 12,
+      "n": 3,
+      "dur": 83
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -332,7 +355,19 @@
     "name": "Денис",
     "th": 14,
     "pos": 23,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8UC2R9PUY",
+      "dn": "謝謝",
+      "dpos": 22,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 10,
+      "n": 3,
+      "dur": 104
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -387,7 +422,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T15:18:38Z"
+  "snap": "2026-11-29T15:23:38Z"
  },
  {
   "id": "war_20261125T203120Z_YYQRUV0P",
