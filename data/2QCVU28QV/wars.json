@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 78,
-   "pct": 92.77,
-   "attacks": 34
+   "stars": 81,
+   "pct": 96.1,
+   "attacks": 35
   },
   "them": {
    "tag": "#92QUCULV",
@@ -466,6 +466,17 @@
       "o": 34,
       "n": 3,
       "dur": 124
+     },
+     {
+      "d": "#8CUJ8J9GQ",
+      "dn": "DamdaarMohit YT",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 75,
+      "n": 3,
+      "dur": 176
      }
     ],
     "def": {
@@ -780,7 +791,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T16:13:38Z"
+  "snap": "2026-11-29T16:18:38Z"
  },
  {
   "id": "war_20261125T215151Z_2P8LYQJL9",
