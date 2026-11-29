@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 467923,
+  "loot": 476485,
   "raids": 6,
-  "attacks": 121,
-  "districts": 42,
+  "attacks": 123,
+  "districts": 43,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -157,6 +157,13 @@
     "a": 2,
     "lim": 6,
     "loot": 10283
+   },
+   {
+    "tag": "#P0GUJ290P",
+    "name": "алексей3",
+    "a": 2,
+    "lim": 6,
+    "loot": 8562
    }
   ]
  },
