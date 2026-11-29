@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 588610,
+  "loot": 593750,
   "raids": 7,
-  "attacks": 152,
+  "attacks": 153,
   "districts": 53,
   "offReward": 0,
   "defReward": 0,
@@ -159,6 +159,13 @@
     "loot": 18032
    },
    {
+    "tag": "#GRLLYQQLV",
+    "name": "WOLF",
+    "a": 4,
+    "lim": 6,
+    "loot": 17923
+   },
+   {
     "tag": "#G0PL9VUP2",
     "name": "Vladislav",
     "a": 5,
@@ -185,13 +192,6 @@
     "a": 6,
     "lim": 6,
     "loot": 14318
-   },
-   {
-    "tag": "#GRLLYQQLV",
-    "name": "WOLF",
-    "a": 3,
-    "lim": 6,
-    "loot": 12783
    }
   ]
  },
