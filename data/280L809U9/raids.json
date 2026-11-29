@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 704230,
+  "loot": 712186,
   "raids": 8,
-  "attacks": 177,
-  "districts": 63,
+  "attacks": 180,
+  "districts": 64,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -201,6 +201,13 @@
     "loot": 16060
    },
    {
+    "tag": "#LVVCQ82L0",
+    "name": "uchiha_obito",
+    "a": 5,
+    "lim": 6,
+    "loot": 15606
+   },
+   {
     "tag": "#LGRVJULJJ",
     "name": "DimagFM",
     "a": 3,
@@ -220,13 +227,6 @@
     "a": 3,
     "lim": 5,
     "loot": 8555
-   },
-   {
-    "tag": "#LVVCQ82L0",
-    "name": "uchiha_obito",
-    "a": 2,
-    "lim": 6,
-    "loot": 7650
    },
    {
     "tag": "#LCRPUCU2V",
