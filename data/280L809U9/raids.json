@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 712186,
+  "loot": 717031,
   "raids": 8,
-  "attacks": 180,
+  "attacks": 181,
   "districts": 64,
   "offReward": 0,
   "defReward": 0,
@@ -152,6 +152,13 @@
     "loot": 20463
    },
    {
+    "tag": "#LVVCQ82L0",
+    "name": "uchiha_obito",
+    "a": 6,
+    "lim": 6,
+    "loot": 20451
+   },
+   {
     "tag": "#9LQ2YUVUY",
     "name": "рома",
     "a": 6,
@@ -199,13 +206,6 @@
     "a": 6,
     "lim": 6,
     "loot": 16060
-   },
-   {
-    "tag": "#LVVCQ82L0",
-    "name": "uchiha_obito",
-    "a": 5,
-    "lim": 6,
-    "loot": 15606
    },
    {
     "tag": "#LGRVJULJJ",
