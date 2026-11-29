@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 69,
-   "pct": 94.64,
-   "attacks": 30
+   "stars": 71,
+   "pct": 97.04,
+   "attacks": 31
   },
   "them": {
    "tag": "#2QRQ820YV",
@@ -561,7 +561,19 @@
     "name": "о000оо00",
     "th": 16,
     "pos": 21,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q0VL9UJ9G",
+      "dn": "ボールパイソン2",
+      "dpos": 16,
+      "dth": 19,
+      "s": 2,
+      "p": 60,
+      "o": 44,
+      "n": 2,
+      "dur": 130
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -675,7 +687,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T23:03:29Z"
+  "snap": "2026-11-29T23:08:29Z"
  },
  {
   "id": "war_20261125T203120Z_YYQRUV0P",
