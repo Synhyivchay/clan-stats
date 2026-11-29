@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 72,
-   "pct": 85.67,
-   "attacks": 29
+   "stars": 75,
+   "pct": 89.0,
+   "attacks": 30
   },
   "them": {
    "tag": "#92QUCULV",
@@ -409,7 +409,19 @@
     "name": "Gzuzvonnazareth",
     "th": 19,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#208P0Q2LU",
+      "dn": "Tiny Binky",
+      "dpos": 24,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 68,
+      "n": 3,
+      "dur": 143
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -723,7 +735,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T13:48:38Z"
+  "snap": "2026-11-29T13:53:38Z"
  },
  {
   "id": "war_20261125T215151Z_2P8LYQJL9",
