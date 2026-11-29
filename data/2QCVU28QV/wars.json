@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 83,
-   "pct": 97.23,
-   "attacks": 37
+   "stars": 84,
+   "pct": 97.73,
+   "attacks": 39
   },
   "them": {
    "tag": "#92QUCULV",
@@ -173,7 +173,19 @@
     "name": "Kingdingeling",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#P2R0CJU0",
+      "dn": "Free",
+      "dpos": 6,
+      "dth": 19,
+      "s": 2,
+      "p": 75,
+      "o": 84,
+      "n": 0,
+      "dur": 112
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -524,6 +536,17 @@
       "o": 72,
       "n": 2,
       "dur": 176
+     },
+     {
+      "d": "#88QLVVUV",
+      "dn": "Unknown",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 85,
+      "n": 1,
+      "dur": 80
      }
     ],
     "def": {
@@ -814,7 +837,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T17:48:38Z"
+  "snap": "2026-11-29T17:53:38Z"
  },
  {
   "id": "war_20261125T215151Z_2P8LYQJL9",
