@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 41,
-   "pct": 70.95,
-   "attacks": 15
+   "stars": 46,
+   "pct": 80.0,
+   "attacks": 17
   },
   "them": {
    "tag": "#9J0PL2VV",
@@ -221,7 +221,30 @@
     "name": "grootich",
     "th": 16,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#29Y82JPPQ",
+      "dn": "sean$shai",
+      "dpos": 10,
+      "dth": 17,
+      "s": 2,
+      "p": 81,
+      "o": 20,
+      "n": 2,
+      "dur": 124
+     },
+     {
+      "d": "#PGRG2CUC",
+      "dn": "Topher",
+      "dpos": 17,
+      "dth": 13,
+      "s": 3,
+      "p": 100,
+      "o": 21,
+      "n": 3,
+      "dur": 80
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -442,7 +465,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T22:23:29Z"
+  "snap": "2026-11-29T22:33:29Z"
  },
  {
   "id": "war_20261125T203445Z_2GV0VLL2J",
