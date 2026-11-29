@@ -13,18 +13,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 10,
-   "pct": 18.9,
-   "attacks": 4
+   "stars": 21,
+   "pct": 37.95,
+   "attacks": 8
   },
   "them": {
    "tag": "#9J0PL2VV",
    "name": "pasodeblasclan",
    "badge": "https://api-assets.clashofclans.com/badges/200/bUm_c9G416NQf2gCKqLf6qotSYK2RwTKe92DGtpG9L8.png",
    "level": 30,
-   "stars": 5,
-   "pct": 9.8,
-   "attacks": 2
+   "stars": 11,
+   "pct": 19.8,
+   "attacks": 4
   },
   "members": [
    {
@@ -32,7 +32,30 @@
     "name": "Ragnar",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#VYJLQRQP",
+      "dn": "Silent Child",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 81,
+      "o": 8,
+      "n": 2,
+      "dur": 98
+     },
+     {
+      "d": "#2PU2LVQ8J",
+      "dn": "GreyStoke",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 12,
+      "n": 3,
+      "dur": 87
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -116,7 +139,30 @@
     "name": "ed_sans_123",
     "th": 17,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L8GURLQGP",
+      "dn": "Andrew",
+      "dpos": 9,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 9,
+      "n": 3,
+      "dur": 168
+     },
+     {
+      "d": "#2Q8JJRRY2",
+      "dn": "racks",
+      "dpos": 6,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 11,
+      "n": 3,
+      "dur": 106
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -165,9 +211,9 @@
     "pos": 10,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -189,9 +235,9 @@
     "pos": 12,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -314,7 +360,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T16:03:38Z"
+  "snap": "2026-11-29T16:08:38Z"
  },
  {
   "id": "war_20261125T203445Z_2GV0VLL2J",
