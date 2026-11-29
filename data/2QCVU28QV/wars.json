@@ -22,9 +22,9 @@
    "name": "KryptoniteKrewe",
    "badge": "https://api-assets.clashofclans.com/badges/200/kKmZJRgMN5VrO1fUXLYvaxdSjMWknoEKcvuXJxfBHH4.png",
    "level": 29,
-   "stars": 89,
-   "pct": 99.97,
-   "attacks": 50
+   "stars": 90,
+   "pct": 100.0,
+   "attacks": 52
   },
   "members": [
    {
@@ -526,7 +526,7 @@
      }
     ],
     "def": {
-     "n": 2,
+     "n": 3,
      "s": 3,
      "p": 100
     }
@@ -783,9 +783,9 @@
      }
     ],
     "def": {
-     "n": 7,
-     "s": 2,
-     "p": 99
+     "n": 8,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -871,7 +871,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T18:23:38Z"
+  "snap": "2026-11-29T18:28:38Z"
  },
  {
   "id": "war_20261125T215151Z_2P8LYQJL9",
