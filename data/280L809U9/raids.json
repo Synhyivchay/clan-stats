@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 810256,
+  "loot": 815876,
   "raids": 10,
-  "attacks": 205,
+  "attacks": 206,
   "districts": 73,
   "offReward": 0,
   "defReward": 0,
@@ -117,6 +117,13 @@
     "loot": 24484
    },
    {
+    "tag": "#L9GQPGPYV",
+    "name": "Johan",
+    "a": 5,
+    "lim": 6,
+    "loot": 24140
+   },
+   {
     "tag": "#GQLRPL8Q0",
     "name": "Jamshid",
     "a": 6,
@@ -199,13 +206,6 @@
     "a": 6,
     "lim": 6,
     "loot": 18592
-   },
-   {
-    "tag": "#L9GQPGPYV",
-    "name": "Johan",
-    "a": 4,
-    "lim": 6,
-    "loot": 18520
    },
    {
     "tag": "#QG29GRYJR",
