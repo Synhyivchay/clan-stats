@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 586110,
+  "loot": 588610,
   "raids": 7,
-  "attacks": 151,
+  "attacks": 152,
   "districts": 53,
   "offReward": 0,
   "defReward": 0,
@@ -189,9 +189,9 @@
    {
     "tag": "#GRLLYQQLV",
     "name": "WOLF",
-    "a": 2,
+    "a": 3,
     "lim": 6,
-    "loot": 10283
+    "loot": 12783
    }
   ]
  },
