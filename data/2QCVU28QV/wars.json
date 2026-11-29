@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 17,
-   "pct": 21.23,
-   "attacks": 7
+   "stars": 20,
+   "pct": 24.57,
+   "attacks": 8
   },
   "them": {
    "tag": "#92QUCULV",
@@ -425,7 +425,19 @@
     "name": "Noah",
     "th": 19,
     "pos": 27,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8PLR08U98",
+      "dn": "JAIVARDHAN!",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 35,
+      "n": 3,
+      "dur": 95
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -469,7 +481,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T07:30:46Z"
+  "snap": "2026-11-29T07:35:46Z"
  },
  {
   "id": "war_20261125T215151Z_2P8LYQJL9",
