@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 76,
-   "pct": 89.47,
-   "attacks": 31
+   "stars": 78,
+   "pct": 92.23,
+   "attacks": 32
   },
   "them": {
    "tag": "#92QUCULV",
@@ -468,7 +468,19 @@
     "name": "Luka Tate",
     "th": 19,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LRPJVG0LQ",
+      "dn": "KR JoJo",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 83,
+      "o": 72,
+      "n": 2,
+      "dur": 176
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -746,7 +758,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T14:58:38Z"
+  "snap": "2026-11-29T15:03:38Z"
  },
  {
   "id": "war_20261125T215151Z_2P8LYQJL9",
