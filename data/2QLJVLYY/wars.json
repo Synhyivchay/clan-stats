@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 7,
-   "pct": 10.72,
-   "attacks": 3
+   "stars": 13,
+   "pct": 18.72,
+   "attacks": 5
   },
   "them": {
    "tag": "#2QRQ820YV",
@@ -188,7 +188,19 @@
     "name": "Разрушитель",
     "th": 18,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q8QUQYJPJ",
+      "dn": "相場師",
+      "dpos": 14,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 8,
+      "n": 3,
+      "dur": 136
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -272,7 +284,19 @@
     "name": "SAMURAY",
     "th": 16,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GC02UURQ",
+      "dn": "❦himeོ❦¨̮",
+      "dpos": 20,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 9,
+      "n": 3,
+      "dur": 164
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -363,7 +387,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T15:13:38Z"
+  "snap": "2026-11-29T15:18:38Z"
  },
  {
   "id": "war_20261125T203120Z_YYQRUV0P",
