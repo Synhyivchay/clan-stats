@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 85,
-   "pct": 98.2,
-   "attacks": 40
+   "stars": 86,
+   "pct": 98.4,
+   "attacks": 41
   },
   "them": {
    "tag": "#92QUCULV",
    "name": "KryptoniteKrewe",
    "badge": "https://api-assets.clashofclans.com/badges/200/kKmZJRgMN5VrO1fUXLYvaxdSjMWknoEKcvuXJxfBHH4.png",
    "level": 29,
-   "stars": 87,
-   "pct": 99.3,
-   "attacks": 47
+   "stars": 89,
+   "pct": 99.97,
+   "attacks": 49
   },
   "members": [
    {
@@ -385,9 +385,9 @@
     "pos": 13,
     "attacks": [],
     "def": {
-     "n": 2,
-     "s": 2,
-     "p": 98
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -596,9 +596,9 @@
      }
     ],
     "def": {
-     "n": 2,
-     "s": 2,
-     "p": 82
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -606,7 +606,19 @@
     "name": "AnoNymous",
     "th": 19,
     "pos": 22,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#P2R0CJU0",
+      "dn": "Free",
+      "dpos": 6,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 90,
+      "n": 1,
+      "dur": 138
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -848,7 +860,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T18:08:38Z"
+  "snap": "2026-11-29T18:13:38Z"
  },
  {
   "id": "war_20261125T215151Z_2P8LYQJL9",

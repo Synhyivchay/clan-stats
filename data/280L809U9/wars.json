@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 26,
-   "pct": 45.95,
-   "attacks": 10
+   "stars": 29,
+   "pct": 50.95,
+   "attacks": 11
   },
   "them": {
    "tag": "#9J0PL2VV",
@@ -328,7 +328,19 @@
     "name": "over_lord",
     "th": 13,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PCJC8PQPL",
+      "dn": "xia",
+      "dpos": 18,
+      "dth": 13,
+      "s": 3,
+      "p": 100,
+      "o": 15,
+      "n": 3,
+      "dur": 105
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -384,7 +396,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T18:08:38Z"
+  "snap": "2026-11-29T18:13:38Z"
  },
  {
   "id": "war_20261125T203445Z_2GV0VLL2J",
