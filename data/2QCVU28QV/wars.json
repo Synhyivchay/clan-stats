@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 86,
-   "pct": 98.4,
-   "attacks": 42
+   "stars": 90,
+   "pct": 100.0,
+   "attacks": 55
   },
   "them": {
    "tag": "#92QUCULV",
@@ -24,7 +24,7 @@
    "level": 29,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 54
+   "attacks": 58
   },
   "members": [
    {
@@ -32,9 +32,32 @@
     "name": "Rudi",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#C8808LJY",
+      "dn": "Anh Hiến",
+      "dpos": 20,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 102,
+      "n": 1,
+      "dur": 115
+     },
+     {
+      "d": "#PVCY99928",
+      "dn": "Rocco 2.0",
+      "dpos": 27,
+      "dth": 19,
+      "s": 2,
+      "p": 86,
+      "o": 103,
+      "n": 0,
+      "dur": 96
+     }
+    ],
     "def": {
-     "n": 2,
+     "n": 3,
      "s": 3,
      "p": 100
     }
@@ -79,7 +102,30 @@
     "name": "RudiV2",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#98PCJRUGP",
+      "dn": "DBZ4Life",
+      "dpos": 28,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 104,
+      "n": 1,
+      "dur": 116
+     },
+     {
+      "d": "#LRPJVG0LQ",
+      "dn": "KR JoJo",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 29,
+      "o": 106,
+      "n": 0,
+      "dur": 44
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -91,7 +137,30 @@
     "name": "RudiV3",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LRPJVG0LQ",
+      "dn": "KR JoJo",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 18,
+      "o": 107,
+      "n": 0,
+      "dur": 22
+     },
+     {
+      "d": "#288R9RVY",
+      "dn": "Julian",
+      "dpos": 2,
+      "dth": 19,
+      "s": 2,
+      "p": 50,
+      "o": 113,
+      "n": 0,
+      "dur": 55
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -303,7 +372,7 @@
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 3,
      "p": 100
     }
@@ -383,9 +452,32 @@
     "name": "xXDamage",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LRPJVG0LQ",
+      "dn": "KR JoJo",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 101,
+      "n": 1,
+      "dur": 106
+     },
+     {
+      "d": "#PVCY99928",
+      "dn": "Rocco 2.0",
+      "dpos": 27,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 105,
+      "n": 1,
+      "dur": 91
+     }
+    ],
     "def": {
-     "n": 3,
+     "n": 4,
      "s": 3,
      "p": 100
     }
@@ -407,7 +499,30 @@
     "name": "Killer 2000",
     "th": 19,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#CUGV892C",
+      "dn": "DJ",
+      "dpos": 7,
+      "dth": 19,
+      "s": 1,
+      "p": 19,
+      "o": 110,
+      "n": 0,
+      "dur": 22
+     },
+     {
+      "d": "#88QLVVUV",
+      "dn": "Unknown",
+      "dpos": 11,
+      "dth": 19,
+      "s": 1,
+      "p": 5,
+      "o": 111,
+      "n": 0,
+      "dur": 9
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -454,7 +569,30 @@
     "name": "RudiV4",
     "th": 19,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LRPJVG0LQ",
+      "dn": "KR JoJo",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 32,
+      "o": 108,
+      "n": 0,
+      "dur": 34
+     },
+     {
+      "d": "#288R9RVY",
+      "dn": "Julian",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 60,
+      "o": 109,
+      "n": 0,
+      "dur": 60
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -828,7 +966,19 @@
     "name": "؞۩׀ＰＲ０Ｔ０ＴＹＰＥ׀۩؞",
     "th": 19,
     "pos": 29,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LRPJVG0LQ",
+      "dn": "KR JoJo",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 76,
+      "o": 112,
+      "n": 0,
+      "dur": 112
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -865,13 +1015,13 @@
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 3,
      "p": 100
     }
    }
   ],
-  "snap": "2026-11-29T18:53:38Z"
+  "snap": "2026-11-29T21:43:29Z"
  },
  {
   "id": "war_20261125T215151Z_2P8LYQJL9",

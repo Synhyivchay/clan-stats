@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 64,
-   "pct": 89.36,
-   "attacks": 27
+   "stars": 69,
+   "pct": 94.64,
+   "attacks": 30
   },
   "them": {
    "tag": "#2QRQ820YV",
@@ -314,7 +314,19 @@
     "name": "SHANARA",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#CQYR2RQ8",
+      "dn": "suzu660",
+      "dpos": 18,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 39,
+      "n": 2,
+      "dur": 93
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -444,7 +456,30 @@
     "name": "Адик",
     "th": 17,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#CQYR2RQ8",
+      "dn": "suzu660",
+      "dpos": 18,
+      "dth": 18,
+      "s": 1,
+      "p": 97,
+      "o": 37,
+      "n": 0,
+      "dur": 180
+     },
+     {
+      "d": "#G09QL0LYR",
+      "dn": "④ クンズ(影)",
+      "dpos": 13,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 38,
+      "n": 3,
+      "dur": 149
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -640,7 +675,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T18:53:38Z"
+  "snap": "2026-11-29T21:43:29Z"
  },
  {
   "id": "war_20261125T203120Z_YYQRUV0P",

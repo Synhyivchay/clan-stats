@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 649653,
-  "raids": 8,
-  "attacks": 167,
-  "districts": 58,
+  "loot": 725093,
+  "raids": 10,
+  "attacks": 185,
+  "districts": 65,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -31,6 +31,13 @@
     "a": 6,
     "lim": 6,
     "loot": 28812
+   },
+   {
+    "tag": "#P2GULCL8G",
+    "name": "000Sergey000",
+    "a": 6,
+    "lim": 6,
+    "loot": 27523
    },
    {
     "tag": "#GU9UY0L98",
@@ -131,6 +138,13 @@
     "loot": 23294
    },
    {
+    "tag": "#PVCPGJL9R",
+    "name": "000Roma000",
+    "a": 5,
+    "lim": 6,
+    "loot": 23028
+   },
+   {
     "tag": "#P0GUJ290P",
     "name": "алексей3",
     "a": 6,
@@ -164,6 +178,13 @@
     "a": 6,
     "lim": 6,
     "loot": 20196
+   },
+   {
+    "tag": "#Y0CPG29L8",
+    "name": "Артем",
+    "a": 6,
+    "lim": 6,
+    "loot": 19364
    },
    {
     "tag": "#QUGLJVJP9",
@@ -206,6 +227,13 @@
     "a": 6,
     "lim": 6,
     "loot": 14318
+   },
+   {
+    "tag": "#PQCYUY90C",
+    "name": "Артёмчик",
+    "a": 1,
+    "lim": 6,
+    "loot": 5525
    }
   ]
  },
