@@ -14,8 +14,8 @@
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
    "stars": 78,
-   "pct": 92.23,
-   "attacks": 32
+   "pct": 92.77,
+   "attacks": 34
   },
   "them": {
    "tag": "#92QUCULV",
@@ -208,6 +208,17 @@
       "o": 41,
       "n": 3,
       "dur": 136
+     },
+     {
+      "d": "#QULV28GUR",
+      "dn": "❀.*:.☆ㄒᗪ☆.:*.❀",
+      "dpos": 18,
+      "dth": 19,
+      "s": 1,
+      "p": 84,
+      "o": 74,
+      "n": 0,
+      "dur": 180
      }
     ],
     "def": {
@@ -749,6 +760,17 @@
       "o": 55,
       "n": 3,
       "dur": 160
+     },
+     {
+      "d": "#98PCJRUGP",
+      "dn": "DBZ4Life",
+      "dpos": 28,
+      "dth": 19,
+      "s": 2,
+      "p": 89,
+      "o": 73,
+      "n": 0,
+      "dur": 180
      }
     ],
     "def": {
@@ -758,7 +780,7 @@
     }
    }
   ],
-  "snap": "2026-11-29T16:08:38Z"
+  "snap": "2026-11-29T16:13:38Z"
  },
  {
   "id": "war_20261125T215151Z_2P8LYQJL9",
