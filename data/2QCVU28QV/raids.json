@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 498589,
+  "loot": 511698,
   "raids": 5,
-  "attacks": 128,
-  "districts": 42,
+  "attacks": 132,
+  "districts": 44,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -138,6 +138,13 @@
     "loot": 18373
    },
    {
+    "tag": "#9J0QP2CU8",
+    "name": "xXDamage",
+    "a": 6,
+    "lim": 6,
+    "loot": 18239
+   },
+   {
     "tag": "#QU2GPCCRJ",
     "name": "Hornbär",
     "a": 6,
@@ -164,13 +171,6 @@
     "a": 2,
     "lim": 6,
     "loot": 10265
-   },
-   {
-    "tag": "#9J0QP2CU8",
-    "name": "xXDamage",
-    "a": 2,
-    "lim": 6,
-    "loot": 5130
    },
    {
     "tag": "#2RJ9YL8Y0",
