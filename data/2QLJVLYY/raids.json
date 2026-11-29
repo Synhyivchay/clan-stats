@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 747417,
+  "loot": 757227,
   "raids": 10,
-  "attacks": 190,
+  "attacks": 192,
   "districts": 67,
   "offReward": 0,
   "defReward": 0,
@@ -87,6 +87,13 @@
     "a": 6,
     "lim": 6,
     "loot": 25501
+   },
+   {
+    "tag": "#YVP0G0V2G",
+    "name": "Relax",
+    "a": 6,
+    "lim": 6,
+    "loot": 25334
    },
    {
     "tag": "#YPR9QR0G8",
@@ -213,13 +220,6 @@
     "a": 6,
     "lim": 6,
     "loot": 17065
-   },
-   {
-    "tag": "#YVP0G0V2G",
-    "name": "Relax",
-    "a": 4,
-    "lim": 6,
-    "loot": 15524
    },
    {
     "tag": "#YRQQ80QQ",
