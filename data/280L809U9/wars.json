@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 46,
-   "pct": 80.0,
-   "attacks": 17
+   "stars": 48,
+   "pct": 83.45,
+   "attacks": 18
   },
   "them": {
    "tag": "#9J0PL2VV",
@@ -433,7 +433,19 @@
     "name": "ZEUS",
     "th": 13,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#R802GR90Q",
+      "dn": "novi",
+      "dpos": 20,
+      "dth": 13,
+      "s": 2,
+      "p": 69,
+      "o": 22,
+      "n": 2,
+      "dur": 98
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -465,7 +477,7 @@
     }
    }
   ],
-  "snap": "2026-11-30T02:28:29Z"
+  "snap": "2026-11-30T02:38:29Z"
  },
  {
   "id": "war_20261125T203445Z_2GV0VLL2J",
