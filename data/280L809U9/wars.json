@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 50,
-   "pct": 84.55,
-   "attacks": 20
+   "stars": 51,
+   "pct": 85.5,
+   "attacks": 21
   },
   "them": {
    "tag": "#9J0PL2VV",
@@ -126,6 +126,17 @@
       "o": 19,
       "n": 3,
       "dur": 91
+     },
+     {
+      "d": "#VYJLQRQP",
+      "dn": "Silent Child",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 25,
+      "n": 1,
+      "dur": 160
      }
     ],
     "def": {
@@ -500,7 +511,7 @@
     }
    }
   ],
-  "snap": "2026-11-30T07:53:50Z"
+  "snap": "2026-11-30T07:58:50Z"
  },
  {
   "id": "war_20261125T203445Z_2GV0VLL2J",
