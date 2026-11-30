@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 48,
-   "pct": 83.45,
-   "attacks": 18
+   "stars": 50,
+   "pct": 84.55,
+   "attacks": 20
   },
   "them": {
    "tag": "#9J0PL2VV",
@@ -326,7 +326,30 @@
     "name": "★K1T04KA★",
     "th": 15,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QQC990CJU",
+      "dn": "ITS ME MARCO",
+      "dpos": 15,
+      "dth": 15,
+      "s": 3,
+      "p": 100,
+      "o": 23,
+      "n": 1,
+      "dur": 65
+     },
+     {
+      "d": "#LY88R0UJC",
+      "dn": "Lilprince",
+      "dpos": 16,
+      "dth": 14,
+      "s": 3,
+      "p": 100,
+      "o": 24,
+      "n": 1,
+      "dur": 79
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -477,7 +500,7 @@
     }
    }
   ],
-  "snap": "2026-11-30T02:48:29Z"
+  "snap": "2026-11-30T02:58:29Z"
  },
  {
   "id": "war_20261125T203445Z_2GV0VLL2J",
