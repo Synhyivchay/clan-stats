@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 757227,
+  "loot": 759279,
   "raids": 10,
-  "attacks": 192,
-  "districts": 67,
+  "attacks": 193,
+  "districts": 68,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -241,6 +241,13 @@
     "a": 1,
     "lim": 6,
     "loot": 5525
+   },
+   {
+    "tag": "#LGLPJJ2VP",
+    "name": "егор",
+    "a": 1,
+    "lim": 6,
+    "loot": 2052
    }
   ]
  },
