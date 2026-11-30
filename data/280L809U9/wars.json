@@ -2,7 +2,7 @@
  {
   "id": "war_20261128T155737Z_9J0PL2VV",
   "type": "war",
-  "state": "inWar",
+  "state": "warEnded",
   "prep": "2026-11-28T15:57:37Z",
   "start": "2026-11-29T14:57:37Z",
   "end": "2026-11-30T14:57:37Z",
@@ -13,18 +13,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 51,
-   "pct": 85.5,
-   "attacks": 21
+   "stars": 59,
+   "pct": 99.6,
+   "attacks": 32
   },
   "them": {
    "tag": "#9J0PL2VV",
    "name": "pasodeblasclan",
    "badge": "https://api-assets.clashofclans.com/badges/200/bUm_c9G416NQf2gCKqLf6qotSYK2RwTKe92DGtpG9L8.png",
    "level": 30,
-   "stars": 11,
-   "pct": 19.8,
-   "attacks": 4
+   "stars": 60,
+   "pct": 100.0,
+   "attacks": 34
   },
   "members": [
    {
@@ -57,9 +57,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -69,9 +69,9 @@
     "pos": 2,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -79,11 +79,34 @@
     "name": "SanixX",
     "th": 18,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2CJ8GRVG2",
+      "dn": "andrea",
+      "dpos": 3,
+      "dth": 19,
+      "s": 2,
+      "p": 78,
+      "o": 57,
+      "n": 2,
+      "dur": 146
+     },
+     {
+      "d": "#YRVRR9CJ",
+      "dn": "sfkiller",
+      "dpos": 4,
+      "dth": 19,
+      "s": 2,
+      "p": 79,
+      "o": 60,
+      "n": 0,
+      "dur": 148
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -91,11 +114,34 @@
     "name": "OO REEBOK OO",
     "th": 18,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2CJ8GRVG2",
+      "dn": "andrea",
+      "dpos": 3,
+      "dth": 19,
+      "s": 2,
+      "p": 92,
+      "o": 61,
+      "n": 0,
+      "dur": 144
+     },
+     {
+      "d": "#YRVRR9CJ",
+      "dn": "sfkiller",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 62,
+      "n": 1,
+      "dur": 152
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -103,11 +149,34 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YRVRR9CJ",
+      "dn": "sfkiller",
+      "dpos": 4,
+      "dth": 19,
+      "s": 2,
+      "p": 88,
+      "o": 58,
+      "n": 1,
+      "dur": 163
+     },
+     {
+      "d": "#2CJ8GRVG2",
+      "dn": "andrea",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 63,
+      "o": 63,
+      "n": 0,
+      "dur": 127
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -140,9 +209,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -150,11 +219,34 @@
     "name": "Boston",
     "th": 18,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#29Y82JPPQ",
+      "dn": "sean$shai",
+      "dpos": 10,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 53,
+      "n": 1,
+      "dur": 111
+     },
+     {
+      "d": "#YRVRR9CJ",
+      "dn": "sfkiller",
+      "dpos": 4,
+      "dth": 19,
+      "s": 1,
+      "p": 90,
+      "o": 55,
+      "n": 1,
+      "dur": 180
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -187,9 +279,9 @@
      }
     ],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 96
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -292,9 +384,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -362,9 +454,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 4,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -374,9 +466,9 @@
     "pos": 14,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -409,9 +501,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -421,9 +513,9 @@
     "pos": 16,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -442,12 +534,23 @@
       "o": 15,
       "n": 3,
       "dur": 105
+     },
+     {
+      "d": "#GLR0CLPVC",
+      "dn": "Kapit4n",
+      "dpos": 19,
+      "dth": 12,
+      "s": 3,
+      "p": 100,
+      "o": 28,
+      "n": 1,
+      "dur": 137
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -457,9 +560,9 @@
     "pos": 18,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -478,12 +581,23 @@
       "o": 22,
       "n": 2,
       "dur": 98
+     },
+     {
+      "d": "#GLR0CLPVC",
+      "dn": "Kapit4n",
+      "dpos": 19,
+      "dth": 12,
+      "s": 3,
+      "p": 100,
+      "o": 34,
+      "n": 0,
+      "dur": 97
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -502,15 +616,27 @@
       "o": 14,
       "n": 2,
       "dur": 99
+     },
+     {
+      "d": "#R802GR90Q",
+      "dn": "novi",
+      "dpos": 20,
+      "dth": 13,
+      "s": 3,
+      "p": 100,
+      "o": 39,
+      "n": 1,
+      "dur": 112
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    }
   ],
+  "result": "lose",
   "snap": "2026-11-30T08:53:50Z"
  },
  {

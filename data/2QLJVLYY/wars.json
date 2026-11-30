@@ -2,7 +2,7 @@
  {
   "id": "war_20261128T153540Z_2QRQ820YV",
   "type": "war",
-  "state": "inWar",
+  "state": "warEnded",
   "prep": "2026-11-28T15:35:40Z",
   "start": "2026-11-29T14:35:40Z",
   "end": "2026-11-30T14:35:40Z",
@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 72,
-   "pct": 98.2,
-   "attacks": 38
+   "stars": 75,
+   "pct": 100.0,
+   "attacks": 48
   },
   "them": {
    "tag": "#2QRQ820YV",
@@ -23,8 +23,8 @@
    "badge": "https://api-assets.clashofclans.com/badges/200/Mxl3SUvW9lEzZVBUjc6fRz3Gn7Wen02tOYiQCptq0b8.png",
    "level": 16,
    "stars": 68,
-   "pct": 93.68,
-   "attacks": 39
+   "pct": 94.28,
+   "attacks": 44
   },
   "members": [
    {
@@ -67,7 +67,30 @@
     "name": "малько",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#92J9PPQPP",
+      "dn": "ボールhetゴースト♂",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 78,
+      "n": 1,
+      "dur": 174
+     },
+     {
+      "d": "#Q0VL9UJ9G",
+      "dn": "ボールパイソン2",
+      "dpos": 16,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 79,
+      "n": 1,
+      "dur": 138
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -149,7 +172,30 @@
     "name": "000Roma000",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QU0YPPQQ",
+      "dn": "miya",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 9,
+      "o": 87,
+      "n": 0,
+      "dur": 10
+     },
+     {
+      "d": "#YQVGRQY2J",
+      "dn": "SHELLY",
+      "dpos": 7,
+      "dth": 19,
+      "s": 1,
+      "p": 18,
+      "o": 88,
+      "n": 0,
+      "dur": 14
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -161,7 +207,30 @@
     "name": "000Sergey000",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QU0YPPQQ",
+      "dn": "miya",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 7,
+      "o": 83,
+      "n": 0,
+      "dur": 5
+     },
+     {
+      "d": "#R9CG28V",
+      "dn": "絶火",
+      "dpos": 6,
+      "dth": 19,
+      "s": 1,
+      "p": 29,
+      "o": 84,
+      "n": 0,
+      "dur": 28
+     }
+    ],
     "def": {
      "n": 2,
      "s": 2,
@@ -198,7 +267,7 @@
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 2,
      "p": 73
     }
@@ -211,7 +280,7 @@
     "attacks": [
      {
       "d": "#J0RGLUR",
-      "dn": "yuta",
+      "dn": "Kirby",
       "dpos": 8,
       "dth": 19,
       "s": 3,
@@ -303,9 +372,9 @@
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 2,
-     "p": 71
+     "p": 86
     }
    },
    {
@@ -338,7 +407,7 @@
      }
     ],
     "def": {
-     "n": 4,
+     "n": 7,
      "s": 2,
      "p": 98
     }
@@ -383,7 +452,30 @@
     "name": "sleace",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GLVVQ02GL",
+      "dn": "月神妃莹",
+      "dpos": 19,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 81,
+      "n": 1,
+      "dur": 118
+     },
+     {
+      "d": "#92J9PPQPP",
+      "dn": "ボールhetゴースト♂",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 82,
+      "n": 0,
+      "dur": 137
+     }
+    ],
     "def": {
      "n": 3,
      "s": 3,
@@ -454,7 +546,30 @@
     "name": "Relax",
     "th": 18,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QU0YPPQQ",
+      "dn": "miya",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 8,
+      "o": 85,
+      "n": 0,
+      "dur": 13
+     },
+     {
+      "d": "#R9CG28V",
+      "dn": "絶火",
+      "dpos": 6,
+      "dth": 19,
+      "s": 1,
+      "p": 50,
+      "o": 86,
+      "n": 0,
+      "dur": 52
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -766,6 +881,7 @@
     }
    }
   ],
+  "result": "win",
   "snap": "2026-11-30T08:53:50Z"
  },
  {
