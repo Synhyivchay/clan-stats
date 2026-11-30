@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 848157,
+  "loot": 850522,
   "raids": 11,
-  "attacks": 212,
+  "attacks": 213,
   "districts": 72,
   "offReward": 0,
   "defReward": 0,
@@ -259,9 +259,9 @@
    {
     "tag": "#GRYQY8Q",
     "name": "@Michi@",
-    "a": 2,
+    "a": 3,
     "lim": 6,
-    "loot": 7669
+    "loot": 10034
    }
   ]
  },

@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 840411,
+  "loot": 849897,
   "raids": 11,
-  "attacks": 214,
-  "districts": 75,
+  "attacks": 216,
+  "districts": 76,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -17,6 +17,13 @@
     "a": 6,
     "lim": 6,
     "loot": 31746
+   },
+   {
+    "tag": "#YR9GYYQC2",
+    "name": "Stars",
+    "a": 6,
+    "lim": 6,
+    "loot": 29858
    },
    {
     "tag": "#PVCPGJL9R",
@@ -192,13 +199,6 @@
     "a": 6,
     "lim": 6,
     "loot": 21047
-   },
-   {
-    "tag": "#YR9GYYQC2",
-    "name": "Stars",
-    "a": 4,
-    "lim": 6,
-    "loot": 20372
    },
    {
     "tag": "#GRCQ8J2JC",
