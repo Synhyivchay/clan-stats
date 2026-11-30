@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-11-27T07:00:00Z",
   "end": "2026-11-30T07:00:00Z",
-  "loot": 828754,
+  "loot": 842090,
   "raids": 10,
-  "attacks": 208,
-  "districts": 74,
+  "attacks": 211,
+  "districts": 76,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -250,25 +250,25 @@
     "loot": 13992
    },
    {
+    "tag": "#G0GP90YCL",
+    "name": "Boston",
+    "a": 2,
+    "lim": 6,
+    "loot": 10328
+   },
+   {
+    "tag": "#PCUY9YUYU",
+    "name": "OO REEBOK OO",
+    "a": 2,
+    "lim": 6,
+    "loot": 10093
+   },
+   {
     "tag": "#GRULLYL0L",
     "name": "alijon",
     "a": 3,
     "lim": 5,
     "loot": 8555
-   },
-   {
-    "tag": "#G0GP90YCL",
-    "name": "Boston",
-    "a": 1,
-    "lim": 5,
-    "loot": 7085
-   },
-   {
-    "tag": "#PCUY9YUYU",
-    "name": "OO REEBOK OO",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
