@@ -22,9 +22,9 @@
    "name": "☆ آیلل کوشکی ☆",
    "badge": "https://api-assets.clashofclans.com/badges/200/XQ3rACVoBKXIB1wiAzxhUS9qfq3WBj7moLaAupmGEfs.png",
    "level": 25,
-   "stars": 37,
-   "pct": 64.45,
-   "attacks": 17
+   "stars": 39,
+   "pct": 69.4,
+   "attacks": 18
   },
   "members": [
    {
@@ -282,9 +282,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 99
     }
    },
    {
@@ -418,7 +418,7 @@
     }
    }
   ],
-  "snap": "2026-12-02T06:13:13Z"
+  "snap": "2026-12-02T06:18:13Z"
  },
  {
   "id": "war_20261127T225203Z_92QUCULV",
