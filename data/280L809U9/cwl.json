@@ -589,5 +589,343 @@
     "th": 18
    }
   ]
+ },
+ "2026-12-01": {
+  "season": "2026-12-01",
+  "wars": {
+   "#8GL8RL9UR": "cwl_20261201T155947Z_2GVGYCPCP"
+  },
+  "others": {
+   "#8GL8RL8GY": {
+    "round": 1,
+    "state": "preparation",
+    "a": {
+     "tag": "#280P2JVLQ",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#2LLCUQRGG",
+     "stars": 0,
+     "pct": 0.0
+    }
+   },
+   "#8GL8RL2P2": {
+    "round": 1,
+    "state": "preparation",
+    "a": {
+     "tag": "#YRUYG20Q",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#9GV2GYUQ",
+     "stars": 0,
+     "pct": 0.0
+    }
+   },
+   "#8GL8RLY8V": {
+    "round": 1,
+    "state": "preparation",
+    "a": {
+     "tag": "#2JQ99RCUV",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#2YG0YRY22",
+     "stars": 0,
+     "pct": 0.0
+    }
+   }
+  },
+  "state": "preparation",
+  "clans": [
+   {
+    "tag": "#280P2JVLQ",
+    "name": "Clan England",
+    "badge": "https://api-assets.clashofclans.com/badges/200/PLRzwxrYmjhRSOL1o9GLJSal4HZ8DL5ejp0t5vMqJvo.png",
+    "level": 28
+   },
+   {
+    "tag": "#YRUYG20Q",
+    "name": "baladewa",
+    "badge": "https://api-assets.clashofclans.com/badges/200/BHYg7iv5UQhXjXAlxB3SNK2YUSpd_lxg3lZg0E01w9o.png",
+    "level": 30
+   },
+   {
+    "tag": "#2GVGYCPCP",
+    "name": "SPARTA QQ",
+    "badge": "https://api-assets.clashofclans.com/badges/200/y9adyjDc0ZA_NwAARfH1-RhrD_WkWBX2CAwcT7aLY-g.png",
+    "level": 23
+   },
+   {
+    "tag": "#2JQ99RCUV",
+    "name": "Templarios ⚔️",
+    "badge": "https://api-assets.clashofclans.com/badges/200/a75gMH0xFcq902gwIjRXNYYDQBN1LD-9Xe2EN5Tjzlc.png",
+    "level": 17
+   },
+   {
+    "tag": "#2YG0YRY22",
+    "name": "ālęҳ ƒāmįly",
+    "badge": "https://api-assets.clashofclans.com/badges/200/r-Hg_83pfPc5ZFZZhbFO_fSnErDbbOSrC-1ZnoMBWFY.png",
+    "level": 18
+   },
+   {
+    "tag": "#9GV2GYUQ",
+    "name": "HA NOI",
+    "badge": "https://api-assets.clashofclans.com/badges/200/OYg2j25mKNgF3yCWes9vjldPXPNOfiH0PR_RXdQ_zRk.png",
+    "level": 33
+   },
+   {
+    "tag": "#2LLCUQRGG",
+    "name": "หมู่บ้านฟาร์ม",
+    "badge": "https://api-assets.clashofclans.com/badges/200/r_DQUqWO7T4irjcsjI0ub9j12ihoaq2oQbQ3JMHfmSA.png",
+    "level": 29
+   },
+   {
+    "tag": "#280L809U9",
+    "name": "Badboys",
+    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
+    "level": 25
+   }
+  ],
+  "roster": [
+   {
+    "tag": "#QG29GRYJR",
+    "name": "JEKA",
+    "th": 15
+   },
+   {
+    "tag": "#P0GUJ290P",
+    "name": "алексей3",
+    "th": 17
+   },
+   {
+    "tag": "#GUPY0JL0C",
+    "name": "салфетка",
+    "th": 16
+   },
+   {
+    "tag": "#GRGRRJLR9",
+    "name": "prime",
+    "th": 18
+   },
+   {
+    "tag": "#GVYYYUG29",
+    "name": "kin",
+    "th": 17
+   },
+   {
+    "tag": "#QQ90VV9L2",
+    "name": "Aviasales",
+    "th": 17
+   },
+   {
+    "tag": "#GC0V2V2Y0",
+    "name": "sgrassi",
+    "th": 16
+   },
+   {
+    "tag": "#GLL20U2Q9",
+    "name": "ㅤㅤㅤㅤ",
+    "th": 18
+   },
+   {
+    "tag": "#9LQ2YUVUY",
+    "name": "рома",
+    "th": 16
+   },
+   {
+    "tag": "#QG0URUJ0Y",
+    "name": "SAMURAY",
+    "th": 16
+   },
+   {
+    "tag": "#LCRPUCU2V",
+    "name": "Хранитель",
+    "th": 19
+   },
+   {
+    "tag": "#GRQC2829L",
+    "name": "ed_sans_123",
+    "th": 17
+   },
+   {
+    "tag": "#G298UUQQL",
+    "name": "Қыран) •_•",
+    "th": 17
+   },
+   {
+    "tag": "#YUUQCGL2J",
+    "name": "SanixX",
+    "th": 18
+   },
+   {
+    "tag": "#2P0JQ09CY",
+    "name": "grootich",
+    "th": 16
+   },
+   {
+    "tag": "#YC9G9Y0YQ",
+    "name": "чёрт",
+    "th": 17
+   },
+   {
+    "tag": "#GY22PL9VC",
+    "name": "Roronoa Zoro",
+    "th": 13
+   },
+   {
+    "tag": "#LRR9VR0CY",
+    "name": "Begbus",
+    "th": 16
+   },
+   {
+    "tag": "#9LLUUULPG",
+    "name": "F.A.N.T.O.M",
+    "th": 18
+   },
+   {
+    "tag": "#YJ9UPVQ2G",
+    "name": "over_lord",
+    "th": 13
+   },
+   {
+    "tag": "#LGRVJULJJ",
+    "name": "DimagFM",
+    "th": 19
+   },
+   {
+    "tag": "#VV02PYVV",
+    "name": "Patrik",
+    "th": 19
+   },
+   {
+    "tag": "#LCGJL9UPC",
+    "name": "Bek2002",
+    "th": 17
+   },
+   {
+    "tag": "#GRULLYL0L",
+    "name": "alijon",
+    "th": 12
+   },
+   {
+    "tag": "#G88ULYV9Y",
+    "name": "дмитрий",
+    "th": 13
+   },
+   {
+    "tag": "#YVP0G0V2G",
+    "name": "Relax",
+    "th": 18
+   },
+   {
+    "tag": "#QU0QU0Q80",
+    "name": "Dream®",
+    "th": 17
+   },
+   {
+    "tag": "#PCUY9YUYU",
+    "name": "OO REEBOK OO",
+    "th": 18
+   },
+   {
+    "tag": "#LV9VQJ8GP",
+    "name": "Фалирит",
+    "th": 16
+   },
+   {
+    "tag": "#QPG999QV0",
+    "name": "Dipper Painz",
+    "th": 14
+   },
+   {
+    "tag": "#Y2PQ000UC",
+    "name": "kartik",
+    "th": 15
+   },
+   {
+    "tag": "#QUULVGRYQ",
+    "name": "MR.KING",
+    "th": 18
+   },
+   {
+    "tag": "#29QLJ0YY",
+    "name": "ReTrO",
+    "th": 18
+   },
+   {
+    "tag": "#YR9GYYQC2",
+    "name": "Stars",
+    "th": 18
+   },
+   {
+    "tag": "#L9GQPGPYV",
+    "name": "Johan",
+    "th": 16
+   },
+   {
+    "tag": "#GUPG2L9RL",
+    "name": "Х҉А҉О҉С҉",
+    "th": 17
+   },
+   {
+    "tag": "#QJYVP0JJU",
+    "name": "Partizan",
+    "th": 19
+   },
+   {
+    "tag": "#2Q8JLJGCJ",
+    "name": "Kaktyc",
+    "th": 18
+   },
+   {
+    "tag": "#82QQ2QY0V",
+    "name": "Дракс",
+    "th": 16
+   },
+   {
+    "tag": "#GLCVPCCQ2",
+    "name": "Ragnar",
+    "th": 19
+   },
+   {
+    "tag": "#G0GP90YCL",
+    "name": "Boston",
+    "th": 18
+   },
+   {
+    "tag": "#LQUJ90PRU",
+    "name": "Champ",
+    "th": 12
+   },
+   {
+    "tag": "#GQLRPL8Q0",
+    "name": "Jamshid",
+    "th": 18
+   },
+   {
+    "tag": "#Y9YQV8CUR",
+    "name": "GURU RANDHAWA",
+    "th": 18
+   },
+   {
+    "tag": "#GJ8PJY2PJ",
+    "name": "RECORD",
+    "th": 17
+   },
+   {
+    "tag": "#8QUG9QQ8G",
+    "name": "ReTrO",
+    "th": 18
+   },
+   {
+    "tag": "#CUQYLPU",
+    "name": "ФЕРЗЬ",
+    "th": 18
+   }
+  ]
  }
 }

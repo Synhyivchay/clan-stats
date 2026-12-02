@@ -2,7 +2,7 @@
  {
   "id": "war_20261130T212933Z_YCCJJPGQ",
   "type": "war",
-  "state": "preparation",
+  "state": "inWar",
   "prep": "2026-11-30T21:29:33Z",
   "start": "2026-12-01T20:29:33Z",
   "end": "2026-12-02T20:29:33Z",
@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 35,
+   "pct": 63.8,
+   "attacks": 13
   },
   "them": {
    "tag": "#YCCJJPGQ",
    "name": "☆ آیلل کوشکی ☆",
    "badge": "https://api-assets.clashofclans.com/badges/200/XQ3rACVoBKXIB1wiAzxhUS9qfq3WBj7moLaAupmGEfs.png",
    "level": 25,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 32,
+   "pct": 56.4,
+   "attacks": 15
   },
   "members": [
    {
@@ -34,9 +34,9 @@
     "pos": 1,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -46,9 +46,9 @@
     "pos": 2,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -56,11 +56,34 @@
     "name": "Louis™️187",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LC0QRVRUV",
+      "dn": "me li na",
+      "dpos": 7,
+      "dth": 19,
+      "s": 2,
+      "p": 98,
+      "o": 18,
+      "n": 2,
+      "dur": 180
+     },
+     {
+      "d": "#880PVUP09",
+      "dn": "alireza",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 19,
+      "n": 3,
+      "dur": 167
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -70,9 +93,9 @@
     "pos": 4,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -80,11 +103,34 @@
     "name": "Kingdingeling",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PRLPJLGVG",
+      "dn": "❤️ه❤️م❤️ت❤️ا❤️",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 25,
+      "n": 3,
+      "dur": 106
+     },
+     {
+      "d": "#2828P9PVQ",
+      "dn": "KNIGHT MAHDI",
+      "dpos": 12,
+      "dth": 19,
+      "s": 1,
+      "p": 80,
+      "o": 26,
+      "n": 1,
+      "dur": 119
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -94,9 +140,9 @@
     "pos": 6,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 2,
+     "p": 81
     }
    },
    {
@@ -104,11 +150,34 @@
     "name": "Riesen_Stinker",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#28VPPRL8Y",
+      "dn": "Taekwondo",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 17,
+      "n": 3,
+      "dur": 111
+     },
+     {
+      "d": "#90QQCVLRJ",
+      "dn": "Secret❤️Killer",
+      "dpos": 13,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 20,
+      "n": 3,
+      "dur": 131
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 95
     }
    },
    {
@@ -118,9 +187,9 @@
     "pos": 8,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -130,9 +199,9 @@
     "pos": 9,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -142,9 +211,9 @@
     "pos": 10,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 52
     }
    },
    {
@@ -152,7 +221,30 @@
     "name": "Ｍ Λ Ｘ",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9LYJCCGJQ",
+      "dn": "⚡Mahdi.N⚡",
+      "dpos": 6,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 3,
+      "n": 3,
+      "dur": 93
+     },
+     {
+      "d": "#QGRRJ89CY",
+      "dn": "Hossein",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 5,
+      "n": 3,
+      "dur": 110
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -176,7 +268,19 @@
     "name": "hazhir ro",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8YRQPLJ8Q",
+      "dn": "حسین تنها",
+      "dpos": 5,
+      "dth": 19,
+      "s": 2,
+      "p": 98,
+      "o": 8,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -190,9 +294,9 @@
     "pos": 14,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -200,7 +304,30 @@
     "name": "Luka Tate",
     "th": 19,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2GC88P0UL",
+      "dn": "Husi",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 6,
+      "n": 3,
+      "dur": 144
+     },
+     {
+      "d": "#Q2QP2QVPC",
+      "dn": "شاهدخت",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 11,
+      "n": 3,
+      "dur": 153
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -214,9 +341,9 @@
     "pos": 16,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -224,7 +351,30 @@
     "name": "Noah",
     "th": 19,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PRLRVY8LJ",
+      "dn": "mohammad.sh",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 4,
+      "n": 3,
+      "dur": 75
+     },
+     {
+      "d": "#2JRGU8QL9",
+      "dn": "shahriyar",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 9,
+      "n": 3,
+      "dur": 87
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -268,7 +418,7 @@
     }
    }
   ],
-  "snap": "2026-12-01T12:18:20Z"
+  "snap": "2026-12-02T04:23:13Z"
  },
  {
   "id": "war_20261127T225203Z_92QUCULV",
