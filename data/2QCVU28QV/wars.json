@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 42,
-   "pct": 78.35,
-   "attacks": 16
+   "stars": 47,
+   "pct": 87.85,
+   "attacks": 18
   },
   "them": {
    "tag": "#YCCJJPGQ",
@@ -149,6 +149,17 @@
       "o": 34,
       "n": 1,
       "dur": 180
+     },
+     {
+      "d": "#CRYR9P8P",
+      "dn": "MOHAMMAD JAVAD",
+      "dpos": 20,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 36,
+      "n": 3,
+      "dur": 155
      }
     ],
     "def": {
@@ -433,6 +444,17 @@
       "o": 33,
       "n": 3,
       "dur": 147
+     },
+     {
+      "d": "#2JY0GVY92",
+      "dn": "کوروش کبیر",
+      "dpos": 16,
+      "dth": 19,
+      "s": 2,
+      "p": 90,
+      "o": 35,
+      "n": 2,
+      "dur": 172
      }
     ],
     "def": {
@@ -454,7 +476,7 @@
     }
    }
   ],
-  "snap": "2026-12-02T07:48:13Z"
+  "snap": "2026-12-02T07:53:13Z"
  },
  {
   "id": "war_20261127T225203Z_92QUCULV",
