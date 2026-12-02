@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 41,
-   "pct": 73.8,
-   "attacks": 15
+   "stars": 42,
+   "pct": 78.35,
+   "attacks": 16
   },
   "them": {
    "tag": "#YCCJJPGQ",
@@ -138,7 +138,19 @@
     "name": "slory",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#89JQ2RVR8",
+      "dn": "بازیکنان",
+      "dpos": 19,
+      "dth": 19,
+      "s": 1,
+      "p": 91,
+      "o": 34,
+      "n": 1,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 2,
      "s": 2,
@@ -442,7 +454,7 @@
     }
    }
   ],
-  "snap": "2026-12-02T07:38:13Z"
+  "snap": "2026-12-02T07:48:13Z"
  },
  {
   "id": "war_20261127T225203Z_92QUCULV",
