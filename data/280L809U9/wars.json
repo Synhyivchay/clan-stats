@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 2,
   "warTag": "#8GLPPPLQ9",
-  "snap": "2026-12-03T08:05:55Z"
+  "snap": "2026-12-03T08:10:55Z"
  },
  {
   "id": "cwl_20261201T155947Z_2GVGYCPCP",
@@ -407,18 +407,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 46,
-   "pct": 53.6,
-   "attacks": 17
+   "stars": 49,
+   "pct": 56.93,
+   "attacks": 18
   },
   "them": {
    "tag": "#2GVGYCPCP",
    "name": "SPARTA QQ",
    "badge": "https://api-assets.clashofclans.com/badges/200/y9adyjDc0ZA_NwAARfH1-RhrD_WkWBX2CAwcT7aLY-g.png",
    "level": 23,
-   "stars": 25,
-   "pct": 31.57,
-   "attacks": 10
+   "stars": 28,
+   "pct": 34.9,
+   "attacks": 11
   },
   "members": [
    {
@@ -498,7 +498,19 @@
     "name": "Relax",
     "th": 18,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QL00VPGP2",
+      "dn": "X-ZhaL`GG.1",
+      "dpos": 5,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 29,
+      "n": 3,
+      "dur": 170
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -656,9 +668,9 @@
     "pos": 14,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -989,7 +1001,7 @@
   "season": "2026-12-01",
   "round": 1,
   "warTag": "#8GL8RL9UR",
-  "snap": "2026-12-03T08:05:55Z"
+  "snap": "2026-12-03T08:10:55Z"
  },
  {
   "id": "war_20261128T155737Z_9J0PL2VV",
