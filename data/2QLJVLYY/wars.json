@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 2,
   "warTag": "#8RPUC98VU",
-  "snap": "2026-12-03T07:55:55Z"
+  "snap": "2026-12-03T08:05:55Z"
  },
  {
   "id": "cwl_20261201T154651Z_2RJ0VJLG9",
@@ -227,9 +227,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 28,
-   "pct": 72.33,
-   "attacks": 12
+   "stars": 33,
+   "pct": 84.33,
+   "attacks": 14
   },
   "them": {
    "tag": "#2RJ0VJLG9",
@@ -366,7 +366,19 @@
     "name": "000Roma000",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LYYUPG9RQ",
+      "dn": "☬الوزير الأعظم☬",
+      "dpos": 6,
+      "dth": 19,
+      "s": 2,
+      "p": 80,
+      "o": 26,
+      "n": 2,
+      "dur": 169
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -378,7 +390,19 @@
     "name": "000Sergey000",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L9P809JY9",
+      "dn": "RΔGNΔRØK",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 27,
+      "n": 3,
+      "dur": 159
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -569,7 +593,7 @@
   "season": "2026-12-01",
   "round": 1,
   "warTag": "#8RPC89J2P",
-  "snap": "2026-12-03T07:55:55Z"
+  "snap": "2026-12-03T08:05:55Z"
  },
  {
   "id": "war_20261128T153540Z_2QRQ820YV",
