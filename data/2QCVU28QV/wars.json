@@ -1,5 +1,219 @@
 [
  {
+  "id": "cwl_20261203T053647Z_2QLL8RG92",
+  "type": "cwl",
+  "state": "preparation",
+  "prep": "2026-12-03T05:36:47Z",
+  "start": "2026-12-04T05:36:43Z",
+  "end": "2026-12-05T05:36:43Z",
+  "teamSize": 15,
+  "apm": 1,
+  "us": {
+   "tag": "#2QCVU28QV",
+   "name": "! ELITE !",
+   "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
+   "level": 27,
+   "stars": 0,
+   "pct": 0.0,
+   "attacks": 0
+  },
+  "them": {
+   "tag": "#2QLL8RG92",
+   "name": "TITAN 63",
+   "badge": "https://api-assets.clashofclans.com/badges/200/eXT_SK7puEb6jObR4Kbdzvvm-yldGkCqGzD-VB_Q2os.png",
+   "level": 26,
+   "stars": 0,
+   "pct": 0.0,
+   "attacks": 0
+  },
+  "members": [
+   {
+    "tag": "#2GG9VVGQJ",
+    "name": "Rudi",
+    "th": 19,
+    "pos": 1,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#J9VRQ882",
+    "name": "RudiV2",
+    "th": 19,
+    "pos": 2,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#22L9YGQ2U",
+    "name": "slory",
+    "th": 19,
+    "pos": 3,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#9CJ9U0LL",
+    "name": "Evil Kruemel",
+    "th": 19,
+    "pos": 4,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#9J0QP2CU8",
+    "name": "xXDamage",
+    "th": 19,
+    "pos": 5,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#L9P0UP28",
+    "name": "Killer 2000",
+    "th": 19,
+    "pos": 6,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#20PC0PL2L",
+    "name": "Ｍ Λ Ｘ",
+    "th": 19,
+    "pos": 7,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#YU99PU9GQ",
+    "name": "Luka Tate",
+    "th": 19,
+    "pos": 8,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#9U20UCLV2",
+    "name": "LokiPhil",
+    "th": 19,
+    "pos": 9,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#80CLP9QQ0",
+    "name": "hazhir ro",
+    "th": 19,
+    "pos": 10,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#PJP0008CV",
+    "name": "AnoNymous",
+    "th": 19,
+    "pos": 11,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#G2LR2QVLQ",
+    "name": "Terciero36",
+    "th": 19,
+    "pos": 12,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#29GQQY0R8",
+    "name": "Noah",
+    "th": 19,
+    "pos": 13,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#2YRLLG9JC",
+    "name": "Monkey D. Lorik",
+    "th": 19,
+    "pos": 14,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#YL0QYGP0V",
+    "name": "Bassko",
+    "th": 19,
+    "pos": 15,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   }
+  ],
+  "season": "2026-12-03",
+  "round": 1,
+  "warTag": "#8JY0VY9YC",
+  "snap": "2026-12-03T05:40:55Z"
+ },
+ {
   "id": "war_20261130T212933Z_YCCJJPGQ",
   "type": "war",
   "state": "warEnded",

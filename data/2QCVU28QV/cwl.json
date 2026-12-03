@@ -514,5 +514,233 @@
     "th": 18
    }
   ]
+ },
+ "2026-12-03": {
+  "season": "2026-12-03",
+  "wars": {
+   "#8JY0VY9YC": "cwl_20261203T053647Z_2QLL8RG92"
+  },
+  "others": {
+   "#8JY0VPVLV": {
+    "round": 1,
+    "state": "preparation",
+    "a": {
+     "tag": "#2R2Q9JQRL",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#2QC8RLLUC",
+     "stars": 0,
+     "pct": 0.0
+    }
+   },
+   "#8JY0VY82Q": {
+    "round": 1,
+    "state": "preparation",
+    "a": {
+     "tag": "#2LVYQC2QU",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#PL09C9QQ",
+     "stars": 0,
+     "pct": 0.0
+    }
+   },
+   "#8JY0VY0C9": {
+    "round": 1,
+    "state": "preparation",
+    "a": {
+     "tag": "#2PVC8V9R",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#2LVY82PVR",
+     "stars": 0,
+     "pct": 0.0
+    }
+   }
+  },
+  "state": "preparation",
+  "clans": [
+   {
+    "tag": "#2QCVU28QV",
+    "name": "! ELITE !",
+    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
+    "level": 27
+   },
+   {
+    "tag": "#2R2Q9JQRL",
+    "name": "THE LAST EMPIRE",
+    "badge": "https://api-assets.clashofclans.com/badges/200/vFvJTqWniJU1h7JG2YSifULFjfVZzH1rDClxoswchQw.png",
+    "level": 19
+   },
+   {
+    "tag": "#2QLL8RG92",
+    "name": "TITAN 63",
+    "badge": "https://api-assets.clashofclans.com/badges/200/eXT_SK7puEb6jObR4Kbdzvvm-yldGkCqGzD-VB_Q2os.png",
+    "level": 26
+   },
+   {
+    "tag": "#2PVC8V9R",
+    "name": "castle killers",
+    "badge": "https://api-assets.clashofclans.com/badges/200/ONBHOVymboouRJOXq5B9HfIU2I5YZhyIFLSuvmSnuqA.png",
+    "level": 28
+   },
+   {
+    "tag": "#2LVYQC2QU",
+    "name": "☣️thunder clan☣",
+    "badge": "https://api-assets.clashofclans.com/badges/200/awSZUNxJ5JHW7u1yyxuzZYj6P0nso6Cok85DUaywEWo.png",
+    "level": 28
+   },
+   {
+    "tag": "#2QC8RLLUC",
+    "name": "FIRE DRAGON",
+    "badge": "https://api-assets.clashofclans.com/badges/200/OEIdhe42VA9InoxLY6AcgPgJxLbHPPU5lWcdBuW4KS0.png",
+    "level": 27
+   },
+   {
+    "tag": "#2LVY82PVR",
+    "name": "Aldeia Lusa",
+    "badge": "https://api-assets.clashofclans.com/badges/200/F-m54_g_tuMWgFIAddQIjvbn_jECzw84mBlqbisXwpc.png",
+    "level": 21
+   },
+   {
+    "tag": "#PL09C9QQ",
+    "name": "مملكة الظلام",
+    "badge": "https://api-assets.clashofclans.com/badges/200/bbWsWPRLgCjLfYOr78_82MbIIn2LGn27J8ogoLh5RKw.png",
+    "level": 21
+   }
+  ],
+  "roster": [
+   {
+    "tag": "#LG8YC2Y92",
+    "name": "Kingdingeling",
+    "th": 19
+   },
+   {
+    "tag": "#80CLP9QQ0",
+    "name": "hazhir ro",
+    "th": 19
+   },
+   {
+    "tag": "#YU99PU9GQ",
+    "name": "Luka Tate",
+    "th": 19
+   },
+   {
+    "tag": "#G29QC0G0G",
+    "name": "Riesen_Stinker",
+    "th": 19
+   },
+   {
+    "tag": "#2GG9VVGQJ",
+    "name": "Rudi",
+    "th": 19
+   },
+   {
+    "tag": "#2JCQPL89R",
+    "name": "؞۩׀ＰＲ０Ｔ０ＴＹＰＥ׀۩؞",
+    "th": 19
+   },
+   {
+    "tag": "#20PC0PL2L",
+    "name": "Ｍ Λ Ｘ",
+    "th": 19
+   },
+   {
+    "tag": "#J9VRQ882",
+    "name": "RudiV2",
+    "th": 19
+   },
+   {
+    "tag": "#9U20UCLV2",
+    "name": "LokiPhil",
+    "th": 19
+   },
+   {
+    "tag": "#9090P29L9",
+    "name": "Louis™️187",
+    "th": 19
+   },
+   {
+    "tag": "#YL0QYGP0V",
+    "name": "Bassko",
+    "th": 19
+   },
+   {
+    "tag": "#G2YP2GP90",
+    "name": "Ensar",
+    "th": 19
+   },
+   {
+    "tag": "#22L9YGQ2U",
+    "name": "slory",
+    "th": 19
+   },
+   {
+    "tag": "#PYYCP9JY",
+    "name": "ExXtrAkkT",
+    "th": 19
+   },
+   {
+    "tag": "#29GQQY0R8",
+    "name": "Noah",
+    "th": 19
+   },
+   {
+    "tag": "#9CJ9U0LL",
+    "name": "Evil Kruemel",
+    "th": 19
+   },
+   {
+    "tag": "#29Q90RVJ",
+    "name": "David",
+    "th": 19
+   },
+   {
+    "tag": "#PJP0008CV",
+    "name": "AnoNymous",
+    "th": 19
+   },
+   {
+    "tag": "#9J0QP2CU8",
+    "name": "xXDamage",
+    "th": 19
+   },
+   {
+    "tag": "#QJ9L8P8JY",
+    "name": "Hawky",
+    "th": 19
+   },
+   {
+    "tag": "#L9P0UP28",
+    "name": "Killer 2000",
+    "th": 19
+   },
+   {
+    "tag": "#2YRLLG9JC",
+    "name": "Monkey D. Lorik",
+    "th": 19
+   },
+   {
+    "tag": "#G2LR2QVLQ",
+    "name": "Terciero36",
+    "th": 19
+   },
+   {
+    "tag": "#YV0CUGGRL",
+    "name": "Cnyse",
+    "th": 18
+   },
+   {
+    "tag": "#GVJ28PJVY",
+    "name": "HoldRudi",
+    "th": 3
+   }
+  ]
  }
 }
