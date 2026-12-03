@@ -52,10 +52,46 @@
     }
    },
    {
+    "tag": "#G29QC0G0G",
+    "name": "Riesen_Stinker",
+    "th": 19,
+    "pos": 3,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#LG8YC2Y92",
+    "name": "Kingdingeling",
+    "th": 19,
+    "pos": 4,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#9090P29L9",
+    "name": "Louis™️187",
+    "th": 19,
+    "pos": 5,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
     "tag": "#22L9YGQ2U",
     "name": "slory",
     "th": 19,
-    "pos": 3,
+    "pos": 6,
     "attacks": [],
     "def": {
      "n": 0,
@@ -67,7 +103,7 @@
     "tag": "#9CJ9U0LL",
     "name": "Evil Kruemel",
     "th": 19,
-    "pos": 4,
+    "pos": 7,
     "attacks": [],
     "def": {
      "n": 0,
@@ -79,19 +115,7 @@
     "tag": "#9J0QP2CU8",
     "name": "xXDamage",
     "th": 19,
-    "pos": 5,
-    "attacks": [],
-    "def": {
-     "n": 0,
-     "s": null,
-     "p": null
-    }
-   },
-   {
-    "tag": "#L9P0UP28",
-    "name": "Killer 2000",
-    "th": 19,
-    "pos": 6,
+    "pos": 8,
     "attacks": [],
     "def": {
      "n": 0,
@@ -103,7 +127,7 @@
     "tag": "#20PC0PL2L",
     "name": "Ｍ Λ Ｘ",
     "th": 19,
-    "pos": 7,
+    "pos": 9,
     "attacks": [],
     "def": {
      "n": 0,
@@ -115,7 +139,7 @@
     "tag": "#YU99PU9GQ",
     "name": "Luka Tate",
     "th": 19,
-    "pos": 8,
+    "pos": 10,
     "attacks": [],
     "def": {
      "n": 0,
@@ -127,7 +151,7 @@
     "tag": "#9U20UCLV2",
     "name": "LokiPhil",
     "th": 19,
-    "pos": 9,
+    "pos": 11,
     "attacks": [],
     "def": {
      "n": 0,
@@ -139,7 +163,7 @@
     "tag": "#80CLP9QQ0",
     "name": "hazhir ro",
     "th": 19,
-    "pos": 10,
+    "pos": 12,
     "attacks": [],
     "def": {
      "n": 0,
@@ -151,19 +175,7 @@
     "tag": "#PJP0008CV",
     "name": "AnoNymous",
     "th": 19,
-    "pos": 11,
-    "attacks": [],
-    "def": {
-     "n": 0,
-     "s": null,
-     "p": null
-    }
-   },
-   {
-    "tag": "#G2LR2QVLQ",
-    "name": "Terciero36",
-    "th": 19,
-    "pos": 12,
+    "pos": 13,
     "attacks": [],
     "def": {
      "n": 0,
@@ -175,7 +187,7 @@
     "tag": "#29GQQY0R8",
     "name": "Noah",
     "th": 19,
-    "pos": 13,
+    "pos": 14,
     "attacks": [],
     "def": {
      "n": 0,
@@ -186,18 +198,6 @@
    {
     "tag": "#2YRLLG9JC",
     "name": "Monkey D. Lorik",
-    "th": 19,
-    "pos": 14,
-    "attacks": [],
-    "def": {
-     "n": 0,
-     "s": null,
-     "p": null
-    }
-   },
-   {
-    "tag": "#YL0QYGP0V",
-    "name": "Bassko",
     "th": 19,
     "pos": 15,
     "attacks": [],
@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 1,
   "warTag": "#8JY0VY9YC",
-  "snap": "2026-12-03T07:45:55Z"
+  "snap": "2026-12-03T07:50:55Z"
  },
  {
   "id": "war_20261130T212933Z_YCCJJPGQ",
