@@ -1,11 +1,11 @@
 [
  {
-  "id": "cwl_20261201T154651Z_2RJ0VJLG9",
+  "id": "cwl_20261202T154703Z_2PY9YYYUR",
   "type": "cwl",
   "state": "preparation",
-  "prep": "2026-12-01T15:46:51Z",
-  "start": "2026-12-02T15:46:50Z",
-  "end": "2026-12-03T15:46:50Z",
+  "prep": "2026-12-02T15:47:03Z",
+  "start": "2026-12-03T15:47:00Z",
+  "end": "2026-12-04T15:47:00Z",
   "teamSize": 15,
   "apm": 1,
   "us": {
@@ -18,10 +18,10 @@
    "attacks": 0
   },
   "them": {
-   "tag": "#2RJ0VJLG9",
-   "name": "لولو",
-   "badge": "https://api-assets.clashofclans.com/badges/200/q7HhxbgARi5iJSuoXHVM5M-hmF-_9fFR9pvqNl4Pi40.png",
-   "level": 17,
+   "tag": "#2PY9YYYUR",
+   "name": "Akkarienii",
+   "badge": "https://api-assets.clashofclans.com/badges/200/nBlys36uIiYLgqr5rDZsgB6VKV9DIYkZ13Mxy-xjkac.png",
+   "level": 27,
    "stars": 0,
    "pct": 0.0,
    "attacks": 0
@@ -209,9 +209,367 @@
    }
   ],
   "season": "2026-12-01",
+  "round": 2,
+  "warTag": "#8RPUC98VU",
+  "snap": "2026-12-03T04:55:55Z"
+ },
+ {
+  "id": "cwl_20261201T154651Z_2RJ0VJLG9",
+  "type": "cwl",
+  "state": "inWar",
+  "prep": "2026-12-01T15:46:51Z",
+  "start": "2026-12-02T15:46:50Z",
+  "end": "2026-12-03T15:46:50Z",
+  "teamSize": 15,
+  "apm": 1,
+  "us": {
+   "tag": "#2QLJVLYY",
+   "name": "slivki sow",
+   "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
+   "level": 34,
+   "stars": 28,
+   "pct": 72.33,
+   "attacks": 12
+  },
+  "them": {
+   "tag": "#2RJ0VJLG9",
+   "name": "لولو",
+   "badge": "https://api-assets.clashofclans.com/badges/200/q7HhxbgARi5iJSuoXHVM5M-hmF-_9fFR9pvqNl4Pi40.png",
+   "level": 17,
+   "stars": 39,
+   "pct": 86.67,
+   "attacks": 13
+  },
+  "members": [
+   {
+    "tag": "#LPQJQ2RJP",
+    "name": "Denton",
+    "th": 19,
+    "pos": 1,
+    "attacks": [
+     {
+      "d": "#9GUCL92P2",
+      "dn": "الملثم",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 75,
+      "o": 10,
+      "n": 2,
+      "dur": 95
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#Q9JRVCUYY",
+    "name": "Melata",
+    "th": 19,
+    "pos": 2,
+    "attacks": [
+     {
+      "d": "#LL08G9J20",
+      "dn": "حلمگ توصلني❤️₰",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 85,
+      "o": 24,
+      "n": 1,
+      "dur": 180
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#PUCPRP9YV",
+    "name": "малько",
+    "th": 19,
+    "pos": 3,
+    "attacks": [
+     {
+      "d": "#C8Y9YLQC",
+      "dn": "✨رهہـفہ✨",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 5,
+      "n": 3,
+      "dur": 158
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#YRYYYGY90",
+    "name": "naik",
+    "th": 19,
+    "pos": 4,
+    "attacks": [
+     {
+      "d": "#QYQVQQV9P",
+      "dn": "《KARAR 》",
+      "dpos": 4,
+      "dth": 19,
+      "s": 2,
+      "p": 99,
+      "o": 25,
+      "n": 2,
+      "dur": 180
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#9GV90LCR8",
+    "name": "■◇LEGENDARNIY◇■",
+    "th": 19,
+    "pos": 5,
+    "attacks": [
+     {
+      "d": "#GYJLPQPGP",
+      "dn": "A L K A A B I",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 11,
+      "n": 3,
+      "dur": 97
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#PVCPGJL9R",
+    "name": "000Roma000",
+    "th": 19,
+    "pos": 6,
+    "attacks": [],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#P2GULCL8G",
+    "name": "000Sergey000",
+    "th": 19,
+    "pos": 7,
+    "attacks": [],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#2LCGCPR80",
+    "name": "NumTorum",
+    "th": 19,
+    "pos": 8,
+    "attacks": [
+     {
+      "d": "#GLU2VJ2Q8",
+      "dn": "ميار♥️",
+      "dpos": 8,
+      "dth": 19,
+      "s": 2,
+      "p": 77,
+      "o": 12,
+      "n": 2,
+      "dur": 110
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#YCU8JR28U",
+    "name": "SHANARA",
+    "th": 19,
+    "pos": 9,
+    "attacks": [
+     {
+      "d": "#LQ8LQ9VLJ",
+      "dn": "↫؏ـآليۦﺂﻟﻤﻘﺂ۾ֆ♥",
+      "dpos": 9,
+      "dth": 18,
+      "s": 2,
+      "p": 67,
+      "o": 3,
+      "n": 2,
+      "dur": 106
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#QL0J0RY8Q",
+    "name": "Pudge",
+    "th": 19,
+    "pos": 10,
+    "attacks": [
+     {
+      "d": "#PPPC8GQLP",
+      "dn": "☬السلطان يحيى☬",
+      "dpos": 10,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 20,
+      "n": 3,
+      "dur": 116
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#8GGC8UY08",
+    "name": "Super Men",
+    "th": 19,
+    "pos": 11,
+    "attacks": [
+     {
+      "d": "#YQYUUC0LR",
+      "dn": "✨It's my➳blood✨",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 9,
+      "n": 3,
+      "dur": 81
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#LQGGPPC92",
+    "name": "~LuciFer~",
+    "th": 19,
+    "pos": 12,
+    "attacks": [
+     {
+      "d": "#9PR88CCJR",
+      "dn": "☜✯☞الرئيس☜✯☞",
+      "dpos": 12,
+      "dth": 18,
+      "s": 1,
+      "p": 82,
+      "o": 7,
+      "n": 1,
+      "dur": 121
+     }
+    ],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#28Q8J0RYG",
+    "name": "Mi4man",
+    "th": 19,
+    "pos": 13,
+    "attacks": [
+     {
+      "d": "#QPC898QRG",
+      "dn": ":مـ❣ـہيرآلَ",
+      "dpos": 13,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 22,
+      "n": 3,
+      "dur": 108
+     }
+    ],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#LLUP8P8L0",
+    "name": "sleace",
+    "th": 19,
+    "pos": 14,
+    "attacks": [],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#89RL09YL9",
+    "name": "Разрушитель",
+    "th": 18,
+    "pos": 15,
+    "attacks": [
+     {
+      "d": "#QUVQC9QC0",
+      "dn": "The Punisher",
+      "dpos": 15,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 1,
+      "n": 3,
+      "dur": 162
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   }
+  ],
+  "season": "2026-12-01",
   "round": 1,
   "warTag": "#8RPC89J2P",
-  "snap": "2026-12-02T09:58:13Z"
+  "snap": "2026-12-03T04:55:55Z"
  },
  {
   "id": "war_20261128T153540Z_2QRQ820YV",

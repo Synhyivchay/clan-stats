@@ -2,7 +2,7 @@
  {
   "id": "war_20261130T212933Z_YCCJJPGQ",
   "type": "war",
-  "state": "inWar",
+  "state": "warEnded",
   "prep": "2026-11-30T21:29:33Z",
   "start": "2026-12-01T20:29:33Z",
   "end": "2026-12-02T20:29:33Z",
@@ -13,17 +13,17 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 52,
-   "pct": 93.3,
-   "attacks": 20
+   "stars": 60,
+   "pct": 100.0,
+   "attacks": 36
   },
   "them": {
    "tag": "#YCCJJPGQ",
    "name": "☆ آیلل کوشکی ☆",
    "badge": "https://api-assets.clashofclans.com/badges/200/XQ3rACVoBKXIB1wiAzxhUS9qfq3WBj7moLaAupmGEfs.png",
    "level": 25,
-   "stars": 40,
-   "pct": 71.35,
+   "stars": 60,
+   "pct": 100.0,
    "attacks": 20
   },
   "members": [
@@ -498,7 +498,9 @@
     }
    }
   ],
-  "snap": "2026-12-02T09:58:13Z"
+  "snap": "2026-12-02T09:58:13Z",
+  "result": "tie",
+  "partial": true
  },
  {
   "id": "war_20261127T225203Z_92QUCULV",
