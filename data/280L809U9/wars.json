@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-04T16:14:18Z"
+  "snap": "2026-12-04T16:19:18Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 2,
-   "pct": 3.17,
-   "attacks": 1
+   "stars": 8,
+   "pct": 9.83,
+   "attacks": 3
   },
   "them": {
    "tag": "#YRUYG20Q",
@@ -630,7 +630,19 @@
     "name": "ed_sans_123",
     "th": 17,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LQLLQG88U",
+      "dn": "Putu Mbah Suro",
+      "dpos": 18,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 3,
+      "n": 3,
+      "dur": 126
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -690,7 +702,19 @@
     "name": "алексей3",
     "th": 17,
     "pos": 23,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G0RLYVJG2",
+      "dn": "sempak bolong",
+      "dpos": 23,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 2,
+      "n": 3,
+      "dur": 96
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -797,7 +821,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8GLLG8Q29",
-  "snap": "2026-12-04T16:14:18Z"
+  "snap": "2026-12-04T16:19:18Z"
  },
  {
   "id": "cwl_20261202T155951Z_2JQ99RCUV",
