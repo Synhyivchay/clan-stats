@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 2,
   "warTag": "#8JY9PQJGY",
-  "snap": "2026-12-04T18:24:18Z"
+  "snap": "2026-12-04T18:29:18Z"
  },
  {
   "id": "cwl_20261203T053647Z_2QLL8RG92",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 29,
-   "pct": 64.6,
-   "attacks": 10
+   "stars": 32,
+   "pct": 71.27,
+   "attacks": 11
   },
   "them": {
    "tag": "#2QLL8RG92",
@@ -438,7 +438,19 @@
     "name": "LokiPhil",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9JYC0RUVY",
+      "dn": "Bazid",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 23,
+      "n": 3,
+      "dur": 169
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -545,7 +557,7 @@
   "season": "2026-12-03",
   "round": 1,
   "warTag": "#8JY0VY9YC",
-  "snap": "2026-12-04T18:24:18Z"
+  "snap": "2026-12-04T18:29:18Z"
  },
  {
   "id": "war_20261130T212933Z_YCCJJPGQ",
