@@ -595,7 +595,8 @@
   "wars": {
    "#8GL8RL9UR": "cwl_20261201T155947Z_2GVGYCPCP",
    "#8GLPPPLQ9": "cwl_20261202T155951Z_2JQ99RCUV",
-   "#8GLLG8Q29": "cwl_20261203T161228Z_YRUYG20Q"
+   "#8GLLG8Q29": "cwl_20261203T161228Z_YRUYG20Q",
+   "#8GLGCR2UR": "cwl_20261204T161239Z_2YG0YRY22"
   },
   "others": {
    "#8GL8RL8GY": {
@@ -684,7 +685,7 @@
    },
    "#8GLLG8GYQ": {
     "round": 3,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#2GVGYCPCP",
      "stars": 0,
@@ -698,7 +699,7 @@
    },
    "#8GLLG8RRC": {
     "round": 3,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#280P2JVLQ",
      "stars": 0,
@@ -712,7 +713,7 @@
    },
    "#8GLLG8C02": {
     "round": 3,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#9GV2GYUQ",
      "stars": 0,
@@ -720,6 +721,48 @@
     },
     "b": {
      "tag": "#2LLCUQRGG",
+     "stars": 0,
+     "pct": 0.0
+    }
+   },
+   "#8GLGCGVP2": {
+    "round": 4,
+    "state": "preparation",
+    "a": {
+     "tag": "#280P2JVLQ",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#2GVGYCPCP",
+     "stars": 0,
+     "pct": 0.0
+    }
+   },
+   "#8GLGCR0GY": {
+    "round": 4,
+    "state": "preparation",
+    "a": {
+     "tag": "#YRUYG20Q",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#2LLCUQRGG",
+     "stars": 0,
+     "pct": 0.0
+    }
+   },
+   "#8GLGCRPQ9": {
+    "round": 4,
+    "state": "preparation",
+    "a": {
+     "tag": "#2JQ99RCUV",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#9GV2GYUQ",
      "stars": 0,
      "pct": 0.0
     }
