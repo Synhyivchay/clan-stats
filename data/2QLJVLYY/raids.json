@@ -1,5 +1,26 @@
 [
  {
+  "id": "2026-12-04",
+  "state": "ongoing",
+  "start": "2026-12-04T07:00:00Z",
+  "end": "2026-12-07T07:00:00Z",
+  "loot": 3120,
+  "raids": 0,
+  "attacks": 1,
+  "districts": 0,
+  "offReward": 0,
+  "defReward": 0,
+  "members": [
+   {
+    "tag": "#YPR9QR0G8",
+    "name": "hunter",
+    "a": 1,
+    "lim": 5,
+    "loot": 3120
+   }
+  ]
+ },
+ {
   "id": "2026-11-27",
   "state": "ended",
   "start": "2026-11-27T07:00:00Z",
