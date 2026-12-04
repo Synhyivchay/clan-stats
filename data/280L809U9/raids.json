@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 278067,
+  "loot": 284657,
   "raids": 3,
-  "attacks": 64,
+  "attacks": 66,
   "districts": 27,
   "offReward": 0,
   "defReward": 0,
@@ -89,6 +89,13 @@
     "loot": 14491
    },
    {
+    "tag": "#YJ9UPVQ2G",
+    "name": "over_lord",
+    "a": 2,
+    "lim": 5,
+    "loot": 6590
+   },
+   {
     "tag": "#GRGRRJLR9",
     "name": "prime",
     "a": 1,
@@ -101,13 +108,6 @@
     "a": 1,
     "lim": 6,
     "loot": 1081
-   },
-   {
-    "tag": "#YJ9UPVQ2G",
-    "name": "over_lord",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
