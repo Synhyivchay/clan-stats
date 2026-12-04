@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 2,
   "warTag": "#8JY9PQJGY",
-  "snap": "2026-12-04T10:59:02Z"
+  "snap": "2026-12-04T11:04:02Z"
  },
  {
   "id": "cwl_20261203T053647Z_2QLL8RG92",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 20,
-   "pct": 44.6,
-   "attacks": 7
+   "stars": 23,
+   "pct": 51.27,
+   "attacks": 8
   },
   "them": {
    "tag": "#2QLL8RG92",
@@ -426,7 +426,19 @@
     "name": "hazhir ro",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LC82QLVV9",
+      "dn": "YOKSUL2",
+      "dpos": 14,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 17,
+      "n": 3,
+      "dur": 99
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -509,7 +521,7 @@
   "season": "2026-12-03",
   "round": 1,
   "warTag": "#8JY0VY9YC",
-  "snap": "2026-12-04T10:59:02Z"
+  "snap": "2026-12-04T11:04:02Z"
  },
  {
   "id": "war_20261130T212933Z_YCCJJPGQ",
