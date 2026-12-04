@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 329075,
+  "loot": 347202,
   "raids": 3,
-  "attacks": 76,
-  "districts": 29,
+  "attacks": 81,
+  "districts": 31,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -17,6 +17,13 @@
     "a": 6,
     "lim": 6,
     "loot": 33620
+   },
+   {
+    "tag": "#YRYYYGY90",
+    "name": "naik",
+    "a": 6,
+    "lim": 6,
+    "loot": 33108
    },
    {
     "tag": "#89RL09YL9",
@@ -52,13 +59,6 @@
     "a": 6,
     "lim": 6,
     "loot": 26355
-   },
-   {
-    "tag": "#YRYYYGY90",
-    "name": "naik",
-    "a": 5,
-    "lim": 6,
-    "loot": 26098
    },
    {
     "tag": "#YPR9QR0G8",
@@ -105,9 +105,9 @@
    {
     "tag": "#YRQQ80QQ",
     "name": "nurik",
-    "a": 1,
-    "lim": 5,
-    "loot": 2510
+    "a": 5,
+    "lim": 6,
+    "loot": 13627
    }
   ]
  },
