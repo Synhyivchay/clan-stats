@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 2,
   "warTag": "#8JY9PQJGY",
-  "snap": "2026-12-04T06:54:02Z"
+  "snap": "2026-12-04T06:59:02Z"
  },
  {
   "id": "cwl_20261203T053647Z_2QLL8RG92",
@@ -227,18 +227,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 3,
-   "pct": 6.67,
-   "attacks": 1
+   "stars": 6,
+   "pct": 13.33,
+   "attacks": 2
   },
   "them": {
    "tag": "#2QLL8RG92",
    "name": "TITAN 63",
    "badge": "https://api-assets.clashofclans.com/badges/200/eXT_SK7puEb6jObR4Kbdzvvm-yldGkCqGzD-VB_Q2os.png",
    "level": 26,
-   "stars": 3,
-   "pct": 6.67,
-   "attacks": 1
+   "stars": 6,
+   "pct": 13.33,
+   "attacks": 2
   },
   "members": [
    {
@@ -320,9 +320,9 @@
     "pos": 7,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -426,7 +426,19 @@
     "name": "Bassko",
     "th": 19,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9CR8UGJUG",
+      "dn": "UltrAslan",
+      "dpos": 15,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 3,
+      "n": 3,
+      "dur": 116
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -437,7 +449,7 @@
   "season": "2026-12-03",
   "round": 1,
   "warTag": "#8JY0VY9YC",
-  "snap": "2026-12-04T06:54:02Z"
+  "snap": "2026-12-04T06:59:02Z"
  },
  {
   "id": "war_20261130T212933Z_YCCJJPGQ",
