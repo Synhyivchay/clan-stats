@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8RY20VCVG",
-  "snap": "2026-12-04T09:09:02Z"
+  "snap": "2026-12-04T09:14:02Z"
  },
  {
   "id": "cwl_20261202T154703Z_2PY9YYYUR",
@@ -236,9 +236,9 @@
    "name": "Akkarienii",
    "badge": "https://api-assets.clashofclans.com/badges/200/nBlys36uIiYLgqr5rDZsgB6VKV9DIYkZ13Mxy-xjkac.png",
    "level": 27,
-   "stars": 19,
-   "pct": 43.4,
-   "attacks": 7
+   "stars": 22,
+   "pct": 50.07,
+   "attacks": 8
   },
   "members": [
    {
@@ -404,9 +404,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -569,7 +569,7 @@
   "season": "2026-12-01",
   "round": 2,
   "warTag": "#8RPUC98VU",
-  "snap": "2026-12-04T09:09:02Z"
+  "snap": "2026-12-04T09:14:02Z"
  },
  {
   "id": "cwl_20261201T154651Z_2RJ0VJLG9",
