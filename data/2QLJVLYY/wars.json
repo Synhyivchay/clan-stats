@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-04T16:19:18Z"
+  "snap": "2026-12-04T16:24:18Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
@@ -236,9 +236,9 @@
    "name": "Türk Ordusu",
    "badge": "https://api-assets.clashofclans.com/badges/200/5t1fTtIpg7Bedf_WSe6obruMZa3yu4i08UOOv2ZkoSo.png",
    "level": 14,
-   "stars": 8,
-   "pct": 19.93,
-   "attacks": 3
+   "stars": 11,
+   "pct": 26.6,
+   "attacks": 4
   },
   "members": [
    {
@@ -260,9 +260,9 @@
     "pos": 2,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -461,7 +461,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8RY20VCVG",
-  "snap": "2026-12-04T16:19:18Z"
+  "snap": "2026-12-04T16:24:18Z"
  },
  {
   "id": "cwl_20261202T154703Z_2PY9YYYUR",
