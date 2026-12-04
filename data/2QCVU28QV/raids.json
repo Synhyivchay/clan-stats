@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 104052,
-  "raids": 0,
-  "attacks": 28,
-  "districts": 8,
+  "loot": 128345,
+  "raids": 1,
+  "attacks": 33,
+  "districts": 10,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#2YRLLG9JC",
+    "name": "Monkey D. Lorik",
+    "a": 6,
+    "lim": 6,
+    "loot": 24062
+   },
    {
     "tag": "#CCLJJJ80",
     "name": "受理freestyle",
@@ -40,11 +47,11 @@
     "loot": 11763
    },
    {
-    "tag": "#2YRLLG9JC",
-    "name": "Monkey D. Lorik",
-    "a": 3,
-    "lim": 5,
-    "loot": 10840
+    "tag": "#QUUCY9VYQ",
+    "name": "Marc",
+    "a": 2,
+    "lim": 6,
+    "loot": 11071
    },
    {
     "tag": "#9U20UCLV2",
