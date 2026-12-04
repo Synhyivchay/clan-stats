@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-04T15:54:18Z"
+  "snap": "2026-12-04T15:59:18Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
@@ -227,9 +227,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 3,
+   "pct": 6.67,
+   "attacks": 1
   },
   "them": {
    "tag": "#2RQJY08Y",
@@ -414,7 +414,19 @@
     "name": "Разрушитель",
     "th": 18,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GJU8822UG",
+      "dn": "BERKAY<67>-2",
+      "dpos": 15,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 1,
+      "n": 3,
+      "dur": 164
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -425,12 +437,12 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8RY20VCVG",
-  "snap": "2026-12-04T15:54:18Z"
+  "snap": "2026-12-04T15:59:18Z"
  },
  {
   "id": "cwl_20261202T154703Z_2PY9YYYUR",
   "type": "cwl",
-  "state": "inWar",
+  "state": "warEnded",
   "prep": "2026-12-02T15:47:03Z",
   "start": "2026-12-03T15:47:00Z",
   "end": "2026-12-04T15:47:00Z",
@@ -816,6 +828,7 @@
     }
    }
   ],
+  "result": "win",
   "season": "2026-12-01",
   "round": 2,
   "warTag": "#8RPUC98VU",
