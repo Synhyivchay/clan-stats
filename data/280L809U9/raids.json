@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 37730,
+  "loot": 69329,
   "raids": 0,
-  "attacks": 11,
-  "districts": 3,
+  "attacks": 17,
+  "districts": 5,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#LRR9VR0CY",
+    "name": "Begbus",
+    "a": 5,
+    "lim": 6,
+    "loot": 28494
+   },
    {
     "tag": "#QG29GRYJR",
     "name": "JEKA",
@@ -21,9 +28,9 @@
    {
     "tag": "#GUPG2L9RL",
     "name": "Х҉А҉О҉С҉",
-    "a": 5,
+    "a": 6,
     "lim": 6,
-    "loot": 11934
+    "loot": 15039
    }
   ]
  },
