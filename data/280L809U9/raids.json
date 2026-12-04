@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 184045,
+  "loot": 187595,
   "raids": 1,
-  "attacks": 44,
+  "attacks": 45,
   "districts": 17,
   "offReward": 0,
   "defReward": 0,
@@ -61,18 +61,18 @@
     "loot": 15039
    },
    {
+    "tag": "#QUULVGRYQ",
+    "name": "MR.KING",
+    "a": 2,
+    "lim": 5,
+    "loot": 3550
+   },
+   {
     "tag": "#GRULLYL0L",
     "name": "alijon",
     "a": 1,
     "lim": 6,
     "loot": 1081
-   },
-   {
-    "tag": "#QUULVGRYQ",
-    "name": "MR.KING",
-    "a": 1,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
