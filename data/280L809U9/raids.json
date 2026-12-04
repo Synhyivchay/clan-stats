@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 79075,
+  "loot": 93065,
   "raids": 0,
-  "attacks": 19,
-  "districts": 7,
+  "attacks": 23,
+  "districts": 8,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -26,18 +26,18 @@
     "loot": 25796
    },
    {
+    "tag": "#GRQC2829L",
+    "name": "ed_sans_123",
+    "a": 5,
+    "lim": 6,
+    "loot": 20696
+   },
+   {
     "tag": "#GUPG2L9RL",
     "name": "Х҉А҉О҉С҉",
     "a": 6,
     "lim": 6,
     "loot": 15039
-   },
-   {
-    "tag": "#GRQC2829L",
-    "name": "ed_sans_123",
-    "a": 1,
-    "lim": 6,
-    "loot": 6706
    }
   ]
  },
