@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 172612,
+  "loot": 182423,
   "raids": 1,
-  "attacks": 37,
-  "districts": 16,
+  "attacks": 40,
+  "districts": 17,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -17,6 +17,13 @@
     "a": 6,
     "lim": 6,
     "loot": 33620
+   },
+   {
+    "tag": "#89RL09YL9",
+    "name": "Разрушитель",
+    "a": 6,
+    "lim": 6,
+    "loot": 31302
    },
    {
     "tag": "#8GGC8UY08",
@@ -31,13 +38,6 @@
     "a": 6,
     "lim": 6,
     "loot": 26355
-   },
-   {
-    "tag": "#89RL09YL9",
-    "name": "Разрушитель",
-    "a": 5,
-    "lim": 6,
-    "loot": 26057
    },
    {
     "tag": "#YPR9QR0G8",
@@ -59,6 +59,13 @@
     "a": 2,
     "lim": 6,
     "loot": 11277
+   },
+   {
+    "tag": "#YR908CCLC",
+    "name": "sridhar",
+    "a": 2,
+    "lim": 6,
+    "loot": 4566
    }
   ]
  },
