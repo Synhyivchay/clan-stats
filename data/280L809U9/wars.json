@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-04T18:39:18Z"
+  "snap": "2026-12-04T18:44:18Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
@@ -407,18 +407,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 18,
-   "pct": 22.53,
-   "attacks": 7
+   "stars": 21,
+   "pct": 25.87,
+   "attacks": 8
   },
   "them": {
    "tag": "#YRUYG20Q",
    "name": "baladewa",
    "badge": "https://api-assets.clashofclans.com/badges/200/BHYg7iv5UQhXjXAlxB3SNK2YUSpd_lxg3lZg0E01w9o.png",
    "level": 30,
-   "stars": 1,
-   "pct": 2.43,
-   "attacks": 1
+   "stars": 4,
+   "pct": 5.77,
+   "attacks": 2
   },
   "members": [
    {
@@ -618,7 +618,19 @@
     "name": "MR.KING",
     "th": 18,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2LLJGCU9Q",
+      "dn": "◀jagad⭐satria▶",
+      "dpos": 16,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 10,
+      "n": 3,
+      "dur": 129
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -860,16 +872,16 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    }
   ],
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8GLLG8Q29",
-  "snap": "2026-12-04T18:39:18Z"
+  "snap": "2026-12-04T18:44:18Z"
  },
  {
   "id": "cwl_20261202T155951Z_2JQ99RCUV",
