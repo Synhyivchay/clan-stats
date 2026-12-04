@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 282151,
+  "loot": 288341,
   "raids": 2,
-  "attacks": 64,
+  "attacks": 66,
   "districts": 26,
   "offReward": 0,
   "defReward": 0,
@@ -91,9 +91,9 @@
    {
     "tag": "#QUGLJVJP9",
     "name": "ТЕЛЕПУЗИК",
-    "a": 0,
+    "a": 2,
     "lim": 5,
-    "loot": 0
+    "loot": 6190
    }
   ]
  },

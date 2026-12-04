@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 227258,
+  "loot": 242607,
   "raids": 2,
-  "attacks": 53,
-  "districts": 21,
+  "attacks": 56,
+  "districts": 23,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -31,6 +31,13 @@
     "a": 6,
     "lim": 6,
     "loot": 28858
+   },
+   {
+    "tag": "#Y9YQV8CUR",
+    "name": "GURU RANDHAWA",
+    "a": 6,
+    "lim": 6,
+    "loot": 27495
    },
    {
     "tag": "#GRQC2829L",
@@ -61,13 +68,6 @@
     "loot": 21710
    },
    {
-    "tag": "#Y9YQV8CUR",
-    "name": "GURU RANDHAWA",
-    "a": 5,
-    "lim": 6,
-    "loot": 21503
-   },
-   {
     "tag": "#GUPG2L9RL",
     "name": "Х҉А҉О҉С҉",
     "a": 6,
@@ -75,18 +75,18 @@
     "loot": 15039
    },
    {
+    "tag": "#GC0V2V2Y0",
+    "name": "sgrassi",
+    "a": 2,
+    "lim": 6,
+    "loot": 9357
+   },
+   {
     "tag": "#GRULLYL0L",
     "name": "alijon",
     "a": 1,
     "lim": 6,
     "loot": 1081
-   },
-   {
-    "tag": "#GC0V2V2Y0",
-    "name": "sgrassi",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
