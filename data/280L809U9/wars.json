@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8GLLG8Q29",
-  "snap": "2026-12-04T08:59:02Z"
+  "snap": "2026-12-04T09:04:02Z"
  },
  {
   "id": "cwl_20261202T155951Z_2JQ99RCUV",
@@ -416,9 +416,9 @@
    "name": "Templarios ⚔️",
    "badge": "https://api-assets.clashofclans.com/badges/200/a75gMH0xFcq902gwIjRXNYYDQBN1LD-9Xe2EN5Tjzlc.png",
    "level": 17,
-   "stars": 64,
-   "pct": 80.63,
-   "attacks": 27
+   "stars": 66,
+   "pct": 83.8,
+   "attacks": 28
   },
   "members": [
    {
@@ -464,9 +464,9 @@
     "pos": 3,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 95
     }
    },
    {
@@ -1025,7 +1025,7 @@
   "season": "2026-12-01",
   "round": 2,
   "warTag": "#8GLPPPLQ9",
-  "snap": "2026-12-04T08:59:02Z"
+  "snap": "2026-12-04T09:04:02Z"
  },
  {
   "id": "cwl_20261201T155947Z_2GVGYCPCP",
