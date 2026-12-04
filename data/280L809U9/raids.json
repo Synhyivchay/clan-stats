@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 99285,
-  "raids": 0,
-  "attacks": 24,
-  "districts": 8,
+  "loot": 100366,
+  "raids": 1,
+  "attacks": 25,
+  "districts": 9,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -38,6 +38,13 @@
     "a": 6,
     "lim": 6,
     "loot": 15039
+   },
+   {
+    "tag": "#GRULLYL0L",
+    "name": "alijon",
+    "a": 1,
+    "lim": 6,
+    "loot": 1081
    }
   ]
  },
