@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 162583,
+  "loot": 172612,
   "raids": 1,
-  "attacks": 35,
-  "districts": 15,
+  "attacks": 37,
+  "districts": 16,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -33,6 +33,13 @@
     "loot": 26355
    },
    {
+    "tag": "#89RL09YL9",
+    "name": "Разрушитель",
+    "a": 5,
+    "lim": 6,
+    "loot": 26057
+   },
+   {
     "tag": "#YPR9QR0G8",
     "name": "hunter",
     "a": 6,
@@ -45,13 +52,6 @@
     "a": 6,
     "lim": 6,
     "loot": 21731
-   },
-   {
-    "tag": "#89RL09YL9",
-    "name": "Разрушитель",
-    "a": 3,
-    "lim": 6,
-    "loot": 16028
    },
    {
     "tag": "#PUCPRP9YV",
