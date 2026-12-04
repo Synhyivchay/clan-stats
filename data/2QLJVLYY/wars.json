@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-04T20:19:18Z"
+  "snap": "2026-12-04T22:28:47Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
@@ -227,9 +227,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 20,
-   "pct": 44.87,
-   "attacks": 7
+   "stars": 24,
+   "pct": 55.6,
+   "attacks": 9
   },
   "them": {
    "tag": "#2RQJY08Y",
@@ -246,7 +246,19 @@
     "name": "Denton",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#U80GQ08J",
+      "dn": "Xryon",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 23,
+      "n": 3,
+      "dur": 65
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -378,7 +390,19 @@
     "name": "SHANARA",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2PRU9LJ88",
+      "dn": ">>{BERKAY}<<67>",
+      "dpos": 9,
+      "dth": 19,
+      "s": 1,
+      "p": 61,
+      "o": 22,
+      "n": 1,
+      "dur": 72
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -509,7 +533,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8RY20VCVG",
-  "snap": "2026-12-04T20:19:18Z"
+  "snap": "2026-12-04T22:28:47Z"
  },
  {
   "id": "cwl_20261202T154703Z_2PY9YYYUR",

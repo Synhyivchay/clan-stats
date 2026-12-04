@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 351378,
+  "loot": 373442,
   "raids": 3,
-  "attacks": 82,
-  "districts": 32,
+  "attacks": 88,
+  "districts": 34,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -66,6 +66,13 @@
     "a": 6,
     "lim": 6,
     "loot": 24134
+   },
+   {
+    "tag": "#LPQJQ2RJP",
+    "name": "Denton",
+    "a": 6,
+    "lim": 6,
+    "loot": 22064
    },
    {
     "tag": "#PUCPRP9YV",

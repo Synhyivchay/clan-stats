@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-04T20:19:18Z"
+  "snap": "2026-12-04T22:28:47Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 27,
-   "pct": 32.53,
-   "attacks": 10
+   "stars": 35,
+   "pct": 42.13,
+   "attacks": 13
   },
   "them": {
    "tag": "#YRUYG20Q",
@@ -558,7 +558,19 @@
     "name": "ㅤㅤㅤㅤ",
     "th": 18,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#C08P0PV2",
+      "dn": "ariez",
+      "dpos": 10,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 15,
+      "n": 3,
+      "dur": 87
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -570,7 +582,19 @@
     "name": "DimagFM",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2GUY00CPG",
+      "dn": "the belex",
+      "dpos": 11,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 16,
+      "n": 3,
+      "dur": 111
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -810,7 +834,19 @@
     "name": "салфетка",
     "th": 16,
     "pos": 25,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L9CUCVJJY",
+      "dn": "MAULANA",
+      "dpos": 25,
+      "dth": 18,
+      "s": 2,
+      "p": 88,
+      "o": 14,
+      "n": 2,
+      "dur": 165
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -905,7 +941,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8GLLG8Q29",
-  "snap": "2026-12-04T20:19:18Z"
+  "snap": "2026-12-04T22:28:47Z"
  },
  {
   "id": "cwl_20261202T155951Z_2JQ99RCUV",
