@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 272933,
-  "raids": 2,
-  "attacks": 63,
-  "districts": 26,
+  "loot": 278067,
+  "raids": 3,
+  "attacks": 64,
+  "districts": 27,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -84,9 +84,9 @@
    {
     "tag": "#GC0V2V2Y0",
     "name": "sgrassi",
-    "a": 2,
+    "a": 3,
     "lim": 6,
-    "loot": 9357
+    "loot": 14491
    },
    {
     "tag": "#GRGRRJLR9",
