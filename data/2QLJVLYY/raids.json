@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 292767,
+  "loot": 298132,
   "raids": 3,
-  "attacks": 67,
+  "attacks": 69,
   "districts": 27,
   "offReward": 0,
   "defReward": 0,
@@ -82,18 +82,18 @@
     "loot": 21072
    },
    {
+    "tag": "#QUGLJVJP9",
+    "name": "ТЕЛЕПУЗИК",
+    "a": 5,
+    "lim": 6,
+    "loot": 15981
+   },
+   {
     "tag": "#YR908CCLC",
     "name": "sridhar",
     "a": 6,
     "lim": 6,
     "loot": 14801
-   },
-   {
-    "tag": "#QUGLJVJP9",
-    "name": "ТЕЛЕПУЗИК",
-    "a": 3,
-    "lim": 6,
-    "loot": 10616
    }
   ]
  },
