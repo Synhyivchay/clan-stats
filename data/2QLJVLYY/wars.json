@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-04T19:34:18Z"
+  "snap": "2026-12-04T19:44:18Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
@@ -227,9 +227,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 11,
-   "pct": 24.87,
-   "attacks": 4
+   "stars": 14,
+   "pct": 31.53,
+   "attacks": 5
   },
   "them": {
    "tag": "#2RQJY08Y",
@@ -390,7 +390,19 @@
     "name": "Super Men",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q8JG8QPGL",
+      "dn": "atmaca",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 18,
+      "n": 3,
+      "dur": 93
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -473,7 +485,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8RY20VCVG",
-  "snap": "2026-12-04T19:34:18Z"
+  "snap": "2026-12-04T19:44:18Z"
  },
  {
   "id": "cwl_20261202T154703Z_2PY9YYYUR",
