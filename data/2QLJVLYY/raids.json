@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 72786,
+  "loot": 81327,
   "raids": 0,
-  "attacks": 16,
-  "districts": 5,
+  "attacks": 18,
+  "districts": 6,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -26,18 +26,18 @@
     "loot": 24134
    },
    {
+    "tag": "#9GV90LCR8",
+    "name": "■◇LEGENDARNIY◇■",
+    "a": 4,
+    "lim": 6,
+    "loot": 19561
+   },
+   {
     "tag": "#PUCPRP9YV",
     "name": "малько",
     "a": 2,
     "lim": 6,
     "loot": 11277
-   },
-   {
-    "tag": "#9GV90LCR8",
-    "name": "■◇LEGENDARNIY◇■",
-    "a": 2,
-    "lim": 5,
-    "loot": 11020
    }
   ]
  },
