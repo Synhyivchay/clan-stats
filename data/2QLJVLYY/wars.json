@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-04T15:59:18Z"
+  "snap": "2026-12-04T16:04:18Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
@@ -227,9 +227,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 3,
-   "pct": 6.67,
-   "attacks": 1
+   "stars": 6,
+   "pct": 13.33,
+   "attacks": 2
   },
   "them": {
    "tag": "#2RQJY08Y",
@@ -282,7 +282,19 @@
     "name": "naik",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#U8GRGQ8Q",
+      "dn": "《KAAN 37》",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 2,
+      "n": 3,
+      "dur": 165
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -437,7 +449,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8RY20VCVG",
-  "snap": "2026-12-04T15:59:18Z"
+  "snap": "2026-12-04T16:04:18Z"
  },
  {
   "id": "cwl_20261202T154703Z_2PY9YYYUR",

@@ -391,12 +391,12 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8GLLG8Q29",
-  "snap": "2026-12-04T15:59:18Z"
+  "snap": "2026-12-04T16:04:18Z"
  },
  {
   "id": "cwl_20261202T155951Z_2JQ99RCUV",
   "type": "cwl",
-  "state": "inWar",
+  "state": "warEnded",
   "prep": "2026-12-02T15:59:51Z",
   "start": "2026-12-03T15:59:49Z",
   "end": "2026-12-04T15:59:49Z",
@@ -1142,6 +1142,7 @@
     }
    }
   ],
+  "result": "win",
   "season": "2026-12-01",
   "round": 2,
   "warTag": "#8GLPPPLQ9",
