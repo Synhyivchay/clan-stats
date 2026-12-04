@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8GLLG8Q29",
-  "snap": "2026-12-04T11:29:02Z"
+  "snap": "2026-12-04T14:44:18Z"
  },
  {
   "id": "cwl_20261202T155951Z_2JQ99RCUV",
@@ -407,18 +407,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 53,
-   "pct": 63.23,
-   "attacks": 20
+   "stars": 79,
+   "pct": 94.6,
+   "attacks": 30
   },
   "them": {
    "tag": "#2JQ99RCUV",
    "name": "Templarios ⚔️",
    "badge": "https://api-assets.clashofclans.com/badges/200/a75gMH0xFcq902gwIjRXNYYDQBN1LD-9Xe2EN5Tjzlc.png",
    "level": 17,
-   "stars": 69,
-   "pct": 87.13,
-   "attacks": 29
+   "stars": 72,
+   "pct": 90.47,
+   "attacks": 30
   },
   "members": [
    {
@@ -450,7 +450,19 @@
     "name": "Patrik",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2QJ2YYGLG",
+      "dn": "ZDistraction",
+      "dpos": 2,
+      "dth": 19,
+      "s": 2,
+      "p": 70,
+      "o": 53,
+      "n": 2,
+      "dur": 170
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -462,7 +474,19 @@
     "name": "F.A.N.T.O.M",
     "th": 18,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YPRY8JQ8",
+      "dn": "_<[B0Lo]>_",
+      "dpos": 3,
+      "dth": 19,
+      "s": 2,
+      "p": 93,
+      "o": 52,
+      "n": 2,
+      "dur": 144
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -522,7 +546,19 @@
     "name": "Relax",
     "th": 18,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#292PY0YCY",
+      "dn": "josi",
+      "dpos": 6,
+      "dth": 19,
+      "s": 2,
+      "p": 85,
+      "o": 54,
+      "n": 2,
+      "dur": 133
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -534,7 +570,19 @@
     "name": "OO REEBOK OO",
     "th": 18,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GYVU9JRRJ",
+      "dn": "Shura",
+      "dpos": 7,
+      "dth": 19,
+      "s": 2,
+      "p": 93,
+      "o": 55,
+      "n": 2,
+      "dur": 174
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -546,7 +594,19 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YQQJ89008",
+      "dn": "Oscar 95",
+      "dpos": 8,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 58,
+      "n": 3,
+      "dur": 146
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -630,7 +690,19 @@
     "name": "Stars",
     "th": 18,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QU9RLQ8CY",
+      "dn": "cacho",
+      "dpos": 12,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 59,
+      "n": 3,
+      "dur": 131
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -642,7 +714,19 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L08VQQ8U",
+      "dn": "leonel $",
+      "dpos": 13,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 57,
+      "n": 3,
+      "dur": 102
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -678,7 +762,19 @@
     "name": "Boston",
     "th": 18,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G2ULVCUQ9",
+      "dn": "MatiR1",
+      "dpos": 15,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 56,
+      "n": 3,
+      "dur": 85
+     }
+    ],
     "def": {
      "n": 1,
      "s": 1,
@@ -834,11 +930,23 @@
     "name": "Dream®",
     "th": 17,
     "pos": 22,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#22P8C0CUC",
+      "dn": "Barrantes",
+      "dpos": 22,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 60,
+      "n": 3,
+      "dur": 154
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -966,7 +1074,19 @@
     "name": "Johan",
     "th": 16,
     "pos": 28,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2J9C0UYLY",
+      "dn": "JoJuTa",
+      "dpos": 28,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 50,
+      "n": 3,
+      "dur": 105
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -1025,7 +1145,7 @@
   "season": "2026-12-01",
   "round": 2,
   "warTag": "#8GLPPPLQ9",
-  "snap": "2026-12-04T11:29:02Z"
+  "snap": "2026-12-04T14:44:18Z"
  },
  {
   "id": "cwl_20261201T155947Z_2GVGYCPCP",

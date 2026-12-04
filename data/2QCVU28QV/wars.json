@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 2,
   "warTag": "#8JY9PQJGY",
-  "snap": "2026-12-04T11:29:02Z"
+  "snap": "2026-12-04T14:44:18Z"
  },
  {
   "id": "cwl_20261203T053647Z_2QLL8RG92",
@@ -227,18 +227,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 23,
-   "pct": 51.27,
-   "attacks": 8
+   "stars": 29,
+   "pct": 64.6,
+   "attacks": 10
   },
   "them": {
    "tag": "#2QLL8RG92",
    "name": "TITAN 63",
    "badge": "https://api-assets.clashofclans.com/badges/200/eXT_SK7puEb6jObR4Kbdzvvm-yldGkCqGzD-VB_Q2os.png",
    "level": 26,
-   "stars": 25,
-   "pct": 57.6,
-   "attacks": 9
+   "stars": 28,
+   "pct": 64.27,
+   "attacks": 10
   },
   "members": [
    {
@@ -294,7 +294,19 @@
     "name": "Kingdingeling",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2U020J8J8",
+      "dn": "♣️•ßOZOOĞLU•♣️",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 20,
+      "n": 3,
+      "dur": 140
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -402,7 +414,19 @@
     "name": "Luka Tate",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#20PG2QR2L",
+      "dn": "ÇILGIN TÜRK",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 19,
+      "n": 3,
+      "dur": 89
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -488,9 +512,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -521,7 +545,7 @@
   "season": "2026-12-03",
   "round": 1,
   "warTag": "#8JY0VY9YC",
-  "snap": "2026-12-04T11:29:02Z"
+  "snap": "2026-12-04T14:44:18Z"
  },
  {
   "id": "war_20261130T212933Z_YCCJJPGQ",

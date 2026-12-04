@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8RY20VCVG",
-  "snap": "2026-12-04T11:29:02Z"
+  "snap": "2026-12-04T14:44:18Z"
  },
  {
   "id": "cwl_20261202T154703Z_2PY9YYYUR",
@@ -227,18 +227,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 37,
-   "pct": 84.87,
-   "attacks": 13
+   "stars": 42,
+   "pct": 98.13,
+   "attacks": 15
   },
   "them": {
    "tag": "#2PY9YYYUR",
    "name": "Akkarienii",
    "badge": "https://api-assets.clashofclans.com/badges/200/nBlys36uIiYLgqr5rDZsgB6VKV9DIYkZ13Mxy-xjkac.png",
    "level": 27,
-   "stars": 22,
-   "pct": 50.07,
-   "attacks": 8
+   "stars": 36,
+   "pct": 82.67,
+   "attacks": 13
   },
   "members": [
    {
@@ -366,7 +366,19 @@
     "name": "000Roma000",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YUUV9JUQ2",
+      "dn": "Venus",
+      "dpos": 10,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 28,
+      "n": 3,
+      "dur": 117
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -378,7 +390,19 @@
     "name": "000Sergey000",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q2ULYU2J2",
+      "dn": "DR JOHN2",
+      "dpos": 7,
+      "dth": 19,
+      "s": 2,
+      "p": 99,
+      "o": 27,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -428,9 +452,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -452,9 +476,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -476,9 +500,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 89
     }
    },
    {
@@ -500,9 +524,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -524,9 +548,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -581,7 +605,7 @@
   "season": "2026-12-01",
   "round": 2,
   "warTag": "#8RPUC98VU",
-  "snap": "2026-12-04T11:29:02Z"
+  "snap": "2026-12-04T14:44:18Z"
  },
  {
   "id": "cwl_20261201T154651Z_2RJ0VJLG9",

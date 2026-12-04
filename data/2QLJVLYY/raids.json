@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 192658,
-  "raids": 1,
-  "attacks": 44,
-  "districts": 17,
+  "loot": 282151,
+  "raids": 2,
+  "attacks": 64,
+  "districts": 26,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -26,11 +26,25 @@
     "loot": 31302
    },
    {
+    "tag": "#YRVR292UG",
+    "name": "Адик",
+    "a": 6,
+    "lim": 6,
+    "loot": 30126
+   },
+   {
     "tag": "#8GGC8UY08",
     "name": "Super Men",
     "a": 6,
     "lim": 6,
     "loot": 29438
+   },
+   {
+    "tag": "#R9G0GPQ0L",
+    "name": "тодороки",
+    "a": 6,
+    "lim": 6,
+    "loot": 27688
    },
    {
     "tag": "#G0PL9VUP2",
@@ -47,6 +61,13 @@
     "loot": 24134
    },
    {
+    "tag": "#PUCPRP9YV",
+    "name": "малько",
+    "a": 4,
+    "lim": 6,
+    "loot": 21884
+   },
+   {
     "tag": "#2LCGCPR80",
     "name": "NumTorum",
     "a": 6,
@@ -54,18 +75,18 @@
     "loot": 21731
    },
    {
+    "tag": "#G8YLUL9YP",
+    "name": "Aizen",
+    "a": 6,
+    "lim": 6,
+    "loot": 21072
+   },
+   {
     "tag": "#YR908CCLC",
     "name": "sridhar",
     "a": 6,
     "lim": 6,
     "loot": 14801
-   },
-   {
-    "tag": "#PUCPRP9YV",
-    "name": "малько",
-    "a": 2,
-    "lim": 6,
-    "loot": 11277
    }
   ]
  },
