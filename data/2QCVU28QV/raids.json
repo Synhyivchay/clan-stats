@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 128345,
+  "loot": 138852,
   "raids": 1,
-  "attacks": 33,
-  "districts": 10,
+  "attacks": 35,
+  "districts": 11,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -33,6 +33,13 @@
     "loot": 23235
    },
    {
+    "tag": "#QUUCY9VYQ",
+    "name": "Marc",
+    "a": 4,
+    "lim": 6,
+    "loot": 21578
+   },
+   {
     "tag": "#G29QC0G0G",
     "name": "Riesen_Stinker",
     "a": 6,
@@ -45,13 +52,6 @@
     "a": 3,
     "lim": 6,
     "loot": 11763
-   },
-   {
-    "tag": "#QUUCY9VYQ",
-    "name": "Marc",
-    "a": 2,
-    "lim": 6,
-    "loot": 11071
    },
    {
     "tag": "#9U20UCLV2",
