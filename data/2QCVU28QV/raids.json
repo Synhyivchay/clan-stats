@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 138852,
+  "loot": 146042,
   "raids": 1,
-  "attacks": 35,
+  "attacks": 37,
   "districts": 11,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#QUUCY9VYQ",
+    "name": "Marc",
+    "a": 6,
+    "lim": 6,
+    "loot": 28768
+   },
    {
     "tag": "#2YRLLG9JC",
     "name": "Monkey D. Lorik",
@@ -31,13 +38,6 @@
     "a": 6,
     "lim": 6,
     "loot": 23235
-   },
-   {
-    "tag": "#QUUCY9VYQ",
-    "name": "Marc",
-    "a": 4,
-    "lim": 6,
-    "loot": 21578
    },
    {
     "tag": "#G29QC0G0G",
