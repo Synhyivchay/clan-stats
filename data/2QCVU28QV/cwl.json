@@ -518,12 +518,13 @@
  "2026-12-03": {
   "season": "2026-12-03",
   "wars": {
-   "#8JY0VY9YC": "cwl_20261203T053647Z_2QLL8RG92"
+   "#8JY0VY9YC": "cwl_20261203T053647Z_2QLL8RG92",
+   "#8JY9PQJGY": "cwl_20261204T053649Z_2R2Q9JQRL"
   },
   "others": {
    "#8JY0VPVLV": {
     "round": 1,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#2R2Q9JQRL",
      "stars": 0,
@@ -537,7 +538,7 @@
    },
    "#8JY0VY82Q": {
     "round": 1,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#2LVYQC2QU",
      "stars": 0,
@@ -551,9 +552,37 @@
    },
    "#8JY0VY0C9": {
     "round": 1,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#2PVC8V9R",
+     "stars": 9,
+     "pct": 20.0
+    },
+    "b": {
+     "tag": "#2LVY82PVR",
+     "stars": 0,
+     "pct": 0.0
+    }
+   },
+   "#8JY9PQCUR": {
+    "round": 2,
+    "state": "preparation",
+    "a": {
+     "tag": "#2LVYQC2QU",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#2QC8RLLUC",
+     "stars": 0,
+     "pct": 0.0
+    }
+   },
+   "#8JY9PQV8V": {
+    "round": 2,
+    "state": "preparation",
+    "a": {
+     "tag": "#2QLL8RG92",
      "stars": 0,
      "pct": 0.0
     },
@@ -562,9 +591,23 @@
      "stars": 0,
      "pct": 0.0
     }
+   },
+   "#8JY9PG0Q9": {
+    "round": 2,
+    "state": "preparation",
+    "a": {
+     "tag": "#2PVC8V9R",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#PL09C9QQ",
+     "stars": 0,
+     "pct": 0.0
+    }
    }
   },
-  "state": "preparation",
+  "state": "inWar",
   "clans": [
    {
     "tag": "#2QCVU28QV",

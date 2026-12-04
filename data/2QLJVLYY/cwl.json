@@ -554,12 +554,13 @@
   "season": "2026-12-01",
   "wars": {
    "#8RPC89J2P": "cwl_20261201T154651Z_2RJ0VJLG9",
-   "#8RPUC98VU": "cwl_20261202T154703Z_2PY9YYYUR"
+   "#8RPUC98VU": "cwl_20261202T154703Z_2PY9YYYUR",
+   "#8RY20VCVG": "cwl_20261203T155304Z_2RQJY08Y"
   },
   "others": {
    "#8RPC89URU": {
     "round": 1,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2RQJY08Y",
      "stars": 44,
@@ -567,13 +568,13 @@
     },
     "b": {
      "tag": "#2PY9YYYUR",
-     "stars": 24,
-     "pct": 60.46666666666667
+     "stars": 39,
+     "pct": 93.8
     }
    },
    "#8RPC8P008": {
     "round": 1,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#GYCJ0UR9",
      "stars": 39,
@@ -581,17 +582,17 @@
     },
     "b": {
      "tag": "#2QCVJ8ULR",
-     "stars": 35,
-     "pct": 85.0
+     "stars": 39,
+     "pct": 98.0
     }
    },
    "#8RPC89CYG": {
     "round": 1,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2LUGP8RCJ",
-     "stars": 34,
-     "pct": 81.26666666666667
+     "stars": 40,
+     "pct": 94.6
     },
     "b": {
      "tag": "#RGJ8QUVY",
@@ -601,6 +602,48 @@
    },
    "#8RPUC90YP": {
     "round": 2,
+    "state": "inWar",
+    "a": {
+     "tag": "#2RJ0VJLG9",
+     "stars": 42,
+     "pct": 93.33333333333333
+    },
+    "b": {
+     "tag": "#2QCVJ8ULR",
+     "stars": 22,
+     "pct": 52.4
+    }
+   },
+   "#8RPUC92RG": {
+    "round": 2,
+    "state": "inWar",
+    "a": {
+     "tag": "#GYCJ0UR9",
+     "stars": 31,
+     "pct": 70.66666666666667
+    },
+    "b": {
+     "tag": "#2LUGP8RCJ",
+     "stars": 33,
+     "pct": 76.53333333333333
+    }
+   },
+   "#8RPUC9RQP": {
+    "round": 2,
+    "state": "inWar",
+    "a": {
+     "tag": "#2RQJY08Y",
+     "stars": 38,
+     "pct": 93.93333333333334
+    },
+    "b": {
+     "tag": "#RGJ8QUVY",
+     "stars": 38,
+     "pct": 87.6
+    }
+   },
+   "#8RY20VG0J": {
+    "round": 3,
     "state": "preparation",
     "a": {
      "tag": "#2RJ0VJLG9",
@@ -608,30 +651,30 @@
      "pct": 0.0
     },
     "b": {
-     "tag": "#2QCVJ8ULR",
+     "tag": "#GYCJ0UR9",
      "stars": 0,
      "pct": 0.0
     }
    },
-   "#8RPUC92RG": {
-    "round": 2,
+   "#8RY20VJRP": {
+    "round": 3,
     "state": "preparation",
     "a": {
-     "tag": "#GYCJ0UR9",
+     "tag": "#2LUGP8RCJ",
      "stars": 0,
      "pct": 0.0
     },
     "b": {
-     "tag": "#2LUGP8RCJ",
+     "tag": "#2PY9YYYUR",
      "stars": 0,
      "pct": 0.0
     }
    },
-   "#8RPUC9RQP": {
-    "round": 2,
+   "#8RY20VRY0": {
+    "round": 3,
     "state": "preparation",
     "a": {
-     "tag": "#2RQJY08Y",
+     "tag": "#2QCVJ8ULR",
      "stars": 0,
      "pct": 0.0
     },

@@ -1,11 +1,11 @@
 [
  {
-  "id": "cwl_20261202T155951Z_2JQ99RCUV",
+  "id": "cwl_20261203T161228Z_YRUYG20Q",
   "type": "cwl",
   "state": "preparation",
-  "prep": "2026-12-02T15:59:51Z",
-  "start": "2026-12-03T15:59:49Z",
-  "end": "2026-12-04T15:59:49Z",
+  "prep": "2026-12-03T16:12:28Z",
+  "start": "2026-12-04T16:12:25Z",
+  "end": "2026-12-05T16:12:25Z",
   "teamSize": 30,
   "apm": 1,
   "us": {
@@ -18,10 +18,10 @@
    "attacks": 0
   },
   "them": {
-   "tag": "#2JQ99RCUV",
-   "name": "Templarios ⚔️",
-   "badge": "https://api-assets.clashofclans.com/badges/200/a75gMH0xFcq902gwIjRXNYYDQBN1LD-9Xe2EN5Tjzlc.png",
-   "level": 17,
+   "tag": "#YRUYG20Q",
+   "name": "baladewa",
+   "badge": "https://api-assets.clashofclans.com/badges/200/BHYg7iv5UQhXjXAlxB3SNK2YUSpd_lxg3lZg0E01w9o.png",
+   "level": 30,
    "stars": 0,
    "pct": 0.0,
    "attacks": 0
@@ -40,10 +40,22 @@
     }
    },
    {
+    "tag": "#VV02PYVV",
+    "name": "Patrik",
+    "th": 19,
+    "pos": 2,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
     "tag": "#9LLUUULPG",
     "name": "F.A.N.T.O.M",
     "th": 18,
-    "pos": 2,
+    "pos": 3,
     "attacks": [],
     "def": {
      "n": 0,
@@ -55,7 +67,7 @@
     "tag": "#YUUQCGL2J",
     "name": "SanixX",
     "th": 18,
-    "pos": 3,
+    "pos": 4,
     "attacks": [],
     "def": {
      "n": 0,
@@ -67,7 +79,7 @@
     "tag": "#Y9YQV8CUR",
     "name": "GURU RANDHAWA",
     "th": 18,
-    "pos": 4,
+    "pos": 5,
     "attacks": [],
     "def": {
      "n": 0,
@@ -79,7 +91,7 @@
     "tag": "#YVP0G0V2G",
     "name": "Relax",
     "th": 18,
-    "pos": 5,
+    "pos": 6,
     "attacks": [],
     "def": {
      "n": 0,
@@ -91,7 +103,7 @@
     "tag": "#PCUY9YUYU",
     "name": "OO REEBOK OO",
     "th": 18,
-    "pos": 6,
+    "pos": 7,
     "attacks": [],
     "def": {
      "n": 0,
@@ -103,7 +115,7 @@
     "tag": "#8QUG9QQ8G",
     "name": "ReTrO",
     "th": 18,
-    "pos": 7,
+    "pos": 8,
     "attacks": [],
     "def": {
      "n": 0,
@@ -115,7 +127,7 @@
     "tag": "#QJYVP0JJU",
     "name": "Partizan",
     "th": 19,
-    "pos": 8,
+    "pos": 9,
     "attacks": [],
     "def": {
      "n": 0,
@@ -127,7 +139,7 @@
     "tag": "#GLL20U2Q9",
     "name": "ㅤㅤㅤㅤ",
     "th": 18,
-    "pos": 9,
+    "pos": 10,
     "attacks": [],
     "def": {
      "n": 0,
@@ -139,7 +151,7 @@
     "tag": "#LGRVJULJJ",
     "name": "DimagFM",
     "th": 19,
-    "pos": 10,
+    "pos": 11,
     "attacks": [],
     "def": {
      "n": 0,
@@ -151,7 +163,7 @@
     "tag": "#YR9GYYQC2",
     "name": "Stars",
     "th": 18,
-    "pos": 11,
+    "pos": 12,
     "attacks": [],
     "def": {
      "n": 0,
@@ -163,7 +175,7 @@
     "tag": "#29QLJ0YY",
     "name": "ReTrO",
     "th": 18,
-    "pos": 12,
+    "pos": 13,
     "attacks": [],
     "def": {
      "n": 0,
@@ -175,7 +187,7 @@
     "tag": "#2Q8JLJGCJ",
     "name": "Kaktyc",
     "th": 18,
-    "pos": 13,
+    "pos": 14,
     "attacks": [],
     "def": {
      "n": 0,
@@ -187,7 +199,7 @@
     "tag": "#G0GP90YCL",
     "name": "Boston",
     "th": 18,
-    "pos": 14,
+    "pos": 15,
     "attacks": [],
     "def": {
      "n": 0,
@@ -199,7 +211,7 @@
     "tag": "#QUULVGRYQ",
     "name": "MR.KING",
     "th": 18,
-    "pos": 15,
+    "pos": 16,
     "attacks": [],
     "def": {
      "n": 0,
@@ -211,7 +223,7 @@
     "tag": "#GQLRPL8Q0",
     "name": "Jamshid",
     "th": 18,
-    "pos": 16,
+    "pos": 17,
     "attacks": [],
     "def": {
      "n": 0,
@@ -223,7 +235,7 @@
     "tag": "#GRQC2829L",
     "name": "ed_sans_123",
     "th": 17,
-    "pos": 17,
+    "pos": 18,
     "attacks": [],
     "def": {
      "n": 0,
@@ -235,7 +247,7 @@
     "tag": "#LCRPUCU2V",
     "name": "Хранитель",
     "th": 19,
-    "pos": 18,
+    "pos": 19,
     "attacks": [],
     "def": {
      "n": 0,
@@ -247,18 +259,6 @@
     "tag": "#GRGRRJLR9",
     "name": "prime",
     "th": 18,
-    "pos": 19,
-    "attacks": [],
-    "def": {
-     "n": 0,
-     "s": null,
-     "p": null
-    }
-   },
-   {
-    "tag": "#G298UUQQL",
-    "name": "Қыран) •_•",
-    "th": 17,
     "pos": 20,
     "attacks": [],
     "def": {
@@ -352,10 +352,22 @@
     }
    },
    {
+    "tag": "#L9GQPGPYV",
+    "name": "Johan",
+    "th": 16,
+    "pos": 28,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
     "tag": "#LV9VQJ8GP",
     "name": "Фалирит",
     "th": 16,
-    "pos": 28,
+    "pos": 29,
     "attacks": [],
     "def": {
      "n": 0,
@@ -367,18 +379,6 @@
     "tag": "#QG29GRYJR",
     "name": "JEKA",
     "th": 15,
-    "pos": 29,
-    "attacks": [],
-    "def": {
-     "n": 0,
-     "s": null,
-     "p": null
-    }
-   },
-   {
-    "tag": "#GUPG2L9RL",
-    "name": "Х҉А҉О҉С҉",
-    "th": 17,
     "pos": 30,
     "attacks": [],
     "def": {
@@ -389,14 +389,636 @@
    }
   ],
   "season": "2026-12-01",
+  "round": 3,
+  "warTag": "#8GLLG8Q29",
+  "snap": "2026-12-04T05:54:02Z"
+ },
+ {
+  "id": "cwl_20261202T155951Z_2JQ99RCUV",
+  "type": "cwl",
+  "state": "inWar",
+  "prep": "2026-12-02T15:59:51Z",
+  "start": "2026-12-03T15:59:49Z",
+  "end": "2026-12-04T15:59:49Z",
+  "teamSize": 30,
+  "apm": 1,
+  "us": {
+   "tag": "#280L809U9",
+   "name": "Badboys",
+   "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
+   "level": 25,
+   "stars": 52,
+   "pct": 60.03,
+   "attacks": 19
+  },
+  "them": {
+   "tag": "#2JQ99RCUV",
+   "name": "Templarios ⚔️",
+   "badge": "https://api-assets.clashofclans.com/badges/200/a75gMH0xFcq902gwIjRXNYYDQBN1LD-9Xe2EN5Tjzlc.png",
+   "level": 17,
+   "stars": 60,
+   "pct": 76.2,
+   "attacks": 25
+  },
+  "members": [
+   {
+    "tag": "#GLCVPCCQ2",
+    "name": "Ragnar",
+    "th": 19,
+    "pos": 1,
+    "attacks": [
+     {
+      "d": "#GJQQ2QCV0",
+      "dn": "Sub",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 71,
+      "o": 3,
+      "n": 2,
+      "dur": 99
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 2,
+     "p": 97
+    }
+   },
+   {
+    "tag": "#VV02PYVV",
+    "name": "Patrik",
+    "th": 19,
+    "pos": 2,
+    "attacks": [],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#9LLUUULPG",
+    "name": "F.A.N.T.O.M",
+    "th": 18,
+    "pos": 3,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#YUUQCGL2J",
+    "name": "SanixX",
+    "th": 18,
+    "pos": 4,
+    "attacks": [
+     {
+      "d": "#RVVRR2P2",
+      "dn": "Baltharak",
+      "dpos": 4,
+      "dth": 19,
+      "s": 2,
+      "p": 57,
+      "o": 25,
+      "n": 2,
+      "dur": 97
+     }
+    ],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#Y9YQV8CUR",
+    "name": "GURU RANDHAWA",
+    "th": 18,
+    "pos": 5,
+    "attacks": [
+     {
+      "d": "#8GPCJPU02",
+      "dn": "Maxi",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 2,
+      "n": 3,
+      "dur": 161
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#YVP0G0V2G",
+    "name": "Relax",
+    "th": 18,
+    "pos": 6,
+    "attacks": [],
+    "def": {
+     "n": 1,
+     "s": 2,
+     "p": 95
+    }
+   },
+   {
+    "tag": "#PCUY9YUYU",
+    "name": "OO REEBOK OO",
+    "th": 18,
+    "pos": 7,
+    "attacks": [],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#8QUG9QQ8G",
+    "name": "ReTrO",
+    "th": 18,
+    "pos": 8,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#QJYVP0JJU",
+    "name": "Partizan",
+    "th": 19,
+    "pos": 9,
+    "attacks": [
+     {
+      "d": "#9L99P88JQ",
+      "dn": "orlando",
+      "dpos": 9,
+      "dth": 18,
+      "s": 2,
+      "p": 80,
+      "o": 20,
+      "n": 2,
+      "dur": 116
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#GLL20U2Q9",
+    "name": "ㅤㅤㅤㅤ",
+    "th": 18,
+    "pos": 10,
+    "attacks": [
+     {
+      "d": "#GJ99UPLUQ",
+      "dn": "Hanna",
+      "dpos": 10,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 7,
+      "n": 3,
+      "dur": 77
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 2,
+     "p": 83
+    }
+   },
+   {
+    "tag": "#LGRVJULJJ",
+    "name": "DimagFM",
+    "th": 19,
+    "pos": 11,
+    "attacks": [
+     {
+      "d": "#GCYJLGRJP",
+      "dn": "TheThing",
+      "dpos": 11,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 24,
+      "n": 3,
+      "dur": 101
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#YR9GYYQC2",
+    "name": "Stars",
+    "th": 18,
+    "pos": 12,
+    "attacks": [],
+    "def": {
+     "n": 1,
+     "s": 2,
+     "p": 91
+    }
+   },
+   {
+    "tag": "#29QLJ0YY",
+    "name": "ReTrO",
+    "th": 18,
+    "pos": 13,
+    "attacks": [],
+    "def": {
+     "n": 1,
+     "s": 2,
+     "p": 86
+    }
+   },
+   {
+    "tag": "#2Q8JLJGCJ",
+    "name": "Kaktyc",
+    "th": 18,
+    "pos": 14,
+    "attacks": [
+     {
+      "d": "#8CQC09G0L",
+      "dn": "Pablo",
+      "dpos": 14,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 33,
+      "n": 3,
+      "dur": 120
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 2,
+     "p": 66
+    }
+   },
+   {
+    "tag": "#G0GP90YCL",
+    "name": "Boston",
+    "th": 18,
+    "pos": 15,
+    "attacks": [],
+    "def": {
+     "n": 1,
+     "s": 1,
+     "p": 85
+    }
+   },
+   {
+    "tag": "#QUULVGRYQ",
+    "name": "MR.KING",
+    "th": 18,
+    "pos": 16,
+    "attacks": [
+     {
+      "d": "#GU89JGVVY",
+      "dn": "Joel DY",
+      "dpos": 16,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 12,
+      "n": 3,
+      "dur": 117
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#GQLRPL8Q0",
+    "name": "Jamshid",
+    "th": 18,
+    "pos": 17,
+    "attacks": [
+     {
+      "d": "#R28YCV280",
+      "dn": "El Milaneso",
+      "dpos": 17,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 10,
+      "n": 3,
+      "dur": 120
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#GRQC2829L",
+    "name": "ed_sans_123",
+    "th": 17,
+    "pos": 18,
+    "attacks": [
+     {
+      "d": "#Y8UL2J9YQ",
+      "dn": "puyu55",
+      "dpos": 18,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 1,
+      "n": 3,
+      "dur": 110
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 2,
+     "p": 79
+    }
+   },
+   {
+    "tag": "#LCRPUCU2V",
+    "name": "Хранитель",
+    "th": 19,
+    "pos": 19,
+    "attacks": [
+     {
+      "d": "#LPQ088R0L",
+      "dn": "FranchiiB17",
+      "dpos": 19,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 15,
+      "n": 3,
+      "dur": 90
+     }
+    ],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#GRGRRJLR9",
+    "name": "prime",
+    "th": 18,
+    "pos": 20,
+    "attacks": [
+     {
+      "d": "#20G2U8LGQ",
+      "dn": "Marcelo-ko",
+      "dpos": 20,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 16,
+      "n": 3,
+      "dur": 90
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#QQ90VV9L2",
+    "name": "Aviasales",
+    "th": 17,
+    "pos": 21,
+    "attacks": [],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#QU0QU0Q80",
+    "name": "Dream®",
+    "th": 17,
+    "pos": 22,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#P0GUJ290P",
+    "name": "алексей3",
+    "th": 17,
+    "pos": 23,
+    "attacks": [
+     {
+      "d": "#LRUC9200V",
+      "dn": "bierzoNarcos",
+      "dpos": 23,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 6,
+      "n": 3,
+      "dur": 109
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#QG0URUJ0Y",
+    "name": "SAMURAY",
+    "th": 16,
+    "pos": 24,
+    "attacks": [
+     {
+      "d": "#YUG0RJU2G",
+      "dn": "bbbbb",
+      "dpos": 24,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 13,
+      "n": 3,
+      "dur": 153
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#GUPY0JL0C",
+    "name": "салфетка",
+    "th": 16,
+    "pos": 25,
+    "attacks": [
+     {
+      "d": "#8PVCRQ889",
+      "dn": "ocloya",
+      "dpos": 25,
+      "dth": 16,
+      "s": 2,
+      "p": 96,
+      "o": 35,
+      "n": 2,
+      "dur": 180
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 1,
+     "p": 63
+    }
+   },
+   {
+    "tag": "#2P0JQ09CY",
+    "name": "grootich",
+    "th": 16,
+    "pos": 26,
+    "attacks": [
+     {
+      "d": "#LC22RQC0",
+      "dn": "ATM 4 - 0 RMA",
+      "dpos": 26,
+      "dth": 17,
+      "s": 2,
+      "p": 97,
+      "o": 26,
+      "n": 2,
+      "dur": 180
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#LRR9VR0CY",
+    "name": "Begbus",
+    "th": 16,
+    "pos": 27,
+    "attacks": [
+     {
+      "d": "#GURCVQU8C",
+      "dn": "TheBig2RushTH",
+      "dpos": 27,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 8,
+      "n": 3,
+      "dur": 105
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#L9GQPGPYV",
+    "name": "Johan",
+    "th": 16,
+    "pos": 28,
+    "attacks": [],
+    "def": {
+     "n": 1,
+     "s": 2,
+     "p": 94
+    }
+   },
+   {
+    "tag": "#LV9VQJ8GP",
+    "name": "Фалирит",
+    "th": 16,
+    "pos": 29,
+    "attacks": [
+     {
+      "d": "#R80G8PG2P",
+      "dn": "Peluco",
+      "dpos": 30,
+      "dth": 14,
+      "s": 3,
+      "p": 100,
+      "o": 23,
+      "n": 3,
+      "dur": 79
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#QG29GRYJR",
+    "name": "JEKA",
+    "th": 15,
+    "pos": 30,
+    "attacks": [
+     {
+      "d": "#R098RYVV9",
+      "dn": "elcosito",
+      "dpos": 29,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 43,
+      "n": 3,
+      "dur": 72
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 0,
+     "p": 47
+    }
+   }
+  ],
+  "season": "2026-12-01",
   "round": 2,
   "warTag": "#8GLPPPLQ9",
-  "snap": "2026-12-03T10:25:55Z"
+  "snap": "2026-12-04T05:54:02Z"
  },
  {
   "id": "cwl_20261201T155947Z_2GVGYCPCP",
   "type": "cwl",
-  "state": "inWar",
+  "state": "warEnded",
   "prep": "2026-12-01T15:59:47Z",
   "start": "2026-12-02T15:59:42Z",
   "end": "2026-12-03T15:59:42Z",
@@ -407,18 +1029,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 51,
-   "pct": 60.13,
-   "attacks": 19
+   "stars": 78,
+   "pct": 90.13,
+   "attacks": 28
   },
   "them": {
    "tag": "#2GVGYCPCP",
    "name": "SPARTA QQ",
    "badge": "https://api-assets.clashofclans.com/badges/200/y9adyjDc0ZA_NwAARfH1-RhrD_WkWBX2CAwcT7aLY-g.png",
    "level": 23,
-   "stars": 41,
-   "pct": 51.03,
-   "attacks": 16
+   "stars": 71,
+   "pct": 87.7,
+   "attacks": 28
   },
   "members": [
    {
@@ -498,7 +1120,19 @@
     "name": "GURU RANDHAWA",
     "th": 18,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QCV029JCU",
+      "dn": "SQ Sir DeNnZ",
+      "dpos": 20,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 56,
+      "n": 3,
+      "dur": 130
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -534,7 +1168,19 @@
     "name": "OO REEBOK OO",
     "th": 18,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G2802JYPC",
+      "dn": "♦♦INDEPENDENT♦♦",
+      "dpos": 6,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 51,
+      "n": 3,
+      "dur": 144
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -546,7 +1192,19 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2QQJ280JJ",
+      "dn": "SAC_IsaLuthfian",
+      "dpos": 26,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 55,
+      "n": 3,
+      "dur": 80
+     }
+    ],
     "def": {
      "n": 1,
      "s": 1,
@@ -596,9 +1254,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 52
     }
    },
    {
@@ -630,11 +1288,23 @@
     "name": "Stars",
     "th": 18,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L800G9U0",
+      "dn": "RhaiNa xD",
+      "dpos": 11,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 42,
+      "n": 3,
+      "dur": 151
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 93
     }
    },
    {
@@ -642,7 +1312,19 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YJ8PC2L00",
+      "dn": "Voorzitter",
+      "dpos": 12,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 44,
+      "n": 3,
+      "dur": 158
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -678,7 +1360,19 @@
     "name": "Boston",
     "th": 18,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QRRYPUQUQ",
+      "dn": "X-ZhaL`GG.2",
+      "dpos": 14,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 41,
+      "n": 3,
+      "dur": 83
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -714,7 +1408,19 @@
     "name": "Jamshid",
     "th": 18,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YY0CGV2J",
+      "dn": "calysta",
+      "dpos": 16,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 45,
+      "n": 3,
+      "dur": 94
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -764,9 +1470,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -774,11 +1480,23 @@
     "name": "prime",
     "th": 18,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QRV2VR08Q",
+      "dn": "SQ Sir DaNthe",
+      "dpos": 19,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 43,
+      "n": 3,
+      "dur": 95
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -788,9 +1506,9 @@
     "pos": 20,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -812,9 +1530,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 86
     }
    },
    {
@@ -822,11 +1540,23 @@
     "name": "Dream®",
     "th": 17,
     "pos": 22,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QYJY8PUCY",
+      "dn": "OgieMAN",
+      "dpos": 22,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 53,
+      "n": 3,
+      "dur": 138
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -848,9 +1578,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -872,9 +1602,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -908,9 +1638,9 @@
     "pos": 26,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -932,9 +1662,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -956,9 +1686,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 69
     }
    },
    {
@@ -1010,6 +1740,7 @@
     }
    }
   ],
+  "result": "win",
   "season": "2026-12-01",
   "round": 1,
   "warTag": "#8GL8RL9UR",

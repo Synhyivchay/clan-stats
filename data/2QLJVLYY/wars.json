@@ -1,11 +1,11 @@
 [
  {
-  "id": "cwl_20261202T154703Z_2PY9YYYUR",
+  "id": "cwl_20261203T155304Z_2RQJY08Y",
   "type": "cwl",
   "state": "preparation",
-  "prep": "2026-12-02T15:47:03Z",
-  "start": "2026-12-03T15:47:00Z",
-  "end": "2026-12-04T15:47:00Z",
+  "prep": "2026-12-03T15:53:04Z",
+  "start": "2026-12-04T15:53:02Z",
+  "end": "2026-12-05T15:53:02Z",
   "teamSize": 15,
   "apm": 1,
   "us": {
@@ -18,10 +18,10 @@
    "attacks": 0
   },
   "them": {
-   "tag": "#2PY9YYYUR",
-   "name": "Akkarienii",
-   "badge": "https://api-assets.clashofclans.com/badges/200/nBlys36uIiYLgqr5rDZsgB6VKV9DIYkZ13Mxy-xjkac.png",
-   "level": 27,
+   "tag": "#2RQJY08Y",
+   "name": "Türk Ordusu",
+   "badge": "https://api-assets.clashofclans.com/badges/200/5t1fTtIpg7Bedf_WSe6obruMZa3yu4i08UOOv2ZkoSo.png",
+   "level": 14,
    "stars": 0,
    "pct": 0.0,
    "attacks": 0
@@ -209,14 +209,360 @@
    }
   ],
   "season": "2026-12-01",
+  "round": 3,
+  "warTag": "#8RY20VCVG",
+  "snap": "2026-12-04T05:54:02Z"
+ },
+ {
+  "id": "cwl_20261202T154703Z_2PY9YYYUR",
+  "type": "cwl",
+  "state": "inWar",
+  "prep": "2026-12-02T15:47:03Z",
+  "start": "2026-12-03T15:47:00Z",
+  "end": "2026-12-04T15:47:00Z",
+  "teamSize": 15,
+  "apm": 1,
+  "us": {
+   "tag": "#2QLJVLYY",
+   "name": "slivki sow",
+   "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
+   "level": 34,
+   "stars": 31,
+   "pct": 71.53,
+   "attacks": 11
+  },
+  "them": {
+   "tag": "#2PY9YYYUR",
+   "name": "Akkarienii",
+   "badge": "https://api-assets.clashofclans.com/badges/200/nBlys36uIiYLgqr5rDZsgB6VKV9DIYkZ13Mxy-xjkac.png",
+   "level": 27,
+   "stars": 16,
+   "pct": 36.73,
+   "attacks": 6
+  },
+  "members": [
+   {
+    "tag": "#LPQJQ2RJP",
+    "name": "Denton",
+    "th": 19,
+    "pos": 1,
+    "attacks": [
+     {
+      "d": "#QR82V0VRV",
+      "dn": "Cãtã",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 12,
+      "n": 3,
+      "dur": 92
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 2,
+     "p": 78
+    }
+   },
+   {
+    "tag": "#Q9JRVCUYY",
+    "name": "Melata",
+    "th": 19,
+    "pos": 2,
+    "attacks": [
+     {
+      "d": "#290YUQC20",
+      "dn": "gigi mushi'",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 13,
+      "n": 3,
+      "dur": 130
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#PUCPRP9YV",
+    "name": "малько",
+    "th": 19,
+    "pos": 3,
+    "attacks": [],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#YRYYYGY90",
+    "name": "naik",
+    "th": 19,
+    "pos": 4,
+    "attacks": [
+     {
+      "d": "#29VUQQRQY",
+      "dn": "wolfman84",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 8,
+      "n": 3,
+      "dur": 136
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 2,
+     "p": 73
+    }
+   },
+   {
+    "tag": "#9GV90LCR8",
+    "name": "■◇LEGENDARNIY◇■",
+    "th": 19,
+    "pos": 5,
+    "attacks": [
+     {
+      "d": "#QL2UPGRC9",
+      "dn": "reborn",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 1,
+      "n": 3,
+      "dur": 128
+     }
+    ],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#PVCPGJL9R",
+    "name": "000Roma000",
+    "th": 19,
+    "pos": 6,
+    "attacks": [],
+    "def": {
+     "n": 1,
+     "s": 3,
+     "p": 100
+    }
+   },
+   {
+    "tag": "#P2GULCL8G",
+    "name": "000Sergey000",
+    "th": 19,
+    "pos": 7,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#2LCGCPR80",
+    "name": "NumTorum",
+    "th": 19,
+    "pos": 8,
+    "attacks": [
+     {
+      "d": "#Y8PUY2GJ2",
+      "dn": "Ioan",
+      "dpos": 8,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 2,
+      "n": 3,
+      "dur": 84
+     }
+    ],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#YCU8JR28U",
+    "name": "SHANARA",
+    "th": 19,
+    "pos": 9,
+    "attacks": [
+     {
+      "d": "#99UV2CJVG",
+      "dn": "Johny lab",
+      "dpos": 9,
+      "dth": 18,
+      "s": 2,
+      "p": 76,
+      "o": 5,
+      "n": 2,
+      "dur": 74
+     }
+    ],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#QL0J0RY8Q",
+    "name": "Pudge",
+    "th": 19,
+    "pos": 10,
+    "attacks": [
+     {
+      "d": "#G2UVQ99Q8",
+      "dn": "cata2",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 7,
+      "n": 3,
+      "dur": 147
+     }
+    ],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#8GGC8UY08",
+    "name": "Super Men",
+    "th": 19,
+    "pos": 11,
+    "attacks": [
+     {
+      "d": "#YQRL9CP8Y",
+      "dn": "cristian",
+      "dpos": 11,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 3,
+      "n": 3,
+      "dur": 77
+     }
+    ],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#LQGGPPC92",
+    "name": "~LuciFer~",
+    "th": 19,
+    "pos": 12,
+    "attacks": [
+     {
+      "d": "#L0V00VCY0",
+      "dn": "Mihai",
+      "dpos": 12,
+      "dth": 18,
+      "s": 2,
+      "p": 97,
+      "o": 6,
+      "n": 2,
+      "dur": 180
+     }
+    ],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#28Q8J0RYG",
+    "name": "Mi4man",
+    "th": 19,
+    "pos": 13,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#LLUP8P8L0",
+    "name": "sleace",
+    "th": 19,
+    "pos": 14,
+    "attacks": [
+     {
+      "d": "#YYUUR00G9",
+      "dn": "Daam",
+      "dpos": 14,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 9,
+      "n": 3,
+      "dur": 111
+     }
+    ],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#89RL09YL9",
+    "name": "Разрушитель",
+    "th": 18,
+    "pos": 15,
+    "attacks": [
+     {
+      "d": "#2VRVJCQPG",
+      "dn": "gigi",
+      "dpos": 15,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 4,
+      "n": 3,
+      "dur": 142
+     }
+    ],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   }
+  ],
+  "season": "2026-12-01",
   "round": 2,
   "warTag": "#8RPUC98VU",
-  "snap": "2026-12-03T10:25:55Z"
+  "snap": "2026-12-04T05:54:02Z"
  },
  {
   "id": "cwl_20261201T154651Z_2RJ0VJLG9",
   "type": "cwl",
-  "state": "inWar",
+  "state": "warEnded",
   "prep": "2026-12-01T15:46:51Z",
   "start": "2026-12-02T15:46:50Z",
   "end": "2026-12-03T15:46:50Z",
@@ -227,18 +573,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 33,
-   "pct": 84.33,
-   "attacks": 14
+   "stars": 36,
+   "pct": 91.0,
+   "attacks": 15
   },
   "them": {
    "tag": "#2RJ0VJLG9",
    "name": "لولو",
    "badge": "https://api-assets.clashofclans.com/badges/200/q7HhxbgARi5iJSuoXHVM5M-hmF-_9fFR9pvqNl4Pi40.png",
    "level": 17,
-   "stars": 41,
-   "pct": 92.87,
-   "attacks": 14
+   "stars": 44,
+   "pct": 99.53,
+   "attacks": 15
   },
   "members": [
    {
@@ -524,9 +870,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -558,7 +904,19 @@
     "name": "sleace",
     "th": 19,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PJR0J2VR0",
+      "dn": "☬أسد بغداد☬",
+      "dpos": 14,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 29,
+      "n": 3,
+      "dur": 104
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -590,6 +948,7 @@
     }
    }
   ],
+  "result": "lose",
   "season": "2026-12-01",
   "round": 1,
   "warTag": "#8RPC89J2P",
