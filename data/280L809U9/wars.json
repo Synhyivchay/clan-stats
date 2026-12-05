@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-05T23:06:14Z"
+  "snap": "2026-12-05T23:16:14Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
@@ -407,18 +407,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 26,
-   "pct": 34.97,
-   "attacks": 12
+   "stars": 28,
+   "pct": 36.97,
+   "attacks": 13
   },
   "them": {
    "tag": "#2YG0YRY22",
    "name": "ālęҳ ƒāmįly",
    "badge": "https://api-assets.clashofclans.com/badges/200/r-Hg_83pfPc5ZFZZhbFO_fSnErDbbOSrC-1ZnoMBWFY.png",
    "level": 18,
-   "stars": 21,
-   "pct": 26.1,
-   "attacks": 8
+   "stars": 24,
+   "pct": 29.43,
+   "attacks": 9
   },
   "members": [
    {
@@ -858,7 +858,19 @@
     "name": "grootich",
     "th": 16,
     "pos": 26,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q0R2PQR2",
+      "dn": "Shubham",
+      "dpos": 26,
+      "dth": 18,
+      "s": 2,
+      "p": 60,
+      "o": 22,
+      "n": 2,
+      "dur": 81
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -920,16 +932,16 @@
     "pos": 30,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    }
   ],
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-05T23:06:14Z"
+  "snap": "2026-12-05T23:16:14Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",

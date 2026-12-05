@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-05T23:06:14Z"
+  "snap": "2026-12-05T23:16:14Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 36,
-   "pct": 82.87,
-   "attacks": 13
+   "stars": 39,
+   "pct": 89.53,
+   "attacks": 14
   },
   "them": {
    "tag": "#2R2Q9JQRL",
@@ -258,7 +258,19 @@
     "name": "Riesen_Stinker",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GJ9U29L2",
+      "dn": "SID ROHIT!!",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 28,
+      "n": 3,
+      "dur": 130
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -581,7 +593,7 @@
   "season": "2026-12-03",
   "round": 2,
   "warTag": "#8JY9PQJGY",
-  "snap": "2026-12-05T23:06:14Z"
+  "snap": "2026-12-05T23:16:14Z"
  },
  {
   "id": "cwl_20261203T053647Z_2QLL8RG92",
