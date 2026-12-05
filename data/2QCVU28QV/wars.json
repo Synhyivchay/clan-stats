@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-05T18:47:31Z"
+  "snap": "2026-12-05T18:52:31Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 21,
-   "pct": 49.53,
-   "attacks": 8
+   "stars": 24,
+   "pct": 56.2,
+   "attacks": 9
   },
   "them": {
    "tag": "#2R2Q9JQRL",
@@ -462,7 +462,19 @@
     "name": "Noah",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9PQ8UGCVR",
+      "dn": "TRANSPORTER",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 22,
+      "n": 3,
+      "dur": 86
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -521,7 +533,7 @@
   "season": "2026-12-03",
   "round": 2,
   "warTag": "#8JY9PQJGY",
-  "snap": "2026-12-05T18:47:31Z"
+  "snap": "2026-12-05T18:52:31Z"
  },
  {
   "id": "cwl_20261203T053647Z_2QLL8RG92",

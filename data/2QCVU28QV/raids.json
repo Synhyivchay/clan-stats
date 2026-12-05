@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 290182,
+  "loot": 299179,
   "raids": 3,
-  "attacks": 70,
-  "districts": 25,
+  "attacks": 72,
+  "districts": 26,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -75,18 +75,18 @@
     "loot": 23235
    },
    {
+    "tag": "#9U20UCLV2",
+    "name": "LokiPhil",
+    "a": 6,
+    "lim": 6,
+    "loot": 20918
+   },
+   {
     "tag": "#G29QC0G0G",
     "name": "Riesen_Stinker",
     "a": 6,
     "lim": 6,
     "loot": 18835
-   },
-   {
-    "tag": "#9U20UCLV2",
-    "name": "LokiPhil",
-    "a": 4,
-    "lim": 6,
-    "loot": 11921
    },
    {
     "tag": "#20PC0PL2L",
