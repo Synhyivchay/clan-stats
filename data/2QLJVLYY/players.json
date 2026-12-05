@@ -30,7 +30,7 @@
   "donations": 213,
   "received": 256,
   "rank": 1,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -146,7 +146,7 @@
   "donations": 130,
   "received": 124,
   "rank": 2,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -234,7 +234,7 @@
   "donations": 223,
   "received": 320,
   "rank": 3,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -298,7 +298,7 @@
   "donations": 188,
   "received": 744,
   "rank": 9,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -330,7 +330,7 @@
   "donations": 60,
   "received": 244,
   "rank": 6,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -418,7 +418,7 @@
   "donations": 124,
   "received": 0,
   "rank": 8,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -486,7 +486,7 @@
   "donations": 45,
   "received": 59,
   "rank": 4,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -566,7 +566,7 @@
   "donations": 0,
   "received": 0,
   "rank": 14,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -618,7 +618,7 @@
   "donations": 227,
   "received": 0,
   "rank": 11,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -712,7 +712,7 @@
   "donations": 60,
   "received": 0,
   "rank": 5,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -749,9 +749,13 @@
    [
     "2026-11-27T08:59:53Z",
     3545919
+   ],
+   [
+    "2026-12-05T06:28:14Z",
+    3567919
    ]
   ],
-  "capContrib": 3545919
+  "capContrib": 3567919
  },
  "#2LCGCPR80": {
   "tag": "#2LCGCPR80",
@@ -792,7 +796,7 @@
   "donations": 60,
   "received": 124,
   "rank": 7,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -872,7 +876,7 @@
   "donations": 100,
   "received": 234,
   "rank": 10,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1008,7 +1012,7 @@
   "donations": 1318,
   "received": 112,
   "rank": 12,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1168,7 +1172,7 @@
   "donations": 0,
   "received": 0,
   "rank": 16,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1308,7 +1312,7 @@
   "donations": 492,
   "received": 281,
   "rank": 13,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1380,7 +1384,7 @@
   "donations": 286,
   "received": 982,
   "rank": 17,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1432,7 +1436,7 @@
   "donations": 185,
   "received": 0,
   "rank": 18,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1480,7 +1484,7 @@
   "donations": 0,
   "received": 0,
   "rank": 19,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1536,7 +1540,7 @@
   "donations": 0,
   "received": 0,
   "rank": 15,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1788,7 +1792,7 @@
   "donations": 0,
   "received": 0,
   "rank": 21,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -2132,7 +2136,7 @@
   "donations": 101,
   "received": 77,
   "rank": 20,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -2188,7 +2192,7 @@
   "donations": 0,
   "received": 0,
   "rank": 24,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -2492,7 +2496,7 @@
   "donations": 55,
   "received": 75,
   "rank": 26,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -2564,7 +2568,7 @@
   "donations": 244,
   "received": 471,
   "rank": 27,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -2664,7 +2668,7 @@
   "donations": 1339,
   "received": 428,
   "rank": 32,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -2872,7 +2876,7 @@
   "donations": 315,
   "received": 0,
   "rank": 34,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -2980,7 +2984,7 @@
   "donations": 251,
   "received": 169,
   "rank": 35,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -3064,7 +3068,7 @@
   "donations": 681,
   "received": 882,
   "rank": 36,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -3320,7 +3324,7 @@
   "donations": 0,
   "received": 0,
   "rank": 22,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-17T08:52:14Z",
@@ -3710,7 +3714,7 @@
   "donations": 0,
   "received": 0,
   "rank": 31,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-26T06:33:11Z",
@@ -4149,7 +4153,7 @@
   "donations": 0,
   "received": 77,
   "rank": 28,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-10-31T03:59:12Z",
@@ -4393,7 +4397,7 @@
   "donations": 0,
   "received": 0,
   "rank": 25,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-11-08T20:56:29Z",
@@ -4674,7 +4678,7 @@
   "donations": 0,
   "received": 61,
   "rank": 33,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-11-16T07:05:05Z",
@@ -5015,7 +5019,7 @@
   "donations": 1,
   "received": 967,
   "rank": 23,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-11-24T15:50:04Z",
@@ -5425,7 +5429,7 @@
   "donations": 77,
   "received": 0,
   "rank": 29,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-12-04T05:54:02Z",
@@ -5461,7 +5465,7 @@
   "donations": 0,
   "received": 71,
   "rank": 30,
-  "lastSeen": "2026-12-05T06:18:14Z",
+  "lastSeen": "2026-12-05T06:28:14Z",
   "capHist": [
    [
     "2026-12-04T05:54:02Z",
