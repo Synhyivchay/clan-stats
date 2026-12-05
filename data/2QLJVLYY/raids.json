@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 543241,
+  "loot": 554415,
   "raids": 6,
-  "attacks": 126,
-  "districts": 49,
+  "attacks": 128,
+  "districts": 50,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -157,6 +157,13 @@
     "a": 6,
     "lim": 6,
     "loot": 14801
+   },
+   {
+    "tag": "#LYQL2PCL0",
+    "name": "Родион",
+    "a": 2,
+    "lim": 6,
+    "loot": 11174
    }
   ]
  },
