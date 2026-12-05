@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-05T15:27:31Z"
+  "snap": "2026-12-05T15:37:31Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 72,
-   "pct": 83.7,
-   "attacks": 26
+   "stars": 75,
+   "pct": 87.03,
+   "attacks": 27
   },
   "them": {
    "tag": "#YRUYG20Q",
@@ -522,7 +522,19 @@
     "name": "Relax",
     "th": 18,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QCV9QG0JV",
+      "dn": "KILLER",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 57,
+      "n": 3,
+      "dur": 117
+     }
+    ],
     "def": {
      "n": 1,
      "s": 1,
@@ -1097,7 +1109,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8GLLG8Q29",
-  "snap": "2026-12-05T15:27:31Z"
+  "snap": "2026-12-05T15:37:31Z"
  },
  {
   "id": "cwl_20261202T155951Z_2JQ99RCUV",
