@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-05T05:58:14Z"
+  "snap": "2026-12-05T06:03:14Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
@@ -227,9 +227,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 26,
-   "pct": 59.87,
-   "attacks": 10
+   "stars": 28,
+   "pct": 66.2,
+   "attacks": 11
   },
   "them": {
    "tag": "#2RQJY08Y",
@@ -294,7 +294,19 @@
     "name": "малько",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y2JRPP2Q8",
+      "dn": "⚡Dark⚡",
+      "dpos": 3,
+      "dth": 19,
+      "s": 2,
+      "p": 95,
+      "o": 25,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -545,7 +557,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8RY20VCVG",
-  "snap": "2026-12-05T05:58:14Z"
+  "snap": "2026-12-05T06:03:14Z"
  },
  {
   "id": "cwl_20261202T154703Z_2PY9YYYUR",
