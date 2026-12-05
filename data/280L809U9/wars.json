@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-05T14:32:31Z"
+  "snap": "2026-12-05T14:37:31Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
@@ -416,9 +416,9 @@
    "name": "baladewa",
    "badge": "https://api-assets.clashofclans.com/badges/200/BHYg7iv5UQhXjXAlxB3SNK2YUSpd_lxg3lZg0E01w9o.png",
    "level": 30,
-   "stars": 54,
-   "pct": 65.23,
-   "attacks": 21
+   "stars": 57,
+   "pct": 68.57,
+   "attacks": 22
   },
   "members": [
    {
@@ -728,9 +728,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -1025,7 +1025,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8GLLG8Q29",
-  "snap": "2026-12-05T14:32:31Z"
+  "snap": "2026-12-05T14:37:31Z"
  },
  {
   "id": "cwl_20261202T155951Z_2JQ99RCUV",
