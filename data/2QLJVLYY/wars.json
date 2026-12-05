@@ -124,22 +124,10 @@
     }
    },
    {
-    "tag": "#YCU8JR28U",
-    "name": "SHANARA",
-    "th": 19,
-    "pos": 9,
-    "attacks": [],
-    "def": {
-     "n": 0,
-     "s": null,
-     "p": null
-    }
-   },
-   {
     "tag": "#QL0J0RY8Q",
     "name": "Pudge",
     "th": 19,
-    "pos": 10,
+    "pos": 9,
     "attacks": [],
     "def": {
      "n": 0,
@@ -151,7 +139,7 @@
     "tag": "#8GGC8UY08",
     "name": "Super Men",
     "th": 19,
-    "pos": 11,
+    "pos": 10,
     "attacks": [],
     "def": {
      "n": 0,
@@ -163,7 +151,7 @@
     "tag": "#LQGGPPC92",
     "name": "~LuciFer~",
     "th": 19,
-    "pos": 12,
+    "pos": 11,
     "attacks": [],
     "def": {
      "n": 0,
@@ -175,7 +163,7 @@
     "tag": "#28Q8J0RYG",
     "name": "Mi4man",
     "th": 19,
-    "pos": 13,
+    "pos": 12,
     "attacks": [],
     "def": {
      "n": 0,
@@ -187,7 +175,7 @@
     "tag": "#LLUP8P8L0",
     "name": "sleace",
     "th": 19,
-    "pos": 14,
+    "pos": 13,
     "attacks": [],
     "def": {
      "n": 0,
@@ -198,6 +186,18 @@
    {
     "tag": "#89RL09YL9",
     "name": "Разрушитель",
+    "th": 18,
+    "pos": 14,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#Y0CPG29L8",
+    "name": "Артем",
     "th": 18,
     "pos": 15,
     "attacks": [],
@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-05T14:52:31Z"
+  "snap": "2026-12-05T14:57:31Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
@@ -605,7 +605,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8RY20VCVG",
-  "snap": "2026-12-05T14:52:31Z"
+  "snap": "2026-12-05T14:57:31Z"
  },
  {
   "id": "cwl_20261202T154703Z_2PY9YYYUR",
