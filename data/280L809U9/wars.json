@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-05T00:23:47Z"
+  "snap": "2026-12-05T00:28:47Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 35,
-   "pct": 42.13,
-   "attacks": 13
+   "stars": 38,
+   "pct": 45.47,
+   "attacks": 14
   },
   "them": {
    "tag": "#YRUYG20Q",
@@ -630,7 +630,19 @@
     "name": "Kaktyc",
     "th": 18,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QLJ9VPUP0",
+      "dn": "°¡° ARJUNA °¡°",
+      "dpos": 14,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 17,
+      "n": 3,
+      "dur": 112
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -941,7 +953,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8GLLG8Q29",
-  "snap": "2026-12-05T00:23:47Z"
+  "snap": "2026-12-05T00:28:47Z"
  },
  {
   "id": "cwl_20261202T155951Z_2JQ99RCUV",
