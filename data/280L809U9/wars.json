@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-05T18:07:31Z"
+  "snap": "2026-12-05T18:12:31Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 13,
-   "pct": 17.63,
-   "attacks": 6
+   "stars": 15,
+   "pct": 20.77,
+   "attacks": 7
   },
   "them": {
    "tag": "#2YG0YRY22",
@@ -714,7 +714,19 @@
     "name": "чёрт",
     "th": 17,
     "pos": 22,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YQ0LJRU9G",
+      "dn": "IMMORTAL ADITYA",
+      "dpos": 22,
+      "dth": 19,
+      "s": 2,
+      "p": 94,
+      "o": 11,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -857,7 +869,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-05T18:07:31Z"
+  "snap": "2026-12-05T18:12:31Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
