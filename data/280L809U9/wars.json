@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-05T04:18:14Z"
+  "snap": "2026-12-05T04:23:14Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 41,
-   "pct": 48.8,
-   "attacks": 15
+   "stars": 43,
+   "pct": 51.27,
+   "attacks": 16
   },
   "them": {
    "tag": "#YRUYG20Q",
@@ -426,7 +426,19 @@
     "name": "Ragnar",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#29G8CY208",
+      "dn": "KING'S HEART",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 74,
+      "o": 25,
+      "n": 2,
+      "dur": 91
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -965,7 +977,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8GLLG8Q29",
-  "snap": "2026-12-05T04:18:14Z"
+  "snap": "2026-12-05T04:23:14Z"
  },
  {
   "id": "cwl_20261202T155951Z_2JQ99RCUV",
