@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8RYYQV2GL",
-  "snap": "2026-12-05T16:52:31Z"
+  "snap": "2026-12-05T16:57:31Z"
  },
  {
   "id": "cwl_20261204T155310Z_GYCJ0UR9",
@@ -227,9 +227,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 8,
-   "pct": 23.27,
-   "attacks": 4
+   "stars": 10,
+   "pct": 27.6,
+   "attacks": 5
   },
   "them": {
    "tag": "#GYCJ0UR9",
@@ -402,7 +402,19 @@
     "name": "~LuciFer~",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#VRCUGYLQ",
+      "dn": "king",
+      "dpos": 11,
+      "dth": 19,
+      "s": 2,
+      "p": 65,
+      "o": 7,
+      "n": 2,
+      "dur": 151
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -473,7 +485,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-05T16:52:31Z"
+  "snap": "2026-12-05T16:57:31Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
