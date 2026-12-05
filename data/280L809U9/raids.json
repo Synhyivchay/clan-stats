@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 335998,
+  "loot": 344383,
   "raids": 3,
-  "attacks": 78,
-  "districts": 32,
+  "attacks": 80,
+  "districts": 33,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -54,6 +54,13 @@
     "loot": 26916
    },
    {
+    "tag": "#GLCVPCCQ2",
+    "name": "Ragnar",
+    "a": 6,
+    "lim": 6,
+    "loot": 25898
+   },
+   {
     "tag": "#QG29GRYJR",
     "name": "JEKA",
     "a": 6,
@@ -80,13 +87,6 @@
     "a": 6,
     "lim": 6,
     "loot": 22174
-   },
-   {
-    "tag": "#GLCVPCCQ2",
-    "name": "Ragnar",
-    "a": 4,
-    "lim": 6,
-    "loot": 17513
    },
    {
     "tag": "#GUPG2L9RL",
