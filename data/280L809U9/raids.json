@@ -122,6 +122,13 @@
     "a": 1,
     "lim": 6,
     "loot": 1081
+   },
+   {
+    "tag": "#QQ90VV9L2",
+    "name": "Aviasales",
+    "a": 0,
+    "lim": 5,
+    "loot": 0
    }
   ]
  },

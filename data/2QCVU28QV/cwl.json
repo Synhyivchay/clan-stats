@@ -524,7 +524,7 @@
   "others": {
    "#8JY0VPVLV": {
     "round": 1,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2R2Q9JQRL",
      "stars": 38,
