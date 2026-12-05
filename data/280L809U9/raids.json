@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 365679,
+  "loot": 374109,
   "raids": 3,
-  "attacks": 86,
+  "attacks": 89,
   "districts": 35,
   "offReward": 0,
   "defReward": 0,
@@ -110,6 +110,13 @@
     "loot": 14491
    },
    {
+    "tag": "#Y2PQ000UC",
+    "name": "kartik",
+    "a": 4,
+    "lim": 5,
+    "loot": 11760
+   },
+   {
     "tag": "#9LQ2YUVUY",
     "name": "рома",
     "a": 3,
@@ -122,13 +129,6 @@
     "a": 1,
     "lim": 5,
     "loot": 6020
-   },
-   {
-    "tag": "#Y2PQ000UC",
-    "name": "kartik",
-    "a": 1,
-    "lim": 5,
-    "loot": 3330
    },
    {
     "tag": "#GRULLYL0L",
