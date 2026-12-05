@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 554415,
+  "loot": 565112,
   "raids": 6,
-  "attacks": 128,
-  "districts": 50,
+  "attacks": 131,
+  "districts": 51,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -117,6 +117,13 @@
     "loot": 22064
    },
    {
+    "tag": "#LYQL2PCL0",
+    "name": "Родион",
+    "a": 5,
+    "lim": 6,
+    "loot": 21871
+   },
+   {
     "tag": "#2LCGCPR80",
     "name": "NumTorum",
     "a": 6,
@@ -157,13 +164,6 @@
     "a": 6,
     "lim": 6,
     "loot": 14801
-   },
-   {
-    "tag": "#LYQL2PCL0",
-    "name": "Родион",
-    "a": 2,
-    "lim": 6,
-    "loot": 11174
    }
   ]
  },
