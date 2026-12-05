@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-05T19:52:31Z"
+  "snap": "2026-12-05T22:16:14Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
@@ -407,18 +407,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 20,
-   "pct": 26.9,
-   "attacks": 9
+   "stars": 25,
+   "pct": 32.8,
+   "attacks": 11
   },
   "them": {
    "tag": "#2YG0YRY22",
    "name": "ālęҳ ƒāmįly",
    "badge": "https://api-assets.clashofclans.com/badges/200/r-Hg_83pfPc5ZFZZhbFO_fSnErDbbOSrC-1ZnoMBWFY.png",
    "level": 18,
-   "stars": 16,
-   "pct": 19.7,
-   "attacks": 6
+   "stars": 21,
+   "pct": 26.1,
+   "attacks": 8
   },
   "members": [
    {
@@ -450,7 +450,19 @@
     "name": "SanixX",
     "th": 18,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PPV2QPL9Y",
+      "dn": "S.K.RAJGOWTHAM",
+      "dpos": 3,
+      "dth": 19,
+      "s": 2,
+      "p": 77,
+      "o": 17,
+      "n": 2,
+      "dur": 154
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -644,9 +656,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 92
     }
    },
    {
@@ -678,7 +690,19 @@
     "name": "Хранитель",
     "th": 19,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YPV0QYJPV",
+      "dn": "Parv01",
+      "dpos": 17,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 16,
+      "n": 3,
+      "dur": 118
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -752,9 +776,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -893,7 +917,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-05T19:52:31Z"
+  "snap": "2026-12-05T22:16:14Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",

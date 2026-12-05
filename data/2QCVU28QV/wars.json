@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-05T19:52:31Z"
+  "snap": "2026-12-05T22:16:14Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 27,
-   "pct": 62.87,
-   "attacks": 10
+   "stars": 36,
+   "pct": 82.87,
+   "attacks": 13
   },
   "them": {
    "tag": "#2R2Q9JQRL",
@@ -342,7 +342,19 @@
     "name": "Killer 2000",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LYQRG99Y",
+      "dn": "(xdWbx)",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 25,
+      "n": 3,
+      "dur": 151
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -354,7 +366,19 @@
     "name": "xXDamage",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#98VQC0G0V",
+      "dn": "Ash",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 27,
+      "n": 3,
+      "dur": 89
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -462,7 +486,19 @@
     "name": "AnoNymous",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L9GUVGYU2",
+      "dn": "BOSS",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 26,
+      "n": 3,
+      "dur": 88
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -545,7 +581,7 @@
   "season": "2026-12-03",
   "round": 2,
   "warTag": "#8JY9PQJGY",
-  "snap": "2026-12-05T19:52:31Z"
+  "snap": "2026-12-05T22:16:14Z"
  },
  {
   "id": "cwl_20261203T053647Z_2QLL8RG92",

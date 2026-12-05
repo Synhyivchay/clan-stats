@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8RYYQV2GL",
-  "snap": "2026-12-05T19:52:31Z"
+  "snap": "2026-12-05T22:16:14Z"
  },
  {
   "id": "cwl_20261204T155310Z_GYCJ0UR9",
@@ -227,18 +227,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 15,
-   "pct": 38.67,
-   "attacks": 7
+   "stars": 18,
+   "pct": 45.33,
+   "attacks": 8
   },
   "them": {
    "tag": "#GYCJ0UR9",
    "name": "MM FAMILY",
    "badge": "https://api-assets.clashofclans.com/badges/200/KrQ_9CWbdq_SztH-DFRlQFPecC6_yIO_wbSe_OlTxlc.png",
    "level": 15,
-   "stars": 18,
-   "pct": 44.67,
-   "attacks": 7
+   "stars": 21,
+   "pct": 51.33,
+   "attacks": 8
   },
   "members": [
    {
@@ -294,7 +294,19 @@
     "name": "naik",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2GYR89CP2",
+      "dn": "COC QUEEN",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 15,
+      "n": 3,
+      "dur": 143
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -440,9 +452,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -509,7 +521,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-05T19:52:31Z"
+  "snap": "2026-12-05T22:16:14Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
