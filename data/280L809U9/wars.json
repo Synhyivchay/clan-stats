@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-05T15:02:31Z"
+  "snap": "2026-12-05T15:07:31Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
@@ -407,18 +407,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 61,
-   "pct": 71.27,
-   "attacks": 22
+   "stars": 64,
+   "pct": 74.6,
+   "attacks": 23
   },
   "them": {
    "tag": "#YRUYG20Q",
    "name": "baladewa",
    "badge": "https://api-assets.clashofclans.com/badges/200/BHYg7iv5UQhXjXAlxB3SNK2YUSpd_lxg3lZg0E01w9o.png",
    "level": 30,
-   "stars": 69,
-   "pct": 85.5,
-   "attacks": 29
+   "stars": 70,
+   "pct": 87.8,
+   "attacks": 30
   },
   "members": [
    {
@@ -524,9 +524,9 @@
     "pos": 6,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 69
     }
    },
    {
@@ -630,7 +630,19 @@
     "name": "Stars",
     "th": 18,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QRYPRVQV8",
+      "dn": "LOTUS ²²✓",
+      "dpos": 12,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 52,
+      "n": 3,
+      "dur": 151
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -1049,7 +1061,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8GLLG8Q29",
-  "snap": "2026-12-05T15:02:31Z"
+  "snap": "2026-12-05T15:07:31Z"
  },
  {
   "id": "cwl_20261202T155951Z_2JQ99RCUV",
