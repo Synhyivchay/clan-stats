@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-05T19:17:31Z"
+  "snap": "2026-12-05T19:22:31Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 15,
-   "pct": 20.77,
-   "attacks": 7
+   "stars": 17,
+   "pct": 23.57,
+   "attacks": 8
   },
   "them": {
    "tag": "#2YG0YRY22",
@@ -522,7 +522,19 @@
     "name": "Partizan",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8JL2YLU20",
+      "dn": "✨StarBoy✨",
+      "dpos": 8,
+      "dth": 19,
+      "s": 2,
+      "p": 84,
+      "o": 13,
+      "n": 2,
+      "dur": 140
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -869,7 +881,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-05T19:17:31Z"
+  "snap": "2026-12-05T19:22:31Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
