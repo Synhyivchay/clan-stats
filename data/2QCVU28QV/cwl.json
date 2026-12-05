@@ -594,11 +594,11 @@
    },
    "#8JY9PG0Q9": {
     "round": 2,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#2PVC8V9R",
-     "stars": 0,
-     "pct": 0.0
+     "stars": 3,
+     "pct": 6.666666666666667
     },
     "b": {
      "tag": "#PL09C9QQ",
