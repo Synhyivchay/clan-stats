@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 614283,
+  "loot": 620758,
   "raids": 7,
-  "attacks": 140,
+  "attacks": 142,
   "districts": 57,
   "offReward": 0,
   "defReward": 0,
@@ -178,6 +178,13 @@
     "a": 3,
     "lim": 6,
     "loot": 10869
+   },
+   {
+    "tag": "#2P0JQ09CY",
+    "name": "grootich",
+    "a": 2,
+    "lim": 5,
+    "loot": 6475
    },
    {
     "tag": "#QPG999QV0",
