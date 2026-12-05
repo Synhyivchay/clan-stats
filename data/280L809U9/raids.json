@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 409710,
-  "raids": 4,
-  "attacks": 97,
-  "districts": 39,
+  "loot": 556634,
+  "raids": 5,
+  "attacks": 126,
+  "districts": 53,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#LV9VQJ8GP",
+    "name": "Фалирит",
+    "a": 6,
+    "lim": 6,
+    "loot": 32236
+   },
    {
     "tag": "#GJ8R8L2C8",
     "name": "Pavel",
@@ -26,11 +33,32 @@
     "loot": 31534
    },
    {
+    "tag": "#GVYYYUG29",
+    "name": "kin",
+    "a": 6,
+    "lim": 6,
+    "loot": 30275
+   },
+   {
+    "tag": "#LVVCQ82L0",
+    "name": "uchiha_obito",
+    "a": 6,
+    "lim": 6,
+    "loot": 29693
+   },
+   {
     "tag": "#2Q8JLJGCJ",
     "name": "Kaktyc",
     "a": 6,
     "lim": 6,
     "loot": 29550
+   },
+   {
+    "tag": "#GJ8PJY2PJ",
+    "name": "RECORD",
+    "a": 6,
+    "lim": 6,
+    "loot": 29484
    },
    {
     "tag": "#QUULVGRYQ",
@@ -96,6 +124,20 @@
     "loot": 22174
    },
    {
+    "tag": "#G298UUQQL",
+    "name": "Қыран) •_•",
+    "a": 4,
+    "lim": 6,
+    "loot": 21087
+   },
+   {
+    "tag": "#GC0V2V2Y0",
+    "name": "sgrassi",
+    "a": 4,
+    "lim": 6,
+    "loot": 18640
+   },
+   {
     "tag": "#QQ90VV9L2",
     "name": "Aviasales",
     "a": 5,
@@ -115,13 +157,6 @@
     "a": 6,
     "lim": 6,
     "loot": 15039
-   },
-   {
-    "tag": "#GC0V2V2Y0",
-    "name": "sgrassi",
-    "a": 3,
-    "lim": 6,
-    "loot": 14491
    },
    {
     "tag": "#9LQ2YUVUY",

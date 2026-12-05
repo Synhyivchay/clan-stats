@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-05T09:53:14Z"
+  "snap": "2026-12-05T14:17:31Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",
@@ -227,18 +227,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 6,
-   "pct": 13.33,
-   "attacks": 2
+   "stars": 19,
+   "pct": 43.8,
+   "attacks": 7
   },
   "them": {
    "tag": "#2R2Q9JQRL",
    "name": "THE LAST EMPIRE",
    "badge": "https://api-assets.clashofclans.com/badges/200/vFvJTqWniJU1h7JG2YSifULFjfVZzH1rDClxoswchQw.png",
    "level": 19,
-   "stars": 7,
-   "pct": 19.73,
-   "attacks": 3
+   "stars": 30,
+   "pct": 72.87,
+   "attacks": 11
   },
   "members": [
    {
@@ -260,9 +260,9 @@
     "pos": 2,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -270,11 +270,23 @@
     "name": "Kingdingeling",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LYP9R098C",
+      "dn": "MAYANK",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 17,
+      "n": 3,
+      "dur": 114
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -284,9 +296,9 @@
     "pos": 4,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -294,11 +306,23 @@
     "name": "Evil Kruemel",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#22022C9UG",
+      "dn": "Fury 2.0",
+      "dpos": 6,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 13,
+      "n": 3,
+      "dur": 161
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -308,9 +332,9 @@
     "pos": 6,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 97
     }
    },
    {
@@ -354,11 +378,23 @@
     "name": "Luka Tate",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PL2JVCRU2",
+      "dn": "WÎŁ DC HÎŁD",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 12,
+      "n": 3,
+      "dur": 123
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -368,9 +404,9 @@
     "pos": 10,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -426,7 +462,19 @@
     "name": "Monkey D. Lorik",
     "th": 19,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LR22VCJP9",
+      "dn": "❤️❤️MôŃèŶħẼïș Ť",
+      "dpos": 11,
+      "dth": 19,
+      "s": 2,
+      "p": 94,
+      "o": 14,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -438,18 +486,30 @@
     "name": "Bassko",
     "th": 19,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q8UYYP80V",
+      "dn": "⚔️VENOM⚔️",
+      "dpos": 14,
+      "dth": 18,
+      "s": 2,
+      "p": 63,
+      "o": 6,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    }
   ],
   "season": "2026-12-03",
   "round": 2,
   "warTag": "#8JY9PQJGY",
-  "snap": "2026-12-05T09:53:14Z"
+  "snap": "2026-12-05T14:17:31Z"
  },
  {
   "id": "cwl_20261203T053647Z_2QLL8RG92",

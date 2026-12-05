@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 161081,
-  "raids": 1,
-  "attacks": 40,
-  "districts": 13,
+  "loot": 265304,
+  "raids": 3,
+  "attacks": 64,
+  "districts": 23,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -17,6 +17,27 @@
     "a": 6,
     "lim": 6,
     "loot": 28768
+   },
+   {
+    "tag": "#PJP0008CV",
+    "name": "AnoNymous",
+    "a": 6,
+    "lim": 6,
+    "loot": 27413
+   },
+   {
+    "tag": "#9G0GVR8GQ",
+    "name": "アイドル",
+    "a": 6,
+    "lim": 6,
+    "loot": 27215
+   },
+   {
+    "tag": "#RLGUULPP",
+    "name": "Ampletrex",
+    "a": 6,
+    "lim": 6,
+    "loot": 25860
    },
    {
     "tag": "#2YRLLG9JC",
@@ -31,6 +52,13 @@
     "a": 6,
     "lim": 6,
     "loot": 23744
+   },
+   {
+    "tag": "#2JCQPL89R",
+    "name": "؞۩׀ＰＲ０Ｔ０ＴＹＰＥ׀۩؞",
+    "a": 6,
+    "lim": 6,
+    "loot": 23735
    },
    {
     "tag": "#9090P29L9",

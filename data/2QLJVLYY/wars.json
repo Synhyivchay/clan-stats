@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-05T09:53:14Z"
+  "snap": "2026-12-05T14:17:31Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
@@ -227,18 +227,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 31,
-   "pct": 72.87,
-   "attacks": 12
+   "stars": 33,
+   "pct": 76.8,
+   "attacks": 13
   },
   "them": {
    "tag": "#2RQJY08Y",
    "name": "Türk Ordusu",
    "badge": "https://api-assets.clashofclans.com/badges/200/5t1fTtIpg7Bedf_WSe6obruMZa3yu4i08UOOv2ZkoSo.png",
    "level": 14,
-   "stars": 38,
-   "pct": 90.93,
-   "attacks": 14
+   "stars": 40,
+   "pct": 95.87,
+   "attacks": 15
   },
   "members": [
    {
@@ -366,7 +366,19 @@
     "name": "000Roma000",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9YYYCL9Q",
+      "dn": "GenclerBirligim",
+      "dpos": 6,
+      "dth": 19,
+      "s": 2,
+      "p": 59,
+      "o": 28,
+      "n": 2,
+      "dur": 149
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -404,9 +416,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 74
     }
    },
    {
@@ -569,7 +581,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8RY20VCVG",
-  "snap": "2026-12-05T09:53:14Z"
+  "snap": "2026-12-05T14:17:31Z"
  },
  {
   "id": "cwl_20261202T154703Z_2PY9YYYUR",

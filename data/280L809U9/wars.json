@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-05T09:53:14Z"
+  "snap": "2026-12-05T14:17:31Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
@@ -407,18 +407,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 46,
-   "pct": 54.6,
-   "attacks": 17
+   "stars": 55,
+   "pct": 64.6,
+   "attacks": 20
   },
   "them": {
    "tag": "#YRUYG20Q",
    "name": "baladewa",
    "badge": "https://api-assets.clashofclans.com/badges/200/BHYg7iv5UQhXjXAlxB3SNK2YUSpd_lxg3lZg0E01w9o.png",
    "level": 30,
-   "stars": 31,
-   "pct": 36.6,
-   "attacks": 12
+   "stars": 44,
+   "pct": 52.27,
+   "attacks": 17
   },
   "members": [
    {
@@ -714,7 +714,19 @@
     "name": "Jamshid",
     "th": 18,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8JRRP80PG",
+      "dn": "⚓⚓HERO⚓⚓",
+      "dpos": 17,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 32,
+      "n": 3,
+      "dur": 95
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -848,9 +860,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 70
     }
    },
    {
@@ -872,9 +884,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -896,9 +908,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -932,9 +944,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -942,11 +954,23 @@
     "name": "Johan",
     "th": 16,
     "pos": 28,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y008CGR2R",
+      "dn": "WARIOR",
+      "dpos": 28,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 31,
+      "n": 3,
+      "dur": 91
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -954,7 +978,19 @@
     "name": "Фалирит",
     "th": 16,
     "pos": 29,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q99VGPRGY",
+      "dn": "gonet",
+      "dpos": 29,
+      "dth": 15,
+      "s": 3,
+      "p": 100,
+      "o": 30,
+      "n": 3,
+      "dur": 136
+     }
+    ],
     "def": {
      "n": 1,
      "s": 1,
@@ -989,7 +1025,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8GLLG8Q29",
-  "snap": "2026-12-05T09:53:14Z"
+  "snap": "2026-12-05T14:17:31Z"
  },
  {
   "id": "cwl_20261202T155951Z_2JQ99RCUV",
