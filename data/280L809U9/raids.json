@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 597370,
+  "loot": 602560,
   "raids": 6,
-  "attacks": 136,
+  "attacks": 137,
   "districts": 56,
   "offReward": 0,
   "defReward": 0,
@@ -89,6 +89,13 @@
     "loot": 26916
    },
    {
+    "tag": "#GRGRRJLR9",
+    "name": "prime",
+    "a": 6,
+    "lim": 6,
+    "loot": 26636
+   },
+   {
     "tag": "#GLCVPCCQ2",
     "name": "Ragnar",
     "a": 6,
@@ -129,13 +136,6 @@
     "a": 6,
     "lim": 6,
     "loot": 22174
-   },
-   {
-    "tag": "#GRGRRJLR9",
-    "name": "prime",
-    "a": 5,
-    "lim": 6,
-    "loot": 21446
    },
    {
     "tag": "#G298UUQQL",
