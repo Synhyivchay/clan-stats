@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-05T04:38:14Z"
+  "snap": "2026-12-05T04:48:14Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
@@ -227,9 +227,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 24,
-   "pct": 55.6,
-   "attacks": 9
+   "stars": 26,
+   "pct": 59.87,
+   "attacks": 10
   },
   "them": {
    "tag": "#2RQJY08Y",
@@ -270,7 +270,19 @@
     "name": "Melata",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y0Q29RLYC",
+      "dn": "VEYSEL",
+      "dpos": 2,
+      "dth": 19,
+      "s": 2,
+      "p": 64,
+      "o": 24,
+      "n": 2,
+      "dur": 178
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -533,7 +545,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8RY20VCVG",
-  "snap": "2026-12-05T04:38:14Z"
+  "snap": "2026-12-05T04:48:14Z"
  },
  {
   "id": "cwl_20261202T154703Z_2PY9YYYUR",
