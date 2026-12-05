@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8RYYQV2GL",
-  "snap": "2026-12-05T19:37:31Z"
+  "snap": "2026-12-05T19:42:31Z"
  },
  {
   "id": "cwl_20261204T155310Z_GYCJ0UR9",
@@ -227,9 +227,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 13,
-   "pct": 34.27,
-   "attacks": 6
+   "stars": 15,
+   "pct": 38.67,
+   "attacks": 7
   },
   "them": {
    "tag": "#GYCJ0UR9",
@@ -246,7 +246,19 @@
     "name": "Denton",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#22U8YJQ2Y",
+      "dn": "Nyi",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 66,
+      "o": 13,
+      "n": 2,
+      "dur": 98
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -497,7 +509,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-05T19:37:31Z"
+  "snap": "2026-12-05T19:42:31Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
