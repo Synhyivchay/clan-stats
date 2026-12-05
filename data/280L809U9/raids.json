@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 309631,
+  "loot": 311110,
   "raids": 3,
-  "attacks": 72,
-  "districts": 29,
+  "attacks": 73,
+  "districts": 30,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -98,9 +98,9 @@
    {
     "tag": "#9LQ2YUVUY",
     "name": "рома",
-    "a": 2,
-    "lim": 5,
-    "loot": 9390
+    "a": 3,
+    "lim": 6,
+    "loot": 10869
    },
    {
     "tag": "#GRGRRJLR9",
