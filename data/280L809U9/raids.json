@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 374109,
-  "raids": 3,
-  "attacks": 89,
-  "districts": 35,
+  "loot": 378017,
+  "raids": 4,
+  "attacks": 91,
+  "districts": 36,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -96,6 +96,13 @@
     "loot": 17966
    },
    {
+    "tag": "#Y2PQ000UC",
+    "name": "kartik",
+    "a": 6,
+    "lim": 6,
+    "loot": 15668
+   },
+   {
     "tag": "#GUPG2L9RL",
     "name": "Х҉А҉О҉С҉",
     "a": 6,
@@ -108,13 +115,6 @@
     "a": 3,
     "lim": 6,
     "loot": 14491
-   },
-   {
-    "tag": "#Y2PQ000UC",
-    "name": "kartik",
-    "a": 4,
-    "lim": 5,
-    "loot": 11760
    },
    {
     "tag": "#9LQ2YUVUY",

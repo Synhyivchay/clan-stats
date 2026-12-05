@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-05T07:03:14Z"
+  "snap": "2026-12-05T07:08:14Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
@@ -227,9 +227,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 28,
-   "pct": 66.2,
-   "attacks": 11
+   "stars": 31,
+   "pct": 72.87,
+   "attacks": 12
   },
   "them": {
    "tag": "#2RQJY08Y",
@@ -522,7 +522,19 @@
     "name": "sleace",
     "th": 19,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PCU2JUUL0",
+      "dn": "\"\"Hüseyin\"\"®",
+      "dpos": 14,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 26,
+      "n": 3,
+      "dur": 114
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -557,7 +569,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8RY20VCVG",
-  "snap": "2026-12-05T07:03:14Z"
+  "snap": "2026-12-05T07:08:14Z"
  },
  {
   "id": "cwl_20261202T154703Z_2PY9YYYUR",
