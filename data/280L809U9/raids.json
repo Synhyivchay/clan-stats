@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 362349,
+  "loot": 365679,
   "raids": 3,
-  "attacks": 85,
+  "attacks": 86,
   "districts": 35,
   "offReward": 0,
   "defReward": 0,
@@ -122,6 +122,13 @@
     "a": 1,
     "lim": 5,
     "loot": 6020
+   },
+   {
+    "tag": "#Y2PQ000UC",
+    "name": "kartik",
+    "a": 1,
+    "lim": 5,
+    "loot": 3330
    },
    {
     "tag": "#GRULLYL0L",
