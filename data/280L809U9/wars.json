@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-05T15:37:31Z"
+  "snap": "2026-12-05T15:42:31Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 75,
-   "pct": 87.03,
-   "attacks": 27
+   "stars": 78,
+   "pct": 90.37,
+   "attacks": 28
   },
   "them": {
    "tag": "#YRUYG20Q",
@@ -546,7 +546,19 @@
     "name": "OO REEBOK OO",
     "th": 18,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2PRGUVGU2",
+      "dn": "AGN_Miracle",
+      "dpos": 6,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 58,
+      "n": 3,
+      "dur": 125
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -1109,7 +1121,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8GLLG8Q29",
-  "snap": "2026-12-05T15:37:31Z"
+  "snap": "2026-12-05T15:42:31Z"
  },
  {
   "id": "cwl_20261202T155951Z_2JQ99RCUV",
