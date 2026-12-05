@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 407897,
+  "loot": 436369,
   "raids": 4,
-  "attacks": 98,
-  "districts": 36,
+  "attacks": 104,
+  "districts": 39,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -61,11 +61,25 @@
     "loot": 26355
    },
    {
+    "tag": "#Q89CLY00Y",
+    "name": "JOVI",
+    "a": 6,
+    "lim": 6,
+    "loot": 24167
+   },
+   {
     "tag": "#YPR9QR0G8",
     "name": "hunter",
     "a": 6,
     "lim": 6,
     "loot": 24134
+   },
+   {
+    "tag": "#QL0J0RY8Q",
+    "name": "Pudge",
+    "a": 4,
+    "lim": 6,
+    "loot": 22916
    },
    {
     "tag": "#LPQJQ2RJP",
@@ -122,20 +136,6 @@
     "a": 6,
     "lim": 6,
     "loot": 14801
-   },
-   {
-    "tag": "#Q89CLY00Y",
-    "name": "JOVI",
-    "a": 3,
-    "lim": 6,
-    "loot": 13926
-   },
-   {
-    "tag": "#QL0J0RY8Q",
-    "name": "Pudge",
-    "a": 1,
-    "lim": 5,
-    "loot": 4685
    }
   ]
  },
