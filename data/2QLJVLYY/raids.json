@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 469454,
+  "loot": 476579,
   "raids": 4,
-  "attacks": 110,
+  "attacks": 112,
   "districts": 42,
   "offReward": 0,
   "defReward": 0,
@@ -52,6 +52,13 @@
     "a": 6,
     "lim": 6,
     "loot": 29438
+   },
+   {
+    "tag": "#9J02VCC8J",
+    "name": "Денис",
+    "a": 6,
+    "lim": 6,
+    "loot": 28436
    },
    {
     "tag": "#R9G0GPQ0L",
@@ -101,13 +108,6 @@
     "a": 6,
     "lim": 6,
     "loot": 21731
-   },
-   {
-    "tag": "#9J02VCC8J",
-    "name": "Денис",
-    "a": 4,
-    "lim": 6,
-    "loot": 21311
    },
    {
     "tag": "#G8YLUL9YP",

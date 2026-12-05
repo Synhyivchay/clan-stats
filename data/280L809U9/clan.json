@@ -16,9 +16,7 @@
  "warLogPublic": true,
  "trackingSince": "2026-10-15T13:52:34Z",
  "contribFetched": "2026-12-05T05:28:14Z",
- "updated": "2026-12-05T06:03:14Z",
- "errors": [
-  "ЛВК война #8GLLG8GYQ: 525 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-525/\",\"title\":\"Error 525: SSL handshake failed\",\"status\":525,\"detail\":\"The SSL/TLS hand (/clanwarleagues/wars/#8GLLG8GYQ)"
- ],
+ "updated": "2026-12-05T06:08:14Z",
+ "errors": [],
  "show": true
 }
