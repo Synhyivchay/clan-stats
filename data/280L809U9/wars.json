@@ -328,10 +328,22 @@
     }
    },
    {
+    "tag": "#2P0JQ09CY",
+    "name": "grootich",
+    "th": 16,
+    "pos": 26,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
     "tag": "#LRR9VR0CY",
     "name": "Begbus",
     "th": 16,
-    "pos": 26,
+    "pos": 27,
     "attacks": [],
     "def": {
      "n": 0,
@@ -343,7 +355,7 @@
     "tag": "#L9GQPGPYV",
     "name": "Johan",
     "th": 16,
-    "pos": 27,
+    "pos": 28,
     "attacks": [],
     "def": {
      "n": 0,
@@ -355,7 +367,7 @@
     "tag": "#LV9VQJ8GP",
     "name": "Фалирит",
     "th": 16,
-    "pos": 28,
+    "pos": 29,
     "attacks": [],
     "def": {
      "n": 0,
@@ -367,18 +379,6 @@
     "tag": "#QG29GRYJR",
     "name": "JEKA",
     "th": 15,
-    "pos": 29,
-    "attacks": [],
-    "def": {
-     "n": 0,
-     "s": null,
-     "p": null
-    }
-   },
-   {
-    "tag": "#GUPG2L9RL",
-    "name": "Х҉А҉О҉С҉",
-    "th": 17,
     "pos": 30,
     "attacks": [],
     "def": {
@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-05T15:07:31Z"
+  "snap": "2026-12-05T15:12:31Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 64,
-   "pct": 74.6,
-   "attacks": 23
+   "stars": 69,
+   "pct": 80.37,
+   "attacks": 25
   },
   "them": {
    "tag": "#YRUYG20Q",
@@ -654,7 +654,19 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2RQVPPQ8U",
+      "dn": "☆ni_ta★",
+      "dpos": 13,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 55,
+      "n": 3,
+      "dur": 122
+     }
+    ],
     "def": {
      "n": 1,
      "s": 1,
@@ -954,7 +966,19 @@
     "name": "grootich",
     "th": 16,
     "pos": 26,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PGJVQ8PQU",
+      "dn": "ミ KING BOYY ミ",
+      "dpos": 26,
+      "dth": 18,
+      "s": 2,
+      "p": 73,
+      "o": 54,
+      "n": 2,
+      "dur": 96
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -1061,7 +1085,7 @@
   "season": "2026-12-01",
   "round": 3,
   "warTag": "#8GLLG8Q29",
-  "snap": "2026-12-05T15:07:31Z"
+  "snap": "2026-12-05T15:12:31Z"
  },
  {
   "id": "cwl_20261202T155951Z_2JQ99RCUV",
