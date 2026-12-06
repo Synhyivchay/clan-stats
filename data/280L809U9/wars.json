@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-06T06:51:30Z"
+  "snap": "2026-12-06T06:56:30Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
@@ -407,18 +407,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 37,
-   "pct": 48.13,
-   "attacks": 17
+   "stars": 40,
+   "pct": 51.47,
+   "attacks": 18
   },
   "them": {
    "tag": "#2YG0YRY22",
    "name": "ālęҳ ƒāmįly",
    "badge": "https://api-assets.clashofclans.com/badges/200/r-Hg_83pfPc5ZFZZhbFO_fSnErDbbOSrC-1ZnoMBWFY.png",
    "level": 18,
-   "stars": 57,
-   "pct": 68.5,
-   "attacks": 21
+   "stars": 59,
+   "pct": 71.13,
+   "attacks": 22
   },
   "members": [
    {
@@ -536,9 +536,9 @@
     "pos": 6,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 79
     }
    },
    {
@@ -582,7 +582,19 @@
     "name": "ㅤㅤㅤㅤ",
     "th": 18,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#P80QGLVYY",
+      "dn": "DINO ⚡️",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 39,
+      "n": 3,
+      "dur": 104
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -989,7 +1001,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-06T06:51:30Z"
+  "snap": "2026-12-06T06:56:30Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
