@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8RYQCQULL",
-  "snap": "2026-12-06T17:28:36Z"
+  "snap": "2026-12-06T17:33:36Z"
  },
  {
   "id": "cwl_20261205T160517Z_RGJ8QUVY",
@@ -236,9 +236,9 @@
    "name": "LOVE MODE",
    "badge": "https://api-assets.clashofclans.com/badges/200/NLGVlOXuKzsT2yBuKYl5CPxp2OWGk0JGQ1SxuPtsPhU.png",
    "level": 9,
-   "stars": 24,
-   "pct": 58.93,
-   "attacks": 9
+   "stars": 27,
+   "pct": 65.6,
+   "attacks": 10
   },
   "members": [
    {
@@ -500,16 +500,16 @@
     "pos": 15,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    }
   ],
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8RYYQV2GL",
-  "snap": "2026-12-06T17:28:36Z"
+  "snap": "2026-12-06T17:33:36Z"
  },
  {
   "id": "cwl_20261204T155310Z_GYCJ0UR9",
