@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-06T08:51:30Z"
+  "snap": "2026-12-06T08:56:30Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 40,
-   "pct": 51.47,
-   "attacks": 18
+   "stars": 43,
+   "pct": 54.8,
+   "attacks": 19
   },
   "them": {
    "tag": "#2YG0YRY22",
@@ -762,7 +762,19 @@
     "name": "prime",
     "th": 18,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8YJ9GQLC8",
+      "dn": "Addicted Piku",
+      "dpos": 18,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 42,
+      "n": 3,
+      "dur": 93
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -1001,7 +1013,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-06T08:51:30Z"
+  "snap": "2026-12-06T08:56:30Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",

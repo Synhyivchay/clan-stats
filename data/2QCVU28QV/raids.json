@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 327789,
+  "loot": 343442,
   "raids": 4,
-  "attacks": 78,
-  "districts": 28,
+  "attacks": 81,
+  "districts": 30,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -89,6 +89,13 @@
     "loot": 20918
    },
    {
+    "tag": "#9CJ9U0LL",
+    "name": "Evil Kruemel",
+    "a": 4,
+    "lim": 6,
+    "loot": 20093
+   },
+   {
     "tag": "#G29QC0G0G",
     "name": "Riesen_Stinker",
     "a": 6,
@@ -108,13 +115,6 @@
     "a": 2,
     "lim": 6,
     "loot": 10550
-   },
-   {
-    "tag": "#9CJ9U0LL",
-    "name": "Evil Kruemel",
-    "a": 1,
-    "lim": 5,
-    "loot": 4440
    }
   ]
  },
