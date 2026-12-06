@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8RYQCQULL",
-  "snap": "2026-12-06T16:08:36Z"
+  "snap": "2026-12-06T16:13:36Z"
  },
  {
   "id": "cwl_20261205T160517Z_RGJ8QUVY",
@@ -227,18 +227,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 4,
+   "pct": 11.47,
+   "attacks": 2
   },
   "them": {
    "tag": "#RGJ8QUVY",
    "name": "LOVE MODE",
    "badge": "https://api-assets.clashofclans.com/badges/200/NLGVlOXuKzsT2yBuKYl5CPxp2OWGk0JGQ1SxuPtsPhU.png",
    "level": 9,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 3,
+   "pct": 6.67,
+   "attacks": 1
   },
   "members": [
    {
@@ -294,7 +294,19 @@
     "name": "■◇LEGENDARNIY◇■",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9YU89VJVP",
+      "dn": "faisal bhuiyan",
+      "dpos": 5,
+      "dth": 19,
+      "s": 2,
+      "p": 85,
+      "o": 2,
+      "n": 2,
+      "dur": 108
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -366,7 +378,19 @@
     "name": "~LuciFer~",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9V2RRQV09",
+      "dn": "VIGON",
+      "dpos": 11,
+      "dth": 19,
+      "s": 2,
+      "p": 87,
+      "o": 1,
+      "n": 2,
+      "dur": 101
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -392,9 +416,9 @@
     "pos": 13,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -425,7 +449,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8RYYQV2GL",
-  "snap": "2026-12-06T16:08:36Z"
+  "snap": "2026-12-06T16:13:36Z"
  },
  {
   "id": "cwl_20261204T155310Z_GYCJ0UR9",

@@ -731,8 +731,8 @@
     "state": "inWar",
     "a": {
      "tag": "#280P2JVLQ",
-     "stars": 66,
-     "pct": 83.23333333333333
+     "stars": 68,
+     "pct": 86.16666666666667
     },
     "b": {
      "tag": "#2GVGYCPCP",
@@ -742,7 +742,7 @@
    },
    "#8GLGCR0GY": {
     "round": 4,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#YRUYG20Q",
      "stars": 72,
@@ -756,16 +756,16 @@
    },
    "#8GLGCRPQ9": {
     "round": 4,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2JQ99RCUV",
-     "stars": 62,
-     "pct": 74.96666666666667
+     "stars": 63,
+     "pct": 77.5
     },
     "b": {
      "tag": "#9GV2GYUQ",
-     "stars": 64,
-     "pct": 77.6
+     "stars": 67,
+     "pct": 80.93333333333334
     }
    },
    "#8GLC20UVQ": {

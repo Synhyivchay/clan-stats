@@ -734,13 +734,13 @@
     "state": "inWar",
     "a": {
      "tag": "#2RJ0VJLG9",
-     "stars": 0,
-     "pct": 0.0
+     "stars": 3,
+     "pct": 6.666666666666667
     },
     "b": {
      "tag": "#2RQJY08Y",
-     "stars": 0,
-     "pct": 0.0
+     "stars": 8,
+     "pct": 19.4
     }
    },
    "#8RYYQUCRG": {
@@ -767,8 +767,8 @@
     },
     "b": {
      "tag": "#2QCVJ8ULR",
-     "stars": 0,
-     "pct": 0.0
+     "stars": 3,
+     "pct": 6.666666666666667
     }
    },
    "#8RYQCQGQG": {
