@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 4,
   "warTag": "#8JYQCG98V",
-  "snap": "2026-12-06T20:46:00Z"
+  "snap": "2026-12-06T20:51:00Z"
  },
  {
   "id": "cwl_20261205T055647Z_2PVC8V9R",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 27,
-   "pct": 63.8,
-   "attacks": 10
+   "stars": 28,
+   "pct": 69.0,
+   "attacks": 11
   },
   "them": {
    "tag": "#2PVC8V9R",
@@ -246,7 +246,19 @@
     "name": "Rudi",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YUYPG9Y2L",
+      "dn": "6_musti",
+      "dpos": 14,
+      "dth": 19,
+      "s": 1,
+      "p": 78,
+      "o": 24,
+      "n": 1,
+      "dur": 116
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -545,7 +557,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-06T20:46:00Z"
+  "snap": "2026-12-06T20:51:00Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",
