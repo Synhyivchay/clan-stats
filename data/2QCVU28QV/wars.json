@@ -40,22 +40,10 @@
     }
    },
    {
-    "tag": "#G29QC0G0G",
-    "name": "Riesen_Stinker",
-    "th": 19,
-    "pos": 2,
-    "attacks": [],
-    "def": {
-     "n": 0,
-     "s": null,
-     "p": null
-    }
-   },
-   {
     "tag": "#J9VRQ882",
     "name": "RudiV2",
     "th": 19,
-    "pos": 3,
+    "pos": 2,
     "attacks": [],
     "def": {
      "n": 0,
@@ -67,7 +55,7 @@
     "tag": "#LG8YC2Y92",
     "name": "Kingdingeling",
     "th": 19,
-    "pos": 4,
+    "pos": 3,
     "attacks": [],
     "def": {
      "n": 0,
@@ -76,10 +64,10 @@
     }
    },
    {
-    "tag": "#9090P29L9",
-    "name": "Louis™️187",
+    "tag": "#22L9YGQ2U",
+    "name": "slory",
     "th": 19,
-    "pos": 5,
+    "pos": 4,
     "attacks": [],
     "def": {
      "n": 0,
@@ -91,7 +79,7 @@
     "tag": "#9J0QP2CU8",
     "name": "xXDamage",
     "th": 19,
-    "pos": 6,
+    "pos": 5,
     "attacks": [],
     "def": {
      "n": 0,
@@ -103,7 +91,7 @@
     "tag": "#9CJ9U0LL",
     "name": "Evil Kruemel",
     "th": 19,
-    "pos": 7,
+    "pos": 6,
     "attacks": [],
     "def": {
      "n": 0,
@@ -115,7 +103,7 @@
     "tag": "#L9P0UP28",
     "name": "Killer 2000",
     "th": 19,
-    "pos": 8,
+    "pos": 7,
     "attacks": [],
     "def": {
      "n": 0,
@@ -127,7 +115,7 @@
     "tag": "#YU99PU9GQ",
     "name": "Luka Tate",
     "th": 19,
-    "pos": 9,
+    "pos": 8,
     "attacks": [],
     "def": {
      "n": 0,
@@ -139,7 +127,7 @@
     "tag": "#9U20UCLV2",
     "name": "LokiPhil",
     "th": 19,
-    "pos": 10,
+    "pos": 9,
     "attacks": [],
     "def": {
      "n": 0,
@@ -151,7 +139,7 @@
     "tag": "#80CLP9QQ0",
     "name": "hazhir ro",
     "th": 19,
-    "pos": 11,
+    "pos": 10,
     "attacks": [],
     "def": {
      "n": 0,
@@ -163,7 +151,7 @@
     "tag": "#20PC0PL2L",
     "name": "Ｍ Λ Ｘ",
     "th": 19,
-    "pos": 12,
+    "pos": 11,
     "attacks": [],
     "def": {
      "n": 0,
@@ -175,7 +163,7 @@
     "tag": "#PJP0008CV",
     "name": "AnoNymous",
     "th": 19,
-    "pos": 13,
+    "pos": 12,
     "attacks": [],
     "def": {
      "n": 0,
@@ -187,7 +175,7 @@
     "tag": "#29GQQY0R8",
     "name": "Noah",
     "th": 19,
-    "pos": 14,
+    "pos": 13,
     "attacks": [],
     "def": {
      "n": 0,
@@ -198,6 +186,18 @@
    {
     "tag": "#2YRLLG9JC",
     "name": "Monkey D. Lorik",
+    "th": 19,
+    "pos": 14,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#YL0QYGP0V",
+    "name": "Bassko",
     "th": 19,
     "pos": 15,
     "attacks": [],
@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 4,
   "warTag": "#8JYQCG98V",
-  "snap": "2026-12-06T23:16:00Z"
+  "snap": "2026-12-06T23:21:00Z"
  },
  {
   "id": "cwl_20261205T055647Z_2PVC8V9R",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 36,
-   "pct": 88.4,
-   "attacks": 14
+   "stars": 39,
+   "pct": 95.07,
+   "attacks": 15
   },
   "them": {
    "tag": "#2PVC8V9R",
@@ -294,7 +294,19 @@
     "name": "RudiV2",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#JLU802L",
+      "dn": "lamLiam",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 30,
+      "n": 3,
+      "dur": 104
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -593,7 +605,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-06T23:16:00Z"
+  "snap": "2026-12-06T23:21:00Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",

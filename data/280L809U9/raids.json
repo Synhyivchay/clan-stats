@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 845896,
+  "loot": 854198,
   "raids": 10,
-  "attacks": 205,
-  "districts": 77,
+  "attacks": 207,
+  "districts": 78,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -243,6 +243,13 @@
     "loot": 13423
    },
    {
+    "tag": "#CUQYLPU",
+    "name": "ФЕРЗЬ",
+    "a": 3,
+    "lim": 6,
+    "loot": 11547
+   },
+   {
     "tag": "#QPG999QV0",
     "name": "Dipper Painz",
     "a": 3,
@@ -255,13 +262,6 @@
     "a": 2,
     "lim": 6,
     "loot": 7975
-   },
-   {
-    "tag": "#CUQYLPU",
-    "name": "ФЕРЗЬ",
-    "a": 1,
-    "lim": 5,
-    "loot": 3245
    },
    {
     "tag": "#GRULLYL0L",
