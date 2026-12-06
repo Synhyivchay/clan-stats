@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 763684,
+  "loot": 770114,
   "raids": 9,
-  "attacks": 176,
+  "attacks": 178,
   "districts": 71,
   "offReward": 0,
   "defReward": 0,
@@ -220,6 +220,13 @@
     "a": 2,
     "lim": 6,
     "loot": 9141
+   },
+   {
+    "tag": "#28Q8J0RYG",
+    "name": "Mi4man",
+    "a": 2,
+    "lim": 5,
+    "loot": 6430
    }
   ]
  },
