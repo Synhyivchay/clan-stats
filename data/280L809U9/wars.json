@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-06T09:11:30Z"
+  "snap": "2026-12-06T09:16:30Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
@@ -416,9 +416,9 @@
    "name": "ālęҳ ƒāmįly",
    "badge": "https://api-assets.clashofclans.com/badges/200/r-Hg_83pfPc5ZFZZhbFO_fSnErDbbOSrC-1ZnoMBWFY.png",
    "level": 18,
-   "stars": 62,
-   "pct": 74.47,
-   "attacks": 23
+   "stars": 64,
+   "pct": 77.73,
+   "attacks": 24
   },
   "members": [
    {
@@ -956,9 +956,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 98
     }
    },
    {
@@ -1013,7 +1013,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-06T09:11:30Z"
+  "snap": "2026-12-06T09:16:30Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
