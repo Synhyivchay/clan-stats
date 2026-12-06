@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 343442,
+  "loot": 353754,
   "raids": 4,
-  "attacks": 81,
-  "districts": 30,
+  "attacks": 83,
+  "districts": 31,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#9CJ9U0LL",
+    "name": "Evil Kruemel",
+    "a": 6,
+    "lim": 6,
+    "loot": 30405
+   },
    {
     "tag": "#QUUCY9VYQ",
     "name": "Marc",
@@ -87,13 +94,6 @@
     "a": 6,
     "lim": 6,
     "loot": 20918
-   },
-   {
-    "tag": "#9CJ9U0LL",
-    "name": "Evil Kruemel",
-    "a": 4,
-    "lim": 6,
-    "loot": 20093
    },
    {
     "tag": "#G29QC0G0G",
