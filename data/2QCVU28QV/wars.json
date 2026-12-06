@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-06T01:56:14Z"
+  "snap": "2026-12-06T02:01:14Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",
@@ -236,9 +236,9 @@
    "name": "THE LAST EMPIRE",
    "badge": "https://api-assets.clashofclans.com/badges/200/vFvJTqWniJU1h7JG2YSifULFjfVZzH1rDClxoswchQw.png",
    "level": 19,
-   "stars": 39,
-   "pct": 92.87,
-   "attacks": 14
+   "stars": 42,
+   "pct": 99.53,
+   "attacks": 15
   },
   "members": [
    {
@@ -548,9 +548,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -605,7 +605,7 @@
   "season": "2026-12-03",
   "round": 2,
   "warTag": "#8JY9PQJGY",
-  "snap": "2026-12-06T01:56:14Z"
+  "snap": "2026-12-06T02:01:14Z"
  },
  {
   "id": "cwl_20261203T053647Z_2QLL8RG92",
