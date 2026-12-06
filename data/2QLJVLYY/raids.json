@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 734202,
+  "loot": 763684,
   "raids": 9,
-  "attacks": 170,
-  "districts": 68,
+  "attacks": 176,
+  "districts": 71,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -73,6 +73,13 @@
     "a": 6,
     "lim": 6,
     "loot": 29518
+   },
+   {
+    "tag": "#LLUP8P8L0",
+    "name": "sleace",
+    "a": 6,
+    "lim": 6,
+    "loot": 29482
    },
    {
     "tag": "#8GGC8UY08",
