@@ -728,7 +728,7 @@
    },
    "#8GLGCGVP2": {
     "round": 4,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#280P2JVLQ",
      "stars": 68,
@@ -770,7 +770,7 @@
    },
    "#8GLC20UVQ": {
     "round": 5,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#280P2JVLQ",
      "stars": 0,
@@ -784,7 +784,7 @@
    },
    "#8GLC209CQ": {
     "round": 5,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#YRUYG20Q",
      "stars": 0,
