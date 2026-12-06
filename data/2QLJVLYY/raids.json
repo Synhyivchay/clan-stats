@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 581249,
+  "loot": 584786,
   "raids": 7,
-  "attacks": 135,
-  "districts": 52,
+  "attacks": 136,
+  "districts": 53,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -168,9 +168,9 @@
    {
     "tag": "#9P28CV0L0",
     "name": "0777",
-    "a": 2,
+    "a": 3,
     "lim": 6,
-    "loot": 7592
+    "loot": 11129
    },
    {
     "tag": "#YCU8JR28U",
