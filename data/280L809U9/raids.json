@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 842651,
+  "loot": 845896,
   "raids": 10,
-  "attacks": 204,
+  "attacks": 205,
   "districts": 77,
   "offReward": 0,
   "defReward": 0,
@@ -255,6 +255,13 @@
     "a": 2,
     "lim": 6,
     "loot": 7975
+   },
+   {
+    "tag": "#CUQYLPU",
+    "name": "ФЕРЗЬ",
+    "a": 1,
+    "lim": 5,
+    "loot": 3245
    },
    {
     "tag": "#GRULLYL0L",
