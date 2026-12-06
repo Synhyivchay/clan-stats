@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 4,
   "warTag": "#8JYQCG98V",
-  "snap": "2026-12-06T08:31:30Z"
+  "snap": "2026-12-06T08:36:30Z"
  },
  {
   "id": "cwl_20261205T055647Z_2PVC8V9R",
@@ -236,9 +236,9 @@
    "name": "castle killers",
    "badge": "https://api-assets.clashofclans.com/badges/200/ONBHOVymboouRJOXq5B9HfIU2I5YZhyIFLSuvmSnuqA.png",
    "level": 28,
-   "stars": 11,
-   "pct": 26.2,
-   "attacks": 4
+   "stars": 14,
+   "pct": 32.87,
+   "attacks": 5
   },
   "members": [
    {
@@ -272,9 +272,9 @@
     "pos": 3,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -425,7 +425,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-06T08:31:30Z"
+  "snap": "2026-12-06T08:36:30Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",
