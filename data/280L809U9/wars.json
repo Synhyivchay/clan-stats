@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-06T15:48:36Z"
+  "snap": "2026-12-06T15:53:36Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
@@ -407,18 +407,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 65,
-   "pct": 81.87,
-   "attacks": 28
+   "stars": 68,
+   "pct": 85.2,
+   "attacks": 29
   },
   "them": {
    "tag": "#2YG0YRY22",
    "name": "ālęҳ ƒāmįly",
    "badge": "https://api-assets.clashofclans.com/badges/200/r-Hg_83pfPc5ZFZZhbFO_fSnErDbbOSrC-1ZnoMBWFY.png",
    "level": 18,
-   "stars": 75,
-   "pct": 91.0,
-   "attacks": 28
+   "stars": 78,
+   "pct": 94.33,
+   "attacks": 29
   },
   "members": [
    {
@@ -570,7 +570,19 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9RQYVPV20",
+      "dn": "Gulshan",
+      "dpos": 29,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 57,
+      "n": 3,
+      "dur": 83
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -644,9 +656,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -1121,7 +1133,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-06T15:48:36Z"
+  "snap": "2026-12-06T15:53:36Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
