@@ -567,7 +567,7 @@
    },
    "#8JY9PQCUR": {
     "round": 2,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2LVYQC2QU",
      "stars": 37,
@@ -581,7 +581,7 @@
    },
    "#8JY9PQV8V": {
     "round": 2,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2QLL8RG92",
      "stars": 41,
@@ -595,7 +595,7 @@
    },
    "#8JY9PG0Q9": {
     "round": 2,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2PVC8V9R",
      "stars": 44,
