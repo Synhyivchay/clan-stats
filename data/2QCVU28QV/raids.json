@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 353754,
-  "raids": 4,
-  "attacks": 83,
-  "districts": 31,
+  "loot": 409916,
+  "raids": 5,
+  "attacks": 96,
+  "districts": 36,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -17,6 +17,13 @@
     "a": 6,
     "lim": 6,
     "loot": 30405
+   },
+   {
+    "tag": "#LRV88C0RQ",
+    "name": "Bigmac's sohn",
+    "a": 6,
+    "lim": 6,
+    "loot": 28803
    },
    {
     "tag": "#QUUCY9VYQ",
@@ -59,6 +66,13 @@
     "a": 6,
     "lim": 6,
     "loot": 25860
+   },
+   {
+    "tag": "#29GQQY0R8",
+    "name": "Noah",
+    "a": 6,
+    "lim": 6,
+    "loot": 25033
    },
    {
     "tag": "#2YRLLG9JC",
@@ -105,9 +119,9 @@
    {
     "tag": "#20PC0PL2L",
     "name": "Ｍ Λ Ｘ",
-    "a": 3,
+    "a": 4,
     "lim": 6,
-    "loot": 11763
+    "loot": 14089
    },
    {
     "tag": "#LG8YC2Y92",

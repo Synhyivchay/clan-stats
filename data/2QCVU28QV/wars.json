@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 4,
   "warTag": "#8JYQCG98V",
-  "snap": "2026-12-06T09:26:30Z"
+  "snap": "2026-12-06T11:58:36Z"
  },
  {
   "id": "cwl_20261205T055647Z_2PVC8V9R",
@@ -227,18 +227,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 12,
+   "pct": 26.67,
+   "attacks": 4
   },
   "them": {
    "tag": "#2PVC8V9R",
    "name": "castle killers",
    "badge": "https://api-assets.clashofclans.com/badges/200/ONBHOVymboouRJOXq5B9HfIU2I5YZhyIFLSuvmSnuqA.png",
    "level": 28,
-   "stars": 20,
-   "pct": 46.2,
-   "attacks": 7
+   "stars": 25,
+   "pct": 58.93,
+   "attacks": 9
   },
   "members": [
    {
@@ -248,9 +248,9 @@
     "pos": 1,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 91
     }
    },
    {
@@ -260,9 +260,9 @@
     "pos": 2,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -342,7 +342,19 @@
     "name": "hazhir ro",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LQLJJRG2",
+      "dn": "AgValyu",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 8,
+      "n": 3,
+      "dur": 132
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -366,7 +378,19 @@
     "name": "Ｍ Λ Ｘ",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LJP0880J",
+      "dn": "soju",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 9,
+      "n": 3,
+      "dur": 109
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -402,7 +426,19 @@
     "name": "Noah",
     "th": 19,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#88P0GPLQ2",
+      "dn": "Shantanu 1",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 12,
+      "n": 3,
+      "dur": 98
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -414,7 +450,19 @@
     "name": "Monkey D. Lorik",
     "th": 19,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GGL9C0GPG",
+      "dn": "CB Daenerys",
+      "dpos": 15,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 13,
+      "n": 3,
+      "dur": 157
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -425,7 +473,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-06T09:26:30Z"
+  "snap": "2026-12-06T11:58:36Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",

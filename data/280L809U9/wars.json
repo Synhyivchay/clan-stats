@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-06T09:26:30Z"
+  "snap": "2026-12-06T11:58:36Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
@@ -407,18 +407,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 43,
-   "pct": 54.8,
-   "attacks": 19
+   "stars": 46,
+   "pct": 58.13,
+   "attacks": 20
   },
   "them": {
    "tag": "#2YG0YRY22",
    "name": "ālęҳ ƒāmįly",
    "badge": "https://api-assets.clashofclans.com/badges/200/r-Hg_83pfPc5ZFZZhbFO_fSnErDbbOSrC-1ZnoMBWFY.png",
    "level": 18,
-   "stars": 64,
-   "pct": 77.73,
-   "attacks": 24
+   "stars": 75,
+   "pct": 91.0,
+   "attacks": 28
   },
   "members": [
    {
@@ -572,9 +572,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -596,9 +596,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 98
     }
    },
    {
@@ -798,7 +798,19 @@
     "name": "Aviasales",
     "th": 17,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YVGL929L2",
+      "dn": "Arsh Aujla",
+      "dpos": 20,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 48,
+      "n": 3,
+      "dur": 154
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -908,9 +920,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -932,9 +944,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -1013,7 +1025,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-06T09:26:30Z"
+  "snap": "2026-12-06T11:58:36Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
