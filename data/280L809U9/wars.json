@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8GLVYY90R",
-  "snap": "2026-12-06T21:21:00Z"
+  "snap": "2026-12-06T21:26:00Z"
  },
  {
   "id": "cwl_20261205T161435Z_9GV2GYUQ",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 20,
-   "pct": 26.6,
-   "attacks": 9
+   "stars": 23,
+   "pct": 29.93,
+   "attacks": 10
   },
   "them": {
    "tag": "#9GV2GYUQ",
@@ -570,7 +570,19 @@
     "name": "DimagFM",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2GRV2GQG0",
+      "dn": "susu2014",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 13,
+      "n": 3,
+      "dur": 124
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -893,7 +905,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-06T21:21:00Z"
+  "snap": "2026-12-06T21:26:00Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
