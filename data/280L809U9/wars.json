@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-06T14:08:36Z"
+  "snap": "2026-12-06T14:13:36Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 55,
-   "pct": 69.37,
-   "attacks": 24
+   "stars": 58,
+   "pct": 72.7,
+   "attacks": 25
   },
   "them": {
    "tag": "#2YG0YRY22",
@@ -642,7 +642,19 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QCYCRCU22",
+      "dn": "FordGamingPH",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 53,
+      "n": 3,
+      "dur": 140
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -1073,7 +1085,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-06T14:08:36Z"
+  "snap": "2026-12-06T14:13:36Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
