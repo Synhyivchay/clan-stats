@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8RYYQV2GL",
-  "snap": "2026-12-06T04:26:30Z"
+  "snap": "2026-12-06T04:31:30Z"
  },
  {
   "id": "cwl_20261204T155310Z_GYCJ0UR9",
@@ -236,9 +236,9 @@
    "name": "MM FAMILY",
    "badge": "https://api-assets.clashofclans.com/badges/200/KrQ_9CWbdq_SztH-DFRlQFPecC6_yIO_wbSe_OlTxlc.png",
    "level": 15,
-   "stars": 26,
-   "pct": 64.47,
-   "attacks": 10
+   "stars": 29,
+   "pct": 71.13,
+   "attacks": 11
   },
   "members": [
    {
@@ -428,9 +428,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -533,7 +533,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-06T04:26:30Z"
+  "snap": "2026-12-06T04:31:30Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
