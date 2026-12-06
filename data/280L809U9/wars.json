@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 2,
+   "pct": 3.3,
+   "attacks": 1
   },
   "them": {
    "tag": "#9GV2GYUQ",
@@ -296,7 +296,19 @@
     "name": "алексей3",
     "th": 17,
     "pos": 23,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LVGV0QCV8",
+      "dn": "Neyma Jr",
+      "dpos": 23,
+      "dth": 17,
+      "s": 2,
+      "p": 99,
+      "o": 1,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -391,7 +403,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-06T16:28:36Z"
+  "snap": "2026-12-06T16:33:36Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
