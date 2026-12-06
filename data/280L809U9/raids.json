@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 834676,
+  "loot": 839215,
   "raids": 10,
-  "attacks": 202,
-  "districts": 75,
+  "attacks": 203,
+  "districts": 76,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -250,18 +250,18 @@
     "loot": 9908
    },
    {
+    "tag": "#LGRVJULJJ",
+    "name": "DimagFM",
+    "a": 1,
+    "lim": 6,
+    "loot": 4539
+   },
+   {
     "tag": "#GRULLYL0L",
     "name": "alijon",
     "a": 1,
     "lim": 6,
     "loot": 1081
-   },
-   {
-    "tag": "#LGRVJULJJ",
-    "name": "DimagFM",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
