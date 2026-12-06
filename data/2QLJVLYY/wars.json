@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8RYYQV2GL",
-  "snap": "2026-12-06T13:33:36Z"
+  "snap": "2026-12-06T13:38:36Z"
  },
  {
   "id": "cwl_20261204T155310Z_GYCJ0UR9",
@@ -227,9 +227,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 32,
-   "pct": 83.27,
-   "attacks": 14
+   "stars": 34,
+   "pct": 88.27,
+   "attacks": 15
   },
   "them": {
    "tag": "#GYCJ0UR9",
@@ -390,7 +390,19 @@
     "name": "000Sergey000",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q88PJLJVV",
+      "dn": "Myat Lin",
+      "dpos": 7,
+      "dth": 19,
+      "s": 2,
+      "p": 75,
+      "o": 30,
+      "n": 2,
+      "dur": 142
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -593,7 +605,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-06T13:33:36Z"
+  "snap": "2026-12-06T13:38:36Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
