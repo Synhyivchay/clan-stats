@@ -597,7 +597,8 @@
    "#8GLPPPLQ9": "cwl_20261202T155951Z_2JQ99RCUV",
    "#8GLLG8Q29": "cwl_20261203T161228Z_YRUYG20Q",
    "#8GLGCR2UR": "cwl_20261204T161239Z_2YG0YRY22",
-   "#8GLC20Y2C": "cwl_20261205T161435Z_9GV2GYUQ"
+   "#8GLC20Y2C": "cwl_20261205T161435Z_9GV2GYUQ",
+   "#8GLVYY90R": "cwl_20261206T163916Z_280P2JVLQ"
   },
   "others": {
    "#8GL8RL8GY": {
@@ -792,8 +793,8 @@
     },
     "b": {
      "tag": "#2JQ99RCUV",
-     "stars": 0,
-     "pct": 0.0
+     "stars": 6,
+     "pct": 6.666666666666667
     }
    },
    "#8GLC20LL2": {
