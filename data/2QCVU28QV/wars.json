@@ -1,8 +1,222 @@
 [
  {
-  "id": "cwl_20261205T055647Z_2PVC8V9R",
+  "id": "cwl_20261206T060026Z_2LVYQC2QU",
   "type": "cwl",
   "state": "preparation",
+  "prep": "2026-12-06T06:00:26Z",
+  "start": "2026-12-07T06:00:23Z",
+  "end": "2026-12-08T06:00:23Z",
+  "teamSize": 15,
+  "apm": 1,
+  "us": {
+   "tag": "#2QCVU28QV",
+   "name": "! ELITE !",
+   "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
+   "level": 27,
+   "stars": 0,
+   "pct": 0.0,
+   "attacks": 0
+  },
+  "them": {
+   "tag": "#2LVYQC2QU",
+   "name": "☣️thunder clan☣",
+   "badge": "https://api-assets.clashofclans.com/badges/200/awSZUNxJ5JHW7u1yyxuzZYj6P0nso6Cok85DUaywEWo.png",
+   "level": 28,
+   "stars": 0,
+   "pct": 0.0,
+   "attacks": 0
+  },
+  "members": [
+   {
+    "tag": "#2GG9VVGQJ",
+    "name": "Rudi",
+    "th": 19,
+    "pos": 1,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#G29QC0G0G",
+    "name": "Riesen_Stinker",
+    "th": 19,
+    "pos": 2,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#J9VRQ882",
+    "name": "RudiV2",
+    "th": 19,
+    "pos": 3,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#LG8YC2Y92",
+    "name": "Kingdingeling",
+    "th": 19,
+    "pos": 4,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#9090P29L9",
+    "name": "Louis™️187",
+    "th": 19,
+    "pos": 5,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#9J0QP2CU8",
+    "name": "xXDamage",
+    "th": 19,
+    "pos": 6,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#9CJ9U0LL",
+    "name": "Evil Kruemel",
+    "th": 19,
+    "pos": 7,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#L9P0UP28",
+    "name": "Killer 2000",
+    "th": 19,
+    "pos": 8,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#YU99PU9GQ",
+    "name": "Luka Tate",
+    "th": 19,
+    "pos": 9,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#9U20UCLV2",
+    "name": "LokiPhil",
+    "th": 19,
+    "pos": 10,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#80CLP9QQ0",
+    "name": "hazhir ro",
+    "th": 19,
+    "pos": 11,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#20PC0PL2L",
+    "name": "Ｍ Λ Ｘ",
+    "th": 19,
+    "pos": 12,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#PJP0008CV",
+    "name": "AnoNymous",
+    "th": 19,
+    "pos": 13,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#29GQQY0R8",
+    "name": "Noah",
+    "th": 19,
+    "pos": 14,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#2YRLLG9JC",
+    "name": "Monkey D. Lorik",
+    "th": 19,
+    "pos": 15,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   }
+  ],
+  "season": "2026-12-03",
+  "round": 4,
+  "warTag": "#8JYQCG98V",
+  "snap": "2026-12-06T06:01:30Z"
+ },
+ {
+  "id": "cwl_20261205T055647Z_2PVC8V9R",
+  "type": "cwl",
+  "state": "inWar",
   "prep": "2026-12-05T05:56:47Z",
   "start": "2026-12-06T05:56:46Z",
   "end": "2026-12-07T05:56:46Z",
@@ -22,9 +236,9 @@
    "name": "castle killers",
    "badge": "https://api-assets.clashofclans.com/badges/200/ONBHOVymboouRJOXq5B9HfIU2I5YZhyIFLSuvmSnuqA.png",
    "level": 28,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 3,
+   "pct": 6.67,
+   "attacks": 1
   },
   "members": [
    {
@@ -118,9 +332,9 @@
     "pos": 8,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -211,7 +425,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-06T05:56:30Z"
+  "snap": "2026-12-06T06:01:30Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",
