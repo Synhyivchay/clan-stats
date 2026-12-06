@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 4,
   "warTag": "#8JYQCG98V",
-  "snap": "2026-12-06T17:13:36Z"
+  "snap": "2026-12-06T17:18:36Z"
  },
  {
   "id": "cwl_20261205T055647Z_2PVC8V9R",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 18,
-   "pct": 40.0,
-   "attacks": 6
+   "stars": 21,
+   "pct": 46.67,
+   "attacks": 7
   },
   "them": {
    "tag": "#2PVC8V9R",
@@ -342,7 +342,19 @@
     "name": "Killer 2000",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q8RRPRYUY",
+      "dn": "Derek 4",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 20,
+      "n": 3,
+      "dur": 127
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -497,7 +509,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-06T17:13:36Z"
+  "snap": "2026-12-06T17:18:36Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",
