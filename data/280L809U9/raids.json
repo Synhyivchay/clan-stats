@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 735793,
+  "loot": 739293,
   "raids": 9,
-  "attacks": 174,
+  "attacks": 175,
   "districts": 68,
   "offReward": 0,
   "defReward": 0,
@@ -152,6 +152,13 @@
     "loot": 24306
    },
    {
+    "tag": "#82QQ2QY0V",
+    "name": "Дракс",
+    "a": 5,
+    "lim": 6,
+    "loot": 22484
+   },
+   {
     "tag": "#QQ90VV9L2",
     "name": "Aviasales",
     "a": 6,
@@ -178,13 +185,6 @@
     "a": 6,
     "lim": 6,
     "loot": 19330
-   },
-   {
-    "tag": "#82QQ2QY0V",
-    "name": "Дракс",
-    "a": 4,
-    "lim": 6,
-    "loot": 18984
    },
    {
     "tag": "#2P0JQ09CY",
