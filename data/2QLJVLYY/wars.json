@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8RYYQV2GL",
-  "snap": "2026-12-06T07:56:30Z"
+  "snap": "2026-12-06T08:01:30Z"
  },
  {
   "id": "cwl_20261204T155310Z_GYCJ0UR9",
@@ -227,18 +227,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 22,
-   "pct": 57.73,
-   "attacks": 10
+   "stars": 23,
+   "pct": 63.27,
+   "attacks": 11
   },
   "them": {
    "tag": "#GYCJ0UR9",
    "name": "MM FAMILY",
    "badge": "https://api-assets.clashofclans.com/badges/200/KrQ_9CWbdq_SztH-DFRlQFPecC6_yIO_wbSe_OlTxlc.png",
    "level": 15,
-   "stars": 35,
-   "pct": 84.47,
-   "attacks": 13
+   "stars": 38,
+   "pct": 91.13,
+   "attacks": 14
   },
   "members": [
    {
@@ -294,7 +294,19 @@
     "name": "малько",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QQ0QPQJGJ",
+      "dn": "DRAGON2",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 83,
+      "o": 24,
+      "n": 1,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -524,9 +536,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -545,7 +557,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8RY9PPC9U",
-  "snap": "2026-12-06T07:56:30Z"
+  "snap": "2026-12-06T08:01:30Z"
  },
  {
   "id": "cwl_20261203T155304Z_2RQJY08Y",
