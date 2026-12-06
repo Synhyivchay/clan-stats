@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 723766,
+  "loot": 735793,
   "raids": 9,
-  "attacks": 172,
-  "districts": 67,
+  "attacks": 174,
+  "districts": 68,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -180,6 +180,13 @@
     "loot": 19330
    },
    {
+    "tag": "#82QQ2QY0V",
+    "name": "Дракс",
+    "a": 4,
+    "lim": 6,
+    "loot": 18984
+   },
+   {
     "tag": "#2P0JQ09CY",
     "name": "grootich",
     "a": 6,
@@ -206,13 +213,6 @@
     "a": 6,
     "lim": 6,
     "loot": 15039
-   },
-   {
-    "tag": "#82QQ2QY0V",
-    "name": "Дракс",
-    "a": 2,
-    "lim": 6,
-    "loot": 6957
    },
    {
     "tag": "#QPG999QV0",
