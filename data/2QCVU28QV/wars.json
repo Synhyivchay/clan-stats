@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 4,
   "warTag": "#8JYQCG98V",
-  "snap": "2026-12-06T20:51:00Z"
+  "snap": "2026-12-06T20:56:00Z"
  },
  {
   "id": "cwl_20261205T055647Z_2PVC8V9R",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 28,
-   "pct": 69.0,
-   "attacks": 11
+   "stars": 30,
+   "pct": 75.07,
+   "attacks": 12
   },
   "them": {
    "tag": "#2PVC8V9R",
@@ -438,7 +438,19 @@
     "name": "Luka Tate",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PLUG9RVRC",
+      "dn": "soju燒酒",
+      "dpos": 4,
+      "dth": 19,
+      "s": 2,
+      "p": 91,
+      "o": 25,
+      "n": 2,
+      "dur": 136
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -557,7 +569,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-06T20:51:00Z"
+  "snap": "2026-12-06T20:56:00Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",
