@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 4,
   "warTag": "#8JYQCG98V",
-  "snap": "2026-12-06T21:31:00Z"
+  "snap": "2026-12-06T21:36:00Z"
  },
  {
   "id": "cwl_20261205T055647Z_2PVC8V9R",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 30,
-   "pct": 75.07,
-   "attacks": 12
+   "stars": 33,
+   "pct": 81.73,
+   "attacks": 13
   },
   "them": {
    "tag": "#2PVC8V9R",
@@ -510,7 +510,19 @@
     "name": "AnoNymous",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YY9QR9LCP",
+      "dn": "ShReY⁰¹",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 26,
+      "n": 3,
+      "dur": 155
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -569,7 +581,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-06T21:31:00Z"
+  "snap": "2026-12-06T21:36:00Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",

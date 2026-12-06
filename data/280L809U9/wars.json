@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8GLVYY90R",
-  "snap": "2026-12-06T21:31:00Z"
+  "snap": "2026-12-06T21:36:00Z"
  },
  {
   "id": "cwl_20261205T161435Z_9GV2GYUQ",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 23,
-   "pct": 29.93,
-   "attacks": 10
+   "stars": 30,
+   "pct": 37.97,
+   "attacks": 13
   },
   "them": {
    "tag": "#9GV2GYUQ",
@@ -462,7 +462,19 @@
     "name": "SanixX",
     "th": 18,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QQURV8L20",
+      "dn": "Drake",
+      "dpos": 3,
+      "dth": 19,
+      "s": 2,
+      "p": 64,
+      "o": 16,
+      "n": 2,
+      "dur": 116
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -594,7 +606,19 @@
     "name": "Kaktyc",
     "th": 18,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#P0G020C2",
+      "dn": "HUDA ( BEER )",
+      "dpos": 11,
+      "dth": 19,
+      "s": 2,
+      "p": 77,
+      "o": 14,
+      "n": 2,
+      "dur": 111
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -678,7 +702,19 @@
     "name": "Хранитель",
     "th": 19,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YUG09U8VG",
+      "dn": "doisuonggio2",
+      "dpos": 17,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 15,
+      "n": 3,
+      "dur": 104
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -905,7 +941,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-06T21:31:00Z"
+  "snap": "2026-12-06T21:36:00Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
