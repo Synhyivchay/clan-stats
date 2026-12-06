@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 4,
   "warTag": "#8JYQCG98V",
-  "snap": "2026-12-06T21:56:00Z"
+  "snap": "2026-12-06T22:01:00Z"
  },
  {
   "id": "cwl_20261205T055647Z_2PVC8V9R",
@@ -227,18 +227,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 33,
-   "pct": 81.73,
-   "attacks": 13
+   "stars": 36,
+   "pct": 88.4,
+   "attacks": 14
   },
   "them": {
    "tag": "#2PVC8V9R",
    "name": "castle killers",
    "badge": "https://api-assets.clashofclans.com/badges/200/ONBHOVymboouRJOXq5B9HfIU2I5YZhyIFLSuvmSnuqA.png",
    "level": 28,
-   "stars": 37,
-   "pct": 85.6,
-   "attacks": 13
+   "stars": 40,
+   "pct": 92.27,
+   "attacks": 14
   },
   "members": [
    {
@@ -402,7 +402,19 @@
     "name": "xXDamage",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LR22UJUR",
+      "dn": "ThSwing",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 27,
+      "n": 3,
+      "dur": 91
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -500,9 +512,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -581,7 +593,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-06T21:56:00Z"
+  "snap": "2026-12-06T22:01:00Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",
