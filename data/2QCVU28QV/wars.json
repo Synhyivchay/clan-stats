@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 4,
   "warTag": "#8JYQCG98V",
-  "snap": "2026-12-06T17:33:36Z"
+  "snap": "2026-12-06T20:26:00Z"
  },
  {
   "id": "cwl_20261205T055647Z_2PVC8V9R",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 21,
-   "pct": 46.67,
-   "attacks": 7
+   "stars": 27,
+   "pct": 63.8,
+   "attacks": 10
   },
   "them": {
    "tag": "#2PVC8V9R",
@@ -258,7 +258,19 @@
     "name": "Riesen_Stinker",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LYGURLU9Q",
+      "dn": "bmw enjoyer",
+      "dpos": 13,
+      "dth": 19,
+      "s": 1,
+      "p": 73,
+      "o": 22,
+      "n": 1,
+      "dur": 149
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -282,7 +294,19 @@
     "name": "Louis™️187",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GQGVUPJ0Y",
+      "dn": "RedBandido",
+      "dpos": 7,
+      "dth": 19,
+      "s": 2,
+      "p": 84,
+      "o": 21,
+      "n": 2,
+      "dur": 179
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -438,7 +462,19 @@
     "name": "LokiPhil",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#P98QJQVJY",
+      "dn": "Nuggs",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 23,
+      "n": 3,
+      "dur": 124
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -509,7 +545,7 @@
   "season": "2026-12-03",
   "round": 3,
   "warTag": "#8JYYQ8CLY",
-  "snap": "2026-12-06T17:33:36Z"
+  "snap": "2026-12-06T20:26:00Z"
  },
  {
   "id": "cwl_20261204T053649Z_2R2Q9JQRL",

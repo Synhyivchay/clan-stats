@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 743443,
-  "raids": 9,
-  "attacks": 176,
-  "districts": 68,
+  "loot": 795657,
+  "raids": 10,
+  "attacks": 192,
+  "districts": 73,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -173,6 +173,13 @@
     "loot": 22174
    },
    {
+    "tag": "#YUUQCGL2J",
+    "name": "SanixX",
+    "a": 6,
+    "lim": 6,
+    "loot": 20667
+   },
+   {
     "tag": "#YC9G9Y0YQ",
     "name": "чёрт",
     "a": 6,
@@ -215,11 +222,25 @@
     "loot": 15039
    },
    {
+    "tag": "#LCRPUCU2V",
+    "name": "Хранитель",
+    "a": 6,
+    "lim": 6,
+    "loot": 13423
+   },
+   {
+    "tag": "#L9GQPGPYV",
+    "name": "Johan",
+    "a": 2,
+    "lim": 6,
+    "loot": 11691
+   },
+   {
     "tag": "#QPG999QV0",
     "name": "Dipper Painz",
-    "a": 1,
-    "lim": 5,
-    "loot": 3475
+    "a": 3,
+    "lim": 6,
+    "loot": 9908
    },
    {
     "tag": "#GRULLYL0L",

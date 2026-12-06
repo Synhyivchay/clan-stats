@@ -124,8 +124,8 @@
     }
    },
    {
-    "tag": "#QL0J0RY8Q",
-    "name": "Pudge",
+    "tag": "#YCU8JR28U",
+    "name": "SHANARA",
     "th": 19,
     "pos": 9,
     "attacks": [],
@@ -136,8 +136,8 @@
     }
    },
    {
-    "tag": "#8GGC8UY08",
-    "name": "Super Men",
+    "tag": "#QL0J0RY8Q",
+    "name": "Pudge",
     "th": 19,
     "pos": 10,
     "attacks": [],
@@ -148,8 +148,8 @@
     }
    },
    {
-    "tag": "#LQGGPPC92",
-    "name": "~LuciFer~",
+    "tag": "#8GGC8UY08",
+    "name": "Super Men",
     "th": 19,
     "pos": 11,
     "attacks": [],
@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8RYQCQULL",
-  "snap": "2026-12-06T17:33:36Z"
+  "snap": "2026-12-06T20:26:00Z"
  },
  {
   "id": "cwl_20261205T160517Z_RGJ8QUVY",
@@ -227,9 +227,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 16,
-   "pct": 43.53,
-   "attacks": 7
+   "stars": 22,
+   "pct": 56.87,
+   "attacks": 9
   },
   "them": {
    "tag": "#RGJ8QUVY",
@@ -246,7 +246,19 @@
     "name": "Denton",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q9VG8C2V9",
+      "dn": "KleoLávi!",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 19,
+      "n": 3,
+      "dur": 102
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -462,7 +474,19 @@
     "name": "sleace",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8QJ88Q98P",
+      "dn": "Mr.Jake",
+      "dpos": 13,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 18,
+      "n": 3,
+      "dur": 134
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -509,7 +533,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8RYYQV2GL",
-  "snap": "2026-12-06T17:33:36Z"
+  "snap": "2026-12-06T20:26:00Z"
  },
  {
   "id": "cwl_20261204T155310Z_GYCJ0UR9",

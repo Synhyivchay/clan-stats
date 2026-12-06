@@ -4,13 +4,27 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 421802,
-  "raids": 5,
-  "attacks": 98,
-  "districts": 37,
+  "loot": 511776,
+  "raids": 6,
+  "attacks": 117,
+  "districts": 45,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#LG8YC2Y92",
+    "name": "Kingdingeling",
+    "a": 6,
+    "lim": 6,
+    "loot": 34345
+   },
+   {
+    "tag": "#22L9YGQ2U",
+    "name": "slory",
+    "a": 6,
+    "lim": 6,
+    "loot": 31797
+   },
    {
     "tag": "#9CJ9U0LL",
     "name": "Evil Kruemel",
@@ -75,6 +89,13 @@
     "loot": 25033
    },
    {
+    "tag": "#20PC0PL2L",
+    "name": "Ｍ Λ Ｘ",
+    "a": 6,
+    "lim": 6,
+    "loot": 24125
+   },
+   {
     "tag": "#2YRLLG9JC",
     "name": "Monkey D. Lorik",
     "a": 6,
@@ -103,18 +124,18 @@
     "loot": 23235
    },
    {
-    "tag": "#LG8YC2Y92",
-    "name": "Kingdingeling",
-    "a": 4,
-    "lim": 6,
-    "loot": 22436
-   },
-   {
     "tag": "#9U20UCLV2",
     "name": "LokiPhil",
     "a": 6,
     "lim": 6,
     "loot": 20918
+   },
+   {
+    "tag": "#PYYCP9JY",
+    "name": "ExXtrAkkT",
+    "a": 4,
+    "lim": 6,
+    "loot": 20504
    },
    {
     "tag": "#G29QC0G0G",
@@ -124,11 +145,11 @@
     "loot": 18835
    },
    {
-    "tag": "#20PC0PL2L",
-    "name": "Ｍ Λ Ｘ",
-    "a": 4,
+    "tag": "#YL0QYGP0V",
+    "name": "Bassko",
+    "a": 5,
     "lim": 6,
-    "loot": 14089
+    "loot": 15728
    }
   ]
  },

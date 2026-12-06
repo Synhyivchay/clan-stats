@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 584786,
-  "raids": 7,
-  "attacks": 136,
-  "districts": 53,
+  "loot": 704684,
+  "raids": 9,
+  "attacks": 164,
+  "districts": 65,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -47,6 +47,20 @@
     "loot": 31302
    },
    {
+    "tag": "#P2GULCL8G",
+    "name": "000Sergey000",
+    "a": 6,
+    "lim": 6,
+    "loot": 31077
+   },
+   {
+    "tag": "#YCU8JR28U",
+    "name": "SHANARA",
+    "a": 6,
+    "lim": 6,
+    "loot": 30307
+   },
+   {
     "tag": "#YRVR292UG",
     "name": "Адик",
     "a": 6,
@@ -82,6 +96,13 @@
     "loot": 27688
    },
    {
+    "tag": "#PVCPGJL9R",
+    "name": "000Roma000",
+    "a": 6,
+    "lim": 6,
+    "loot": 27566
+   },
+   {
     "tag": "#LQGGPPC92",
     "name": "~LuciFer~",
     "a": 6,
@@ -101,6 +122,13 @@
     "a": 6,
     "lim": 6,
     "loot": 24456
+   },
+   {
+    "tag": "#9P28CV0L0",
+    "name": "0777",
+    "a": 6,
+    "lim": 6,
+    "loot": 24382
    },
    {
     "tag": "#Q89CLY00Y",
@@ -166,18 +194,18 @@
     "loot": 14801
    },
    {
-    "tag": "#9P28CV0L0",
-    "name": "0777",
-    "a": 3,
+    "tag": "#LGLPJJ2VP",
+    "name": "егор",
+    "a": 6,
     "lim": 6,
-    "loot": 11129
+    "loot": 14514
    },
    {
-    "tag": "#YCU8JR28U",
-    "name": "SHANARA",
-    "a": 1,
-    "lim": 5,
-    "loot": 5960
+    "tag": "#LJQU0Q0VV",
+    "name": "Azek",
+    "a": 2,
+    "lim": 6,
+    "loot": 9141
    }
   ]
  },
