@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-06T14:33:36Z"
+  "snap": "2026-12-06T14:38:36Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 58,
-   "pct": 72.7,
-   "attacks": 25
+   "stars": 60,
+   "pct": 75.8,
+   "attacks": 26
   },
   "them": {
    "tag": "#2YG0YRY22",
@@ -522,7 +522,19 @@
     "name": "Relax",
     "th": 18,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G2CC2G9LJ",
+      "dn": "Ansar mirza",
+      "dpos": 5,
+      "dth": 19,
+      "s": 2,
+      "p": 93,
+      "o": 54,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -1085,7 +1097,7 @@
   "season": "2026-12-01",
   "round": 4,
   "warTag": "#8GLGCR2UR",
-  "snap": "2026-12-06T14:33:36Z"
+  "snap": "2026-12-06T14:38:36Z"
  },
  {
   "id": "cwl_20261203T161228Z_YRUYG20Q",
