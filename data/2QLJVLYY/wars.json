@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8RYQCQULL",
-  "snap": "2026-12-07T13:51:52Z"
+  "snap": "2026-12-07T13:56:52Z"
  },
  {
   "id": "cwl_20261205T160517Z_RGJ8QUVY",
@@ -227,9 +227,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 28,
-   "pct": 75.2,
-   "attacks": 12
+   "stars": 30,
+   "pct": 81.8,
+   "attacks": 13
   },
   "them": {
    "tag": "#RGJ8QUVY",
@@ -486,7 +486,19 @@
     "name": "Mi4man",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#R0CPG29P",
+      "dn": "Sabo D. Archi",
+      "dpos": 12,
+      "dth": 19,
+      "s": 2,
+      "p": 99,
+      "o": 28,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -569,7 +581,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8RYYQV2GL",
-  "snap": "2026-12-07T13:51:52Z"
+  "snap": "2026-12-07T13:56:52Z"
  },
  {
   "id": "cwl_20261204T155310Z_GYCJ0UR9",
