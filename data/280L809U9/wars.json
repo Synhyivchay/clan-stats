@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8GLVYY90R",
-  "snap": "2026-12-07T01:56:00Z"
+  "snap": "2026-12-07T02:30:23Z"
  },
  {
   "id": "cwl_20261205T161435Z_9GV2GYUQ",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 37,
-   "pct": 46.0,
-   "attacks": 16
+   "stars": 39,
+   "pct": 48.87,
+   "attacks": 17
   },
   "them": {
    "tag": "#9GV2GYUQ",
@@ -666,7 +666,19 @@
     "name": "MR.KING",
     "th": 18,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PY22CYU9L",
+      "dn": "md hakim",
+      "dpos": 15,
+      "dth": 18,
+      "s": 2,
+      "p": 86,
+      "o": 22,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -977,7 +989,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-07T01:56:00Z"
+  "snap": "2026-12-07T02:30:23Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
