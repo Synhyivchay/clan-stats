@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8GLVYY90R",
-  "snap": "2026-12-07T14:41:52Z"
+  "snap": "2026-12-07T14:46:52Z"
  },
  {
   "id": "cwl_20261205T161435Z_9GV2GYUQ",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 50,
-   "pct": 60.97,
-   "attacks": 21
+   "stars": 52,
+   "pct": 63.7,
+   "attacks": 22
   },
   "them": {
    "tag": "#9GV2GYUQ",
@@ -798,7 +798,19 @@
     "name": "Aviasales",
     "th": 17,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LJP0VQP8V",
+      "dn": "mèo già 75",
+      "dpos": 20,
+      "dth": 18,
+      "s": 2,
+      "p": 82,
+      "o": 43,
+      "n": 2,
+      "dur": 78
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -1037,7 +1049,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-07T14:41:52Z"
+  "snap": "2026-12-07T14:46:52Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
