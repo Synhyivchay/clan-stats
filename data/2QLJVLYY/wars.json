@@ -2,7 +2,7 @@
  {
   "id": "cwl_20261206T160524Z_2LUGP8RCJ",
   "type": "cwl",
-  "state": "preparation",
+  "state": "inWar",
   "prep": "2026-12-06T16:05:24Z",
   "start": "2026-12-07T16:05:22Z",
   "end": "2026-12-08T16:05:22Z",
@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8RYQCQULL",
-  "snap": "2026-12-07T16:01:52Z"
+  "snap": "2026-12-07T16:06:52Z"
  },
  {
   "id": "cwl_20261205T160517Z_RGJ8QUVY",
@@ -605,7 +605,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8RYYQV2GL",
-  "snap": "2026-12-07T16:01:52Z"
+  "snap": "2026-12-07T16:06:52Z"
  },
  {
   "id": "cwl_20261204T155310Z_GYCJ0UR9",
