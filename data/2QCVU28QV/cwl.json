@@ -610,7 +610,7 @@
    },
    "#8JYYQ92Y9": {
     "round": 3,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2R2Q9JQRL",
      "stars": 45,
@@ -674,8 +674,8 @@
     },
     "b": {
      "tag": "#2PVC8V9R",
-     "stars": 0,
-     "pct": 0.0
+     "stars": 3,
+     "pct": 6.666666666666667
     }
    },
    "#8JYQCGPQ9": {
