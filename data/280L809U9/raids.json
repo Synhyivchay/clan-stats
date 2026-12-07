@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 923802,
+  "loot": 933367,
   "raids": 11,
-  "attacks": 222,
+  "attacks": 224,
   "districts": 82,
   "offReward": 0,
   "defReward": 0,
@@ -215,6 +215,13 @@
     "loot": 20649
    },
    {
+    "tag": "#YVP0G0V2G",
+    "name": "Relax",
+    "a": 4,
+    "lim": 6,
+    "loot": 20413
+   },
+   {
     "tag": "#9LQ2YUVUY",
     "name": "рома",
     "a": 6,
@@ -262,13 +269,6 @@
     "a": 3,
     "lim": 6,
     "loot": 11547
-   },
-   {
-    "tag": "#YVP0G0V2G",
-    "name": "Relax",
-    "a": 2,
-    "lim": 6,
-    "loot": 10848
    },
    {
     "tag": "#QPG999QV0",
