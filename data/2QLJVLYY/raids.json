@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 820103,
+  "loot": 832783,
   "raids": 11,
-  "attacks": 190,
-  "districts": 75,
+  "attacks": 193,
+  "districts": 76,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -124,6 +124,13 @@
     "loot": 27129
    },
    {
+    "tag": "#YR9GYYQC2",
+    "name": "Stars",
+    "a": 6,
+    "lim": 6,
+    "loot": 26960
+   },
+   {
     "tag": "#G0PL9VUP2",
     "name": "Vladislav",
     "a": 6,
@@ -171,13 +178,6 @@
     "a": 6,
     "lim": 6,
     "loot": 22064
-   },
-   {
-    "tag": "#YR9GYYQC2",
-    "name": "Stars",
-    "a": 5,
-    "lim": 6,
-    "loot": 22010
    },
    {
     "tag": "#2LCGCPR80",
@@ -241,6 +241,13 @@
     "a": 2,
     "lim": 6,
     "loot": 9141
+   },
+   {
+    "tag": "#PCUY9YUYU",
+    "name": "OO REEBOK OO",
+    "a": 2,
+    "lim": 6,
+    "loot": 7730
    }
   ]
  },

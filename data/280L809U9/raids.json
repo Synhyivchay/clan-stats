@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 951622,
+  "loot": 961977,
   "raids": 11,
-  "attacks": 227,
+  "attacks": 229,
   "districts": 82,
   "offReward": 0,
   "defReward": 0,
@@ -208,6 +208,13 @@
     "loot": 22174
    },
    {
+    "tag": "#CUQYLPU",
+    "name": "ФЕРЗЬ",
+    "a": 5,
+    "lim": 6,
+    "loot": 21902
+   },
+   {
     "tag": "#YUUQCGL2J",
     "name": "SanixX",
     "a": 6,
@@ -262,13 +269,6 @@
     "a": 6,
     "lim": 6,
     "loot": 13423
-   },
-   {
-    "tag": "#CUQYLPU",
-    "name": "ФЕРЗЬ",
-    "a": 3,
-    "lim": 6,
-    "loot": 11547
    },
    {
     "tag": "#QPG999QV0",
