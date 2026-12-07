@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8GLVYY90R",
-  "snap": "2026-12-07T14:46:52Z"
+  "snap": "2026-12-07T14:51:52Z"
  },
  {
   "id": "cwl_20261205T161435Z_9GV2GYUQ",
@@ -416,9 +416,9 @@
    "name": "HA NOI",
    "badge": "https://api-assets.clashofclans.com/badges/200/OYg2j25mKNgF3yCWes9vjldPXPNOfiH0PR_RXdQ_zRk.png",
    "level": 33,
-   "stars": 55,
-   "pct": 66.3,
-   "attacks": 21
+   "stars": 58,
+   "pct": 69.63,
+   "attacks": 22
   },
   "members": [
    {
@@ -560,9 +560,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -1049,7 +1049,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-07T14:46:52Z"
+  "snap": "2026-12-07T14:51:52Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
