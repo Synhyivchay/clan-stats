@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 876275,
-  "raids": 10,
-  "attacks": 212,
-  "districts": 80,
+  "loot": 889879,
+  "raids": 11,
+  "attacks": 215,
+  "districts": 81,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -243,6 +243,13 @@
     "loot": 15039
    },
    {
+    "tag": "#8QUG9QQ8G",
+    "name": "ReTrO",
+    "a": 3,
+    "lim": 6,
+    "loot": 13604
+   },
+   {
     "tag": "#LCRPUCU2V",
     "name": "Хранитель",
     "a": 6,
@@ -276,13 +283,6 @@
     "a": 1,
     "lim": 6,
     "loot": 1081
-   },
-   {
-    "tag": "#8QUG9QQ8G",
-    "name": "ReTrO",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
