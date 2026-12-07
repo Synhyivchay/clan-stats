@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 972743,
+  "loot": 981258,
   "raids": 11,
-  "attacks": 232,
-  "districts": 84,
+  "attacks": 236,
+  "districts": 87,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -264,6 +264,13 @@
     "loot": 15039
    },
    {
+    "tag": "#QU0QU0Q80",
+    "name": "Dream®",
+    "a": 6,
+    "lim": 6,
+    "loot": 13711
+   },
+   {
     "tag": "#LCRPUCU2V",
     "name": "Хранитель",
     "a": 6,
@@ -290,13 +297,6 @@
     "a": 2,
     "lim": 6,
     "loot": 7975
-   },
-   {
-    "tag": "#QU0QU0Q80",
-    "name": "Dream®",
-    "a": 2,
-    "lim": 6,
-    "loot": 5196
    },
    {
     "tag": "#GRULLYL0L",
