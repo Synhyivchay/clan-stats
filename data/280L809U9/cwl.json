@@ -799,7 +799,7 @@
    },
    "#8GLC20LL2": {
     "round": 5,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2GVGYCPCP",
      "stars": 74,
