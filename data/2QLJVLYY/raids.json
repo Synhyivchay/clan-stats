@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 832783,
+  "loot": 848343,
   "raids": 11,
-  "attacks": 193,
-  "districts": 76,
+  "attacks": 197,
+  "districts": 77,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -173,6 +173,13 @@
     "loot": 24134
    },
    {
+    "tag": "#PCUY9YUYU",
+    "name": "OO REEBOK OO",
+    "a": 6,
+    "lim": 6,
+    "loot": 23290
+   },
+   {
     "tag": "#LPQJQ2RJP",
     "name": "Denton",
     "a": 6,
@@ -241,13 +248,6 @@
     "a": 2,
     "lim": 6,
     "loot": 9141
-   },
-   {
-    "tag": "#PCUY9YUYU",
-    "name": "OO REEBOK OO",
-    "a": 2,
-    "lim": 6,
-    "loot": 7730
    }
   ]
  },

@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 961977,
+  "loot": 972743,
   "raids": 11,
-  "attacks": 229,
-  "districts": 82,
+  "attacks": 232,
+  "districts": 84,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -117,6 +117,13 @@
     "loot": 27495
    },
    {
+    "tag": "#CUQYLPU",
+    "name": "ФЕРЗЬ",
+    "a": 6,
+    "lim": 6,
+    "loot": 27472
+   },
+   {
     "tag": "#8QUG9QQ8G",
     "name": "ReTrO",
     "a": 6,
@@ -208,13 +215,6 @@
     "loot": 22174
    },
    {
-    "tag": "#CUQYLPU",
-    "name": "ФЕРЗЬ",
-    "a": 5,
-    "lim": 6,
-    "loot": 21902
-   },
-   {
     "tag": "#YUUQCGL2J",
     "name": "SanixX",
     "a": 6,
@@ -290,6 +290,13 @@
     "a": 2,
     "lim": 6,
     "loot": 7975
+   },
+   {
+    "tag": "#QU0QU0Q80",
+    "name": "Dream®",
+    "a": 2,
+    "lim": 6,
+    "loot": 5196
    },
    {
     "tag": "#GRULLYL0L",
