@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8GLVYY90R",
-  "snap": "2026-12-07T13:36:52Z"
+  "snap": "2026-12-07T13:41:52Z"
  },
  {
   "id": "cwl_20261205T161435Z_9GV2GYUQ",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 47,
-   "pct": 57.63,
-   "attacks": 20
+   "stars": 50,
+   "pct": 60.97,
+   "attacks": 21
   },
   "them": {
    "tag": "#9GV2GYUQ",
@@ -810,7 +810,19 @@
     "name": "Dream®",
     "th": 17,
     "pos": 21,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LY9LRLCQ8",
+      "dn": "Tào Tháo",
+      "dpos": 21,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 41,
+      "n": 3,
+      "dur": 147
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -1025,7 +1037,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-07T13:36:52Z"
+  "snap": "2026-12-07T13:41:52Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",
