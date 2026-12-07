@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-07T16:46:52Z"
+  "snap": "2026-12-07T16:51:52Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
@@ -407,18 +407,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 8,
-   "pct": 9.97,
-   "attacks": 4
+   "stars": 11,
+   "pct": 13.3,
+   "attacks": 5
   },
   "them": {
    "tag": "#280P2JVLQ",
    "name": "Clan England",
    "badge": "https://api-assets.clashofclans.com/badges/200/PLRzwxrYmjhRSOL1o9GLJSal4HZ8DL5ejp0t5vMqJvo.png",
    "level": 28,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 2,
+   "pct": 3.3,
+   "attacks": 1
   },
   "members": [
    {
@@ -750,7 +750,19 @@
     "name": "SAMURAY",
     "th": 16,
     "pos": 24,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#RRQ20V8G",
+      "dn": "tiny!!!",
+      "dpos": 24,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 5,
+      "n": 3,
+      "dur": 148
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -788,9 +800,9 @@
     "pos": 27,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 99
     }
    },
    {
@@ -833,7 +845,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8GLVYY90R",
-  "snap": "2026-12-07T16:46:52Z"
+  "snap": "2026-12-07T16:51:52Z"
  },
  {
   "id": "cwl_20261205T161435Z_9GV2GYUQ",
