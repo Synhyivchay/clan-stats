@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-07T16:41:52Z"
+  "snap": "2026-12-07T16:46:52Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 2,
-   "pct": 1.9,
-   "attacks": 1
+   "stars": 8,
+   "pct": 9.97,
+   "attacks": 4
   },
   "them": {
    "tag": "#280P2JVLQ",
@@ -426,7 +426,19 @@
     "name": "Ragnar",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QP0JC2PU",
+      "dn": "Andy",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 74,
+      "o": 4,
+      "n": 2,
+      "dur": 113
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -618,7 +630,19 @@
     "name": "ed_sans_123",
     "th": 17,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2YYGV2GV9",
+      "dn": "carpio",
+      "dpos": 16,
+      "dth": 19,
+      "s": 1,
+      "p": 68,
+      "o": 3,
+      "n": 1,
+      "dur": 92
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -702,7 +726,19 @@
     "name": "алексей3",
     "th": 17,
     "pos": 23,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YLLLCC22",
+      "dn": "+=0lli3=+",
+      "dpos": 23,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 2,
+      "n": 3,
+      "dur": 138
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -797,7 +833,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8GLVYY90R",
-  "snap": "2026-12-07T16:41:52Z"
+  "snap": "2026-12-07T16:46:52Z"
  },
  {
   "id": "cwl_20261205T161435Z_9GV2GYUQ",
