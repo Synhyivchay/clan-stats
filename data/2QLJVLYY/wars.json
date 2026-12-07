@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8RYJ0RRY0",
-  "snap": "2026-12-07T16:51:52Z"
+  "snap": "2026-12-07T16:56:52Z"
  },
  {
   "id": "cwl_20261206T160524Z_2LUGP8RCJ",
@@ -236,9 +236,9 @@
    "name": "The Black Horse",
    "badge": "https://api-assets.clashofclans.com/badges/200/X187ZPtGxZUxgsIZyMjfbBZC_rR85HorUGr136QItSQ.png",
    "level": 14,
-   "stars": 8,
-   "pct": 17.93,
-   "attacks": 3
+   "stars": 13,
+   "pct": 30.4,
+   "attacks": 5
   },
   "members": [
    {
@@ -272,9 +272,9 @@
     "pos": 3,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -404,9 +404,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 87
     }
    },
    {
@@ -449,7 +449,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8RYQCQULL",
-  "snap": "2026-12-07T16:51:52Z"
+  "snap": "2026-12-07T16:56:52Z"
  },
  {
   "id": "cwl_20261205T160517Z_RGJ8QUVY",
