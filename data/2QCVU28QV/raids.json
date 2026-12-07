@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 609426,
-  "raids": 6,
-  "attacks": 137,
-  "districts": 53,
+  "loot": 628993,
+  "raids": 7,
+  "attacks": 141,
+  "districts": 54,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -80,6 +80,13 @@
     "a": 6,
     "lim": 6,
     "loot": 28592
+   },
+   {
+    "tag": "#J9VRQ882",
+    "name": "RudiV2",
+    "a": 6,
+    "lim": 6,
+    "loot": 28158
    },
    {
     "tag": "#PJP0008CV",
@@ -171,13 +178,6 @@
     "a": 5,
     "lim": 6,
     "loot": 15728
-   },
-   {
-    "tag": "#J9VRQ882",
-    "name": "RudiV2",
-    "a": 2,
-    "lim": 6,
-    "loot": 8591
    }
   ]
  },
