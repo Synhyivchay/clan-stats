@@ -1,15 +1,15 @@
 [
  {
   "id": "2026-12-04",
-  "state": "ongoing",
+  "state": "ended",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
   "loot": 639529,
   "raids": 7,
   "attacks": 143,
   "districts": 55,
-  "offReward": 0,
-  "defReward": 0,
+  "offReward": 214,
+  "defReward": 294,
   "members": [
    {
     "tag": "#LG8YC2Y92",
