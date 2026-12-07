@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8GLVYY90R",
-  "snap": "2026-12-07T08:05:23Z"
+  "snap": "2026-12-07T13:11:52Z"
  },
  {
   "id": "cwl_20261205T161435Z_9GV2GYUQ",
@@ -407,18 +407,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 42,
-   "pct": 52.2,
-   "attacks": 18
+   "stars": 44,
+   "pct": 54.3,
+   "attacks": 19
   },
   "them": {
    "tag": "#9GV2GYUQ",
    "name": "HA NOI",
    "badge": "https://api-assets.clashofclans.com/badges/200/OYg2j25mKNgF3yCWes9vjldPXPNOfiH0PR_RXdQ_zRk.png",
    "level": 33,
-   "stars": 43,
-   "pct": 50.93,
-   "attacks": 16
+   "stars": 52,
+   "pct": 62.97,
+   "attacks": 20
   },
   "members": [
    {
@@ -680,9 +680,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 85
     }
    },
    {
@@ -872,9 +872,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 83
     }
    },
    {
@@ -908,9 +908,9 @@
     "pos": 26,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 93
     }
    },
    {
@@ -918,7 +918,19 @@
     "name": "Begbus",
     "th": 16,
     "pos": 27,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YCYYL9VUR",
+      "dn": "KrysieZ",
+      "dpos": 27,
+      "dth": 17,
+      "s": 2,
+      "p": 63,
+      "o": 37,
+      "n": 2,
+      "dur": 104
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -944,9 +956,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -1001,7 +1013,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8GLC20Y2C",
-  "snap": "2026-12-07T08:05:23Z"
+  "snap": "2026-12-07T13:11:52Z"
  },
  {
   "id": "cwl_20261204T161239Z_2YG0YRY22",

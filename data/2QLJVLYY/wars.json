@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8RYQCQULL",
-  "snap": "2026-12-07T08:05:23Z"
+  "snap": "2026-12-07T13:11:52Z"
  },
  {
   "id": "cwl_20261205T160517Z_RGJ8QUVY",
@@ -227,18 +227,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 24,
-   "pct": 62.93,
-   "attacks": 10
+   "stars": 28,
+   "pct": 75.2,
+   "attacks": 12
   },
   "them": {
    "tag": "#RGJ8QUVY",
    "name": "LOVE MODE",
    "badge": "https://api-assets.clashofclans.com/badges/200/NLGVlOXuKzsT2yBuKYl5CPxp2OWGk0JGQ1SxuPtsPhU.png",
    "level": 9,
-   "stars": 36,
-   "pct": 87.87,
-   "attacks": 14
+   "stars": 39,
+   "pct": 94.53,
+   "attacks": 15
   },
   "members": [
    {
@@ -294,7 +294,19 @@
     "name": "малько",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LVPJGP9Y2",
+      "dn": "❌Yoruシ❌PSU",
+      "dpos": 3,
+      "dth": 19,
+      "s": 2,
+      "p": 91,
+      "o": 26,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -476,9 +488,9 @@
     "pos": 12,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -534,7 +546,19 @@
     "name": "Артем",
     "th": 18,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2CGRY2CPG",
+      "dn": "Venom",
+      "dpos": 15,
+      "dth": 18,
+      "s": 2,
+      "p": 93,
+      "o": 25,
+      "n": 2,
+      "dur": 138
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -545,7 +569,7 @@
   "season": "2026-12-01",
   "round": 5,
   "warTag": "#8RYYQV2GL",
-  "snap": "2026-12-07T08:05:23Z"
+  "snap": "2026-12-07T13:11:52Z"
  },
  {
   "id": "cwl_20261204T155310Z_GYCJ0UR9",

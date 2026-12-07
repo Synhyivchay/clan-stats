@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 5,
   "warTag": "#8JYJ0LY8Y",
-  "snap": "2026-12-07T08:05:23Z"
+  "snap": "2026-12-07T13:11:52Z"
  },
  {
   "id": "cwl_20261206T060026Z_2LVYQC2QU",
@@ -227,18 +227,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 3,
-   "pct": 6.67,
-   "attacks": 1
+   "stars": 21,
+   "pct": 46.67,
+   "attacks": 7
   },
   "them": {
    "tag": "#2LVYQC2QU",
    "name": "☣️thunder clan☣",
    "badge": "https://api-assets.clashofclans.com/badges/200/awSZUNxJ5JHW7u1yyxuzZYj6P0nso6Cok85DUaywEWo.png",
    "level": 28,
-   "stars": 12,
-   "pct": 26.67,
-   "attacks": 4
+   "stars": 27,
+   "pct": 60.0,
+   "attacks": 9
   },
   "members": [
    {
@@ -282,7 +282,19 @@
     "name": "slory",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#P0CQJVP92",
+      "dn": "Rayuga",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 9,
+      "n": 3,
+      "dur": 113
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -296,9 +308,9 @@
     "pos": 5,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -342,7 +354,19 @@
     "name": "Luka Tate",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#80U29CYLC",
+      "dn": "Tbc",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 16,
+      "n": 3,
+      "dur": 89
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -378,11 +402,23 @@
     "name": "Ｍ Λ Ｘ",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GLR9YCCJ",
+      "dn": "42k",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 11,
+      "n": 3,
+      "dur": 106
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -392,9 +428,9 @@
     "pos": 12,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -402,11 +438,23 @@
     "name": "Noah",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q0RL8UY2Q",
+      "dn": "Dark•Knight",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 8,
+      "n": 3,
+      "dur": 76
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -414,7 +462,19 @@
     "name": "Monkey D. Lorik",
     "th": 19,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q99P0GJ9R",
+      "dn": "Hamza02",
+      "dpos": 14,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 13,
+      "n": 3,
+      "dur": 116
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -426,18 +486,30 @@
     "name": "Bassko",
     "th": 19,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#CCJRG8GU",
+      "dn": "Sam",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 10,
+      "n": 3,
+      "dur": 127
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    }
   ],
   "season": "2026-12-03",
   "round": 4,
   "warTag": "#8JYQCG98V",
-  "snap": "2026-12-07T08:05:23Z"
+  "snap": "2026-12-07T13:11:52Z"
  },
  {
   "id": "cwl_20261205T055647Z_2PVC8V9R",
