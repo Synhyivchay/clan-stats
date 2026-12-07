@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-04T07:00:00Z",
   "end": "2026-12-07T07:00:00Z",
-  "loot": 908799,
+  "loot": 912954,
   "raids": 11,
-  "attacks": 219,
+  "attacks": 220,
   "districts": 81,
   "offReward": 0,
   "defReward": 0,
@@ -103,6 +103,13 @@
     "loot": 27495
    },
    {
+    "tag": "#8QUG9QQ8G",
+    "name": "ReTrO",
+    "a": 6,
+    "lim": 6,
+    "loot": 27304
+   },
+   {
     "tag": "#GRQC2829L",
     "name": "ed_sans_123",
     "a": 6,
@@ -164,13 +171,6 @@
     "a": 6,
     "lim": 6,
     "loot": 24306
-   },
-   {
-    "tag": "#8QUG9QQ8G",
-    "name": "ReTrO",
-    "a": 5,
-    "lim": 6,
-    "loot": 23149
    },
    {
     "tag": "#VV02PYVV",
@@ -290,6 +290,13 @@
     "a": 1,
     "lim": 6,
     "loot": 1081
+   },
+   {
+    "tag": "#YVP0G0V2G",
+    "name": "Relax",
+    "a": 0,
+    "lim": 5,
+    "loot": 0
    }
   ]
  },
