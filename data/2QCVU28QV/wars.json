@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 5,
   "warTag": "#8JYJ0LY8Y",
-  "snap": "2026-12-07T15:11:52Z"
+  "snap": "2026-12-07T15:16:52Z"
  },
  {
   "id": "cwl_20261206T060026Z_2LVYQC2QU",
@@ -236,9 +236,9 @@
    "name": "☣️thunder clan☣",
    "badge": "https://api-assets.clashofclans.com/badges/200/awSZUNxJ5JHW7u1yyxuzZYj6P0nso6Cok85DUaywEWo.png",
    "level": 28,
-   "stars": 30,
-   "pct": 66.67,
-   "attacks": 10
+   "stars": 33,
+   "pct": 73.33,
+   "attacks": 11
   },
   "members": [
    {
@@ -344,9 +344,9 @@
     "pos": 7,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -509,7 +509,7 @@
   "season": "2026-12-03",
   "round": 4,
   "warTag": "#8JYQCG98V",
-  "snap": "2026-12-07T15:11:52Z"
+  "snap": "2026-12-07T15:16:52Z"
  },
  {
   "id": "cwl_20261205T055647Z_2PVC8V9R",
