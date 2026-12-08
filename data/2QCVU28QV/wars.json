@@ -40,10 +40,22 @@
     }
    },
    {
+    "tag": "#G29QC0G0G",
+    "name": "Riesen_Stinker",
+    "th": 19,
+    "pos": 2,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
     "tag": "#J9VRQ882",
     "name": "RudiV2",
     "th": 19,
-    "pos": 2,
+    "pos": 3,
     "attacks": [],
     "def": {
      "n": 0,
@@ -55,7 +67,19 @@
     "tag": "#LG8YC2Y92",
     "name": "Kingdingeling",
     "th": 19,
-    "pos": 3,
+    "pos": 4,
+    "attacks": [],
+    "def": {
+     "n": 0,
+     "s": null,
+     "p": null
+    }
+   },
+   {
+    "tag": "#9090P29L9",
+    "name": "Louis™️187",
+    "th": 19,
+    "pos": 5,
     "attacks": [],
     "def": {
      "n": 0,
@@ -67,7 +91,7 @@
     "tag": "#22L9YGQ2U",
     "name": "slory",
     "th": 19,
-    "pos": 4,
+    "pos": 6,
     "attacks": [],
     "def": {
      "n": 0,
@@ -79,7 +103,7 @@
     "tag": "#9J0QP2CU8",
     "name": "xXDamage",
     "th": 19,
-    "pos": 5,
+    "pos": 7,
     "attacks": [],
     "def": {
      "n": 0,
@@ -91,7 +115,7 @@
     "tag": "#9CJ9U0LL",
     "name": "Evil Kruemel",
     "th": 19,
-    "pos": 6,
+    "pos": 8,
     "attacks": [],
     "def": {
      "n": 0,
@@ -103,7 +127,7 @@
     "tag": "#L9P0UP28",
     "name": "Killer 2000",
     "th": 19,
-    "pos": 7,
+    "pos": 9,
     "attacks": [],
     "def": {
      "n": 0,
@@ -114,30 +138,6 @@
    {
     "tag": "#YU99PU9GQ",
     "name": "Luka Tate",
-    "th": 19,
-    "pos": 8,
-    "attacks": [],
-    "def": {
-     "n": 0,
-     "s": null,
-     "p": null
-    }
-   },
-   {
-    "tag": "#9U20UCLV2",
-    "name": "LokiPhil",
-    "th": 19,
-    "pos": 9,
-    "attacks": [],
-    "def": {
-     "n": 0,
-     "s": null,
-     "p": null
-    }
-   },
-   {
-    "tag": "#80CLP9QQ0",
-    "name": "hazhir ro",
     "th": 19,
     "pos": 10,
     "attacks": [],
@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 5,
   "warTag": "#8JYJ0LY8Y",
-  "snap": "2026-12-07T18:46:52Z"
+  "snap": "2026-12-08T02:57:08Z"
  },
  {
   "id": "cwl_20261206T060026Z_2LVYQC2QU",
@@ -227,18 +227,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 21,
-   "pct": 46.67,
-   "attacks": 7
+   "stars": 41,
+   "pct": 92.13,
+   "attacks": 14
   },
   "them": {
    "tag": "#2LVYQC2QU",
    "name": "☣️thunder clan☣",
    "badge": "https://api-assets.clashofclans.com/badges/200/awSZUNxJ5JHW7u1yyxuzZYj6P0nso6Cok85DUaywEWo.png",
    "level": 28,
-   "stars": 41,
-   "pct": 92.2,
-   "attacks": 14
+   "stars": 43,
+   "pct": 98.4,
+   "attacks": 15
   },
   "members": [
    {
@@ -246,7 +246,19 @@
     "name": "Rudi",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L8VPJG2YJ",
+      "dn": "LAMBERT",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 27,
+      "n": 3,
+      "dur": 114
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -258,7 +270,19 @@
     "name": "RudiV2",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GY8Q8YYUQ",
+      "dn": "43k",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 29,
+      "n": 3,
+      "dur": 126
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -270,7 +294,19 @@
     "name": "Kingdingeling",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#P00L9QJ2C",
+      "dn": "PRINCE HAMZA",
+      "dpos": 13,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 26,
+      "n": 3,
+      "dur": 128
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -306,7 +342,19 @@
     "name": "xXDamage",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9CRRRVL0R",
+      "dn": "vikram",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 23,
+      "n": 3,
+      "dur": 73
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -342,7 +390,19 @@
     "name": "Killer 2000",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#P9Q92PJCC",
+      "dn": "Nell",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 24,
+      "n": 3,
+      "dur": 121
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -378,7 +438,19 @@
     "name": "LokiPhil",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QY9RPGYLR",
+      "dn": "皇帝HeLi⭕s",
+      "dpos": 11,
+      "dth": 19,
+      "s": 2,
+      "p": 82,
+      "o": 22,
+      "n": 2,
+      "dur": 148
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -426,7 +498,19 @@
     "name": "AnoNymous",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9QCVVPQCG",
+      "dn": "Power House",
+      "dpos": 6,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 25,
+      "n": 3,
+      "dur": 128
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -476,9 +560,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 93
     }
    },
    {
@@ -509,7 +593,7 @@
   "season": "2026-12-03",
   "round": 4,
   "warTag": "#8JYQCG98V",
-  "snap": "2026-12-07T18:46:52Z"
+  "snap": "2026-12-08T02:57:08Z"
  },
  {
   "id": "cwl_20261205T055647Z_2PVC8V9R",

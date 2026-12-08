@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8RYJ0RRY0",
-  "snap": "2026-12-07T18:46:52Z"
+  "snap": "2026-12-08T02:57:08Z"
  },
  {
   "id": "cwl_20261206T160524Z_2LUGP8RCJ",
@@ -227,18 +227,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 13,
-   "pct": 32.0,
-   "attacks": 5
+   "stars": 30,
+   "pct": 74.53,
+   "attacks": 12
   },
   "them": {
    "tag": "#2LUGP8RCJ",
    "name": "The Black Horse",
    "badge": "https://api-assets.clashofclans.com/badges/200/X187ZPtGxZUxgsIZyMjfbBZC_rR85HorUGr136QItSQ.png",
    "level": 14,
-   "stars": 19,
-   "pct": 43.73,
-   "attacks": 7
+   "stars": 25,
+   "pct": 62.4,
+   "attacks": 10
   },
   "members": [
    {
@@ -270,11 +270,23 @@
     "name": "Melata",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LYP2UYVR0",
+      "dn": "♠️K.E× Sverma♠️",
+      "dpos": 2,
+      "dth": 19,
+      "s": 2,
+      "p": 76,
+      "o": 21,
+      "n": 2,
+      "dur": 139
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 93
     }
    },
    {
@@ -318,7 +330,19 @@
     "name": "■◇LEGENDARNIY◇■",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#90R9Q8LUV",
+      "dn": "san",
+      "dpos": 5,
+      "dth": 19,
+      "s": 2,
+      "p": 83,
+      "o": 14,
+      "n": 2,
+      "dur": 90
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -354,11 +378,23 @@
     "name": "NumTorum",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2Y2YJUQGQ",
+      "dn": "KaitzySupreme",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 16,
+      "n": 3,
+      "dur": 85
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 87
     }
    },
    {
@@ -366,7 +402,19 @@
     "name": "SHANARA",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9JV8C29GJ",
+      "dn": "AYUSH✨AK✨",
+      "dpos": 9,
+      "dth": 19,
+      "s": 2,
+      "p": 88,
+      "o": 18,
+      "n": 2,
+      "dur": 78
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -402,7 +450,19 @@
     "name": "Super Men",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PP008989U",
+      "dn": "DARKNESS KING",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 15,
+      "n": 3,
+      "dur": 79
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -414,7 +474,19 @@
     "name": "Mi4man",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QGJYY2PL2",
+      "dn": "Tamilan_007",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 17,
+      "n": 3,
+      "dur": 99
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -464,9 +536,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -474,7 +546,19 @@
     "name": "Артем",
     "th": 18,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#82GG2UJG",
+      "dn": "♠️K.E × DR.♠️",
+      "dpos": 15,
+      "dth": 19,
+      "s": 2,
+      "p": 91,
+      "o": 20,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -485,7 +569,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8RYQCQULL",
-  "snap": "2026-12-07T18:46:52Z"
+  "snap": "2026-12-08T02:57:08Z"
  },
  {
   "id": "cwl_20261205T160517Z_RGJ8QUVY",

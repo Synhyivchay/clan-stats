@@ -817,13 +817,13 @@
     "state": "inWar",
     "a": {
      "tag": "#YRUYG20Q",
-     "stars": 3,
-     "pct": 3.3333333333333335
+     "stars": 4,
+     "pct": 6.3
     },
     "b": {
      "tag": "#2YG0YRY22",
-     "stars": 26,
-     "pct": 29.5
+     "stars": 29,
+     "pct": 32.833333333333336
     }
    },
    "#8GLVYPYP2": {
@@ -831,13 +831,13 @@
     "state": "inWar",
     "a": {
      "tag": "#2JQ99RCUV",
-     "stars": 12,
-     "pct": 13.333333333333334
+     "stars": 48,
+     "pct": 57.43333333333333
     },
     "b": {
      "tag": "#2LLCUQRGG",
-     "stars": 6,
-     "pct": 6.666666666666667
+     "stars": 28,
+     "pct": 34.93333333333333
     }
    },
    "#8GLVYPLGY": {
@@ -845,13 +845,13 @@
     "state": "inWar",
     "a": {
      "tag": "#2GVGYCPCP",
-     "stars": 4,
-     "pct": 5.7
+     "stars": 6,
+     "pct": 8.266666666666667
     },
     "b": {
      "tag": "#9GV2GYUQ",
-     "stars": 5,
-     "pct": 6.566666666666666
+     "stars": 13,
+     "pct": 15.866666666666667
     }
    },
    "#8GQ2GR9P2": {

@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-07T18:46:52Z"
+  "snap": "2026-12-08T02:57:08Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
@@ -407,18 +407,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 21,
-   "pct": 25.97,
-   "attacks": 9
+   "stars": 40,
+   "pct": 47.37,
+   "attacks": 16
   },
   "them": {
    "tag": "#280P2JVLQ",
    "name": "Clan England",
    "badge": "https://api-assets.clashofclans.com/badges/200/PLRzwxrYmjhRSOL1o9GLJSal4HZ8DL5ejp0t5vMqJvo.png",
    "level": 28,
-   "stars": 11,
-   "pct": 15.1,
-   "attacks": 6
+   "stars": 33,
+   "pct": 44.57,
+   "attacks": 16
   },
   "members": [
    {
@@ -440,9 +440,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -462,11 +462,23 @@
     "name": "SanixX",
     "th": 18,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YG9UQJR",
+      "dn": "Gunny",
+      "dpos": 3,
+      "dth": 19,
+      "s": 2,
+      "p": 71,
+      "o": 17,
+      "n": 2,
+      "dur": 102
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 77
     }
    },
    {
@@ -488,9 +500,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 98
     }
    },
    {
@@ -534,7 +546,19 @@
     "name": "Partizan",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y9JGYQV2",
+      "dn": "SteveHambo",
+      "dpos": 8,
+      "dth": 19,
+      "s": 2,
+      "p": 71,
+      "o": 24,
+      "n": 2,
+      "dur": 87
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -582,7 +606,19 @@
     "name": "Kaktyc",
     "th": 18,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#URUPV229",
+      "dn": "MoistKevin13",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 28,
+      "n": 3,
+      "dur": 109
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -596,9 +632,9 @@
     "pos": 12,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 67
     }
    },
    {
@@ -656,9 +692,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 78
     }
    },
    {
@@ -666,11 +702,23 @@
     "name": "Хранитель",
     "th": 19,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#RGL0LY92",
+      "dn": "Agrippa",
+      "dpos": 17,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 18,
+      "n": 3,
+      "dur": 64
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 80
     }
    },
    {
@@ -776,9 +824,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 93
     }
    },
    {
@@ -812,9 +860,9 @@
     "pos": 25,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -824,9 +872,9 @@
     "pos": 26,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -834,7 +882,19 @@
     "name": "Begbus",
     "th": 16,
     "pos": 27,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PQ9QQRY0",
+      "dn": "iFury",
+      "dpos": 27,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 19,
+      "n": 3,
+      "dur": 106
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -846,11 +906,23 @@
     "name": "Johan",
     "th": 16,
     "pos": 28,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GLUJ8YPJJ",
+      "dn": "leon",
+      "dpos": 28,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 22,
+      "n": 3,
+      "dur": 78
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 91
     }
    },
    {
@@ -858,7 +930,19 @@
     "name": "JEKA",
     "th": 16,
     "pos": 29,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8P0G2Y2G",
+      "dn": "theawesomebeach",
+      "dpos": 29,
+      "dth": 15,
+      "s": 3,
+      "p": 100,
+      "o": 32,
+      "n": 3,
+      "dur": 145
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -893,7 +977,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8GLVYY90R",
-  "snap": "2026-12-07T18:46:52Z"
+  "snap": "2026-12-08T02:57:08Z"
  },
  {
   "id": "cwl_20261205T161435Z_9GV2GYUQ",
