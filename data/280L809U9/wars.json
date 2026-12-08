@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 15,
-   "pct": 19.13,
-   "attacks": 6
+   "stars": 17,
+   "pct": 22.37,
+   "attacks": 7
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -368,7 +368,19 @@
     "name": "SAMURAY",
     "th": 16,
     "pos": 24,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2G8PC802Q",
+      "dn": "Aung Myatkyaw",
+      "dpos": 24,
+      "dth": 17,
+      "s": 2,
+      "p": 97,
+      "o": 7,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -463,7 +475,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-08T18:42:18Z"
+  "snap": "2026-12-08T18:47:18Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
