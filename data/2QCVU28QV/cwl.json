@@ -667,7 +667,7 @@
    },
    "#8JYQCG2UR": {
     "round": 4,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2QLL8RG92",
      "stars": 40,
@@ -681,7 +681,7 @@
    },
    "#8JYQCGPQ9": {
     "round": 4,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2QC8RLLUC",
      "stars": 42,
@@ -695,7 +695,7 @@
    },
    "#8JYJ0L8QC": {
     "round": 5,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#2R2Q9JQRL",
      "stars": 0,
@@ -723,7 +723,7 @@
    },
    "#8JYJ0L9U2": {
     "round": 5,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#2QLL8RG92",
      "stars": 0,
