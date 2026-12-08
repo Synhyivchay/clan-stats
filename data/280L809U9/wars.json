@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-08T04:37:08Z"
+  "snap": "2026-12-08T04:42:08Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
@@ -416,9 +416,9 @@
    "name": "Clan England",
    "badge": "https://api-assets.clashofclans.com/badges/200/PLRzwxrYmjhRSOL1o9GLJSal4HZ8DL5ejp0t5vMqJvo.png",
    "level": 28,
-   "stars": 39,
-   "pct": 51.23,
-   "attacks": 18
+   "stars": 41,
+   "pct": 54.5,
+   "attacks": 19
   },
   "members": [
    {
@@ -452,9 +452,9 @@
     "pos": 2,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 98
     }
    },
    {
@@ -989,7 +989,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8GLVYY90R",
-  "snap": "2026-12-08T04:37:08Z"
+  "snap": "2026-12-08T04:42:08Z"
  },
  {
   "id": "cwl_20261205T161435Z_9GV2GYUQ",
