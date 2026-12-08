@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-08T04:17:08Z"
+  "snap": "2026-12-08T04:27:08Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 40,
-   "pct": 47.37,
-   "attacks": 16
+   "stars": 43,
+   "pct": 50.7,
+   "attacks": 17
   },
   "them": {
    "tag": "#280P2JVLQ",
@@ -750,7 +750,19 @@
     "name": "Қыран) •_•",
     "th": 18,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q80YVQ0G",
+      "dn": "vxr",
+      "dpos": 19,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 35,
+      "n": 3,
+      "dur": 106
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -977,7 +989,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8GLVYY90R",
-  "snap": "2026-12-08T04:17:08Z"
+  "snap": "2026-12-08T04:27:08Z"
  },
  {
   "id": "cwl_20261205T161435Z_9GV2GYUQ",
