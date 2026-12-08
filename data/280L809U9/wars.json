@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 12,
-   "pct": 15.8,
-   "attacks": 5
+   "stars": 15,
+   "pct": 19.13,
+   "attacks": 6
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -140,7 +140,19 @@
     "name": "ㅤㅤㅤㅤ",
     "th": 18,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QGGLQYPV8",
+      "dn": "รัตน์",
+      "dpos": 9,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 6,
+      "n": 3,
+      "dur": 76
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -451,7 +463,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-08T18:07:18Z"
+  "snap": "2026-12-08T18:12:18Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
