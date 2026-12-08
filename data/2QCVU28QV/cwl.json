@@ -699,8 +699,8 @@
     "state": "inWar",
     "a": {
      "tag": "#2R2Q9JQRL",
-     "stars": 0,
-     "pct": 0.0
+     "stars": 3,
+     "pct": 6.666666666666667
     },
     "b": {
      "tag": "#2LVY82PVR",
@@ -718,8 +718,8 @@
     },
     "b": {
      "tag": "#2LVYQC2QU",
-     "stars": 14,
-     "pct": 33.06666666666667
+     "stars": 17,
+     "pct": 39.733333333333334
     }
    },
    "#8JYJ0L9U2": {
@@ -727,8 +727,8 @@
     "state": "inWar",
     "a": {
      "tag": "#2QLL8RG92",
-     "stars": 6,
-     "pct": 13.333333333333334
+     "stars": 9,
+     "pct": 20.0
     },
     "b": {
      "tag": "#2QC8RLLUC",
