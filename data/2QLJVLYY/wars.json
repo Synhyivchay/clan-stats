@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 5,
-   "pct": 12.87,
-   "attacks": 2
+   "stars": 7,
+   "pct": 18.07,
+   "attacks": 3
   },
   "them": {
    "tag": "#2QCVJ8ULR",
@@ -140,7 +140,19 @@
     "name": "SHANARA",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G98PQGYJV",
+      "dn": "Ⓘⓝⓕⓘⓝⓘⓣⓨ",
+      "dpos": 9,
+      "dth": 18,
+      "s": 2,
+      "p": 78,
+      "o": 8,
+      "n": 2,
+      "dur": 64
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -235,7 +247,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8RYJ0RRY0",
-  "snap": "2026-12-08T19:12:18Z"
+  "snap": "2026-12-08T19:17:18Z"
  },
  {
   "id": "cwl_20261206T160524Z_2LUGP8RCJ",

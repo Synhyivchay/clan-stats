@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 23,
-   "pct": 29.03,
-   "attacks": 9
+   "stars": 25,
+   "pct": 32.17,
+   "attacks": 10
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -284,7 +284,19 @@
     "name": "Хранитель",
     "th": 19,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#P8JCVYPRQ",
+      "dn": "❤️เจ้านางน้อย❤️",
+      "dpos": 17,
+      "dth": 18,
+      "s": 2,
+      "p": 94,
+      "o": 10,
+      "n": 2,
+      "dur": 127
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -499,7 +511,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-08T19:12:18Z"
+  "snap": "2026-12-08T19:17:18Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
