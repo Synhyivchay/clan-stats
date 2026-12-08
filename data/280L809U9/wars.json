@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 17,
-   "pct": 22.37,
-   "attacks": 7
+   "stars": 20,
+   "pct": 25.7,
+   "attacks": 8
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -296,7 +296,19 @@
     "name": "prime",
     "th": 18,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QG2QJYC2J",
+      "dn": "ข้างๆหัวใจ",
+      "dpos": 19,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 8,
+      "n": 3,
+      "dur": 98
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -475,7 +487,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-08T18:57:18Z"
+  "snap": "2026-12-08T19:02:18Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
