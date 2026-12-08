@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 4,
+   "pct": 6.1,
+   "attacks": 2
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -296,7 +296,19 @@
     "name": "алексей3",
     "th": 17,
     "pos": 23,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G9GCCC2VU",
+      "dn": "❤️จันเจ้าเอ๋ย❤️",
+      "dpos": 23,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 1,
+      "n": 3,
+      "dur": 159
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -380,7 +392,19 @@
     "name": "Х҉А҉О҉С҉",
     "th": 17,
     "pos": 30,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QUYY9GPVQ",
+      "dn": "KinG _/1",
+      "dpos": 30,
+      "dth": 15,
+      "s": 1,
+      "p": 83,
+      "o": 2,
+      "n": 1,
+      "dur": 116
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -391,7 +415,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-08T17:17:18Z"
+  "snap": "2026-12-08T17:22:18Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",

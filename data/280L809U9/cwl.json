@@ -873,13 +873,13 @@
     "state": "inWar",
     "a": {
      "tag": "#2GVGYCPCP",
-     "stars": 0,
-     "pct": 0.0
+     "stars": 2,
+     "pct": 2.566666666666667
     },
     "b": {
      "tag": "#2JQ99RCUV",
-     "stars": 3,
-     "pct": 3.3333333333333335
+     "stars": 6,
+     "pct": 6.666666666666667
     }
    },
    "#8GQ2GRYUR": {
@@ -887,8 +887,8 @@
     "state": "inWar",
     "a": {
      "tag": "#2YG0YRY22",
-     "stars": 0,
-     "pct": 0.0
+     "stars": 3,
+     "pct": 3.3333333333333335
     },
     "b": {
      "tag": "#9GV2GYUQ",
