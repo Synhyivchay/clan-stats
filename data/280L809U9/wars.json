@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 20,
-   "pct": 25.7,
-   "attacks": 8
+   "stars": 23,
+   "pct": 29.03,
+   "attacks": 9
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -56,7 +56,19 @@
     "name": "SanixX",
     "th": 18,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q9YCLRV8L",
+      "dn": "เอ็ม",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 9,
+      "n": 3,
+      "dur": 125
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -487,7 +499,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-08T19:07:18Z"
+  "snap": "2026-12-08T19:12:18Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
