@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 9,
-   "pct": 12.47,
-   "attacks": 4
+   "stars": 12,
+   "pct": 15.8,
+   "attacks": 5
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -236,7 +236,19 @@
     "name": "ed_sans_123",
     "th": 17,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G908V08GU",
+      "dn": "❤✰จันเจ้า✰❤",
+      "dpos": 16,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 5,
+      "n": 3,
+      "dur": 105
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -439,7 +451,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-08T17:52:18Z"
+  "snap": "2026-12-08T17:57:18Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
