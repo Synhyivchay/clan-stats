@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 6,
   "warTag": "#8JYUP9CUR",
-  "snap": "2026-12-08T06:22:08Z"
+  "snap": "2026-12-08T06:27:08Z"
  },
  {
   "id": "cwl_20261207T060608Z_PL09C9QQ",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 3,
+   "pct": 6.67,
+   "attacks": 1
   },
   "them": {
    "tag": "#PL09C9QQ",
@@ -330,7 +330,19 @@
     "name": "Evil Kruemel",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9V8CYYL",
+      "dn": "أبو هاجہر",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 1,
+      "n": 3,
+      "dur": 155
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -425,7 +437,7 @@
   "season": "2026-12-03",
   "round": 5,
   "warTag": "#8JYJ0LY8Y",
-  "snap": "2026-12-08T06:22:08Z"
+  "snap": "2026-12-08T06:27:08Z"
  },
  {
   "id": "cwl_20261206T060026Z_2LVYQC2QU",
