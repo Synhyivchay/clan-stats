@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 6,
   "warTag": "#8JYUP9CUR",
-  "snap": "2026-12-08T16:12:18Z"
+  "snap": "2026-12-08T16:17:18Z"
  },
  {
   "id": "cwl_20261207T060608Z_PL09C9QQ",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 23,
-   "pct": 53.2,
-   "attacks": 8
+   "stars": 26,
+   "pct": 59.87,
+   "attacks": 9
   },
   "them": {
    "tag": "#PL09C9QQ",
@@ -282,7 +282,19 @@
     "name": "Kingdingeling",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2Q92CG9Y",
+      "dn": "ITS✨ساسوري",
+      "dpos": 13,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 14,
+      "n": 3,
+      "dur": 91
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -521,7 +533,7 @@
   "season": "2026-12-03",
   "round": 5,
   "warTag": "#8JYJ0LY8Y",
-  "snap": "2026-12-08T16:12:18Z"
+  "snap": "2026-12-08T16:17:18Z"
  },
  {
   "id": "cwl_20261206T060026Z_2LVYQC2QU",
