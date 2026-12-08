@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-08T15:32:18Z"
+  "snap": "2026-12-08T15:37:18Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
@@ -407,9 +407,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 58,
-   "pct": 69.7,
-   "attacks": 25
+   "stars": 64,
+   "pct": 76.37,
+   "attacks": 27
   },
   "them": {
    "tag": "#280P2JVLQ",
@@ -690,7 +690,19 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PC089GR8U",
+      "dn": "Thor the Crazy",
+      "dpos": 13,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 54,
+      "n": 3,
+      "dur": 111
+     }
+    ],
     "def": {
      "n": 1,
      "s": 1,
@@ -702,7 +714,19 @@
     "name": "Boston",
     "th": 18,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PL0LG8JY2",
+      "dn": "Killer",
+      "dpos": 14,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 53,
+      "n": 3,
+      "dur": 97
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -1085,7 +1109,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8GLVYY90R",
-  "snap": "2026-12-08T15:32:18Z"
+  "snap": "2026-12-08T15:37:18Z"
  },
  {
   "id": "cwl_20261205T161435Z_9GV2GYUQ",
