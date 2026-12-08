@@ -391,7 +391,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-08T08:27:08Z"
+  "snap": "2026-12-08T14:17:18Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
@@ -407,18 +407,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 47,
-   "pct": 55.63,
-   "attacks": 19
+   "stars": 53,
+   "pct": 63.67,
+   "attacks": 22
   },
   "them": {
    "tag": "#280P2JVLQ",
    "name": "Clan England",
    "badge": "https://api-assets.clashofclans.com/badges/200/PLRzwxrYmjhRSOL1o9GLJSal4HZ8DL5ejp0t5vMqJvo.png",
    "level": 28,
-   "stars": 45,
-   "pct": 60.13,
-   "attacks": 21
+   "stars": 57,
+   "pct": 76.03,
+   "attacks": 26
   },
   "members": [
    {
@@ -450,7 +450,19 @@
     "name": "F.A.N.T.O.M",
     "th": 18,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2YL98YU",
+      "dn": "mczyrb",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 45,
+      "n": 3,
+      "dur": 139
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -536,9 +548,9 @@
     "pos": 7,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -656,9 +668,9 @@
     "pos": 13,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 90
     }
    },
    {
@@ -668,9 +680,9 @@
     "pos": 14,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 87
     }
    },
    {
@@ -752,9 +764,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -786,7 +798,19 @@
     "name": "Aviasales",
     "th": 17,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LU090V8UY",
+      "dn": "Alfiethepest!",
+      "dpos": 20,
+      "dth": 18,
+      "s": 2,
+      "p": 88,
+      "o": 42,
+      "n": 2,
+      "dur": 86
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -824,9 +848,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -906,7 +930,19 @@
     "name": "grootich",
     "th": 16,
     "pos": 26,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PG9PP2GV",
+      "dn": "Charlie",
+      "dpos": 26,
+      "dth": 19,
+      "s": 1,
+      "p": 53,
+      "o": 44,
+      "n": 1,
+      "dur": 77
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -1013,7 +1049,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8GLVYY90R",
-  "snap": "2026-12-08T08:27:08Z"
+  "snap": "2026-12-08T14:17:18Z"
  },
  {
   "id": "cwl_20261205T161435Z_9GV2GYUQ",

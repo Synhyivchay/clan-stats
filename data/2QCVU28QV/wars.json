@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 6,
   "warTag": "#8JYUP9CUR",
-  "snap": "2026-12-08T08:27:08Z"
+  "snap": "2026-12-08T14:17:18Z"
  },
  {
   "id": "cwl_20261207T060608Z_PL09C9QQ",
@@ -227,18 +227,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 6,
-   "pct": 13.33,
-   "attacks": 2
+   "stars": 21,
+   "pct": 46.67,
+   "attacks": 7
   },
   "them": {
    "tag": "#PL09C9QQ",
    "name": "مملكة الظلام",
    "badge": "https://api-assets.clashofclans.com/badges/200/bbWsWPRLgCjLfYOr78_82MbIIn2LGn27J8ogoLh5RKw.png",
    "level": 21,
-   "stars": 2,
-   "pct": 6.0,
-   "attacks": 1
+   "stars": 14,
+   "pct": 32.67,
+   "attacks": 5
   },
   "members": [
    {
@@ -248,9 +248,9 @@
     "pos": 1,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -260,9 +260,9 @@
     "pos": 2,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -306,7 +306,19 @@
     "name": "slory",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2C8YJCLJP",
+      "dn": "رضـــٱ✨ITS",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 6,
+      "n": 3,
+      "dur": 133
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -356,9 +368,9 @@
     "pos": 9,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -390,7 +402,19 @@
     "name": "Ｍ Λ Ｘ",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PP9VVUUJJ",
+      "dn": "The Sniper",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 5,
+      "n": 3,
+      "dur": 94
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -414,7 +438,19 @@
     "name": "Noah",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2YRUGPC2Q",
+      "dn": "ITS✨يوري بويكا",
+      "dpos": 6,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 10,
+      "n": 3,
+      "dur": 72
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -426,7 +462,19 @@
     "name": "Monkey D. Lorik",
     "th": 19,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8J0LCVV28",
+      "dn": "☆احمد الملكي☆",
+      "dpos": 15,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 11,
+      "n": 3,
+      "dur": 99
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -438,18 +486,30 @@
     "name": "Bassko",
     "th": 19,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9L0V0029G",
+      "dn": "べRagnar",
+      "dpos": 14,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 8,
+      "n": 3,
+      "dur": 95
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    }
   ],
   "season": "2026-12-03",
   "round": 5,
   "warTag": "#8JYJ0LY8Y",
-  "snap": "2026-12-08T08:27:08Z"
+  "snap": "2026-12-08T14:17:18Z"
  },
  {
   "id": "cwl_20261206T060026Z_2LVYQC2QU",
