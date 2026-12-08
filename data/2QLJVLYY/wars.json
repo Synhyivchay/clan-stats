@@ -2,7 +2,7 @@
  {
   "id": "cwl_20261207T160641Z_2QCVJ8ULR",
   "type": "cwl",
-  "state": "preparation",
+  "state": "inWar",
   "prep": "2026-12-07T16:06:41Z",
   "start": "2026-12-08T16:38:31Z",
   "end": "2026-12-09T16:38:31Z",
@@ -22,9 +22,9 @@
    "name": "Sonargaon warri",
    "badge": "https://api-assets.clashofclans.com/badges/200/-y8ynv0Ybn8IO64Q-XT949G4VjOYZaXE1APnOItiC5U.png",
    "level": 25,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 6,
+   "pct": 13.33,
+   "attacks": 2
   },
   "members": [
    {
@@ -34,9 +34,9 @@
     "pos": 1,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -94,9 +94,9 @@
     "pos": 6,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8RYJ0RRY0",
-  "snap": "2026-12-08T16:42:18Z"
+  "snap": "2026-12-08T16:47:18Z"
  },
  {
   "id": "cwl_20261206T160524Z_2LUGP8RCJ",

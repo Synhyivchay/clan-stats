@@ -819,8 +819,8 @@
     "state": "inWar",
     "a": {
      "tag": "#2RJ0VJLG9",
-     "stars": 0,
-     "pct": 0.0
+     "stars": 3,
+     "pct": 6.666666666666667
     },
     "b": {
      "tag": "#2LUGP8RCJ",
@@ -838,13 +838,13 @@
     },
     "b": {
      "tag": "#2RQJY08Y",
-     "stars": 0,
-     "pct": 0.0
+     "stars": 8,
+     "pct": 23.8
     }
    },
    "#8RYJ0RG0J": {
     "round": 7,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#2PY9YYYUR",
      "stars": 0,
