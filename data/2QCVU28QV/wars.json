@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 6,
   "warTag": "#8JYUP9CUR",
-  "snap": "2026-12-08T17:12:18Z"
+  "snap": "2026-12-08T17:17:18Z"
  },
  {
   "id": "cwl_20261207T060608Z_PL09C9QQ",
@@ -236,9 +236,9 @@
    "name": "مملكة الظلام",
    "badge": "https://api-assets.clashofclans.com/badges/200/bbWsWPRLgCjLfYOr78_82MbIIn2LGn27J8ogoLh5RKw.png",
    "level": 21,
-   "stars": 16,
-   "pct": 38.13,
-   "attacks": 6
+   "stars": 19,
+   "pct": 44.8,
+   "attacks": 7
   },
   "members": [
    {
@@ -440,9 +440,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -533,7 +533,7 @@
   "season": "2026-12-03",
   "round": 5,
   "warTag": "#8JYJ0LY8Y",
-  "snap": "2026-12-08T17:12:18Z"
+  "snap": "2026-12-08T17:17:18Z"
  },
  {
   "id": "cwl_20261206T060026Z_2LVYQC2QU",
