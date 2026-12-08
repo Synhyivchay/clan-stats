@@ -211,7 +211,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8RYJ0RRY0",
-  "snap": "2026-12-08T15:02:18Z"
+  "snap": "2026-12-08T15:07:18Z"
  },
  {
   "id": "cwl_20261206T160524Z_2LUGP8RCJ",
@@ -227,9 +227,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 32,
-   "pct": 80.13,
-   "attacks": 13
+   "stars": 34,
+   "pct": 86.67,
+   "attacks": 14
   },
   "them": {
    "tag": "#2LUGP8RCJ",
@@ -366,7 +366,19 @@
     "name": "000Roma000",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#90PP2V8JC",
+      "dn": "♠️K.E × BENIN♠️",
+      "dpos": 6,
+      "dth": 19,
+      "s": 2,
+      "p": 98,
+      "o": 28,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -581,7 +593,7 @@
   "season": "2026-12-01",
   "round": 6,
   "warTag": "#8RYQCQULL",
-  "snap": "2026-12-08T15:02:18Z"
+  "snap": "2026-12-08T15:07:18Z"
  },
  {
   "id": "cwl_20261205T160517Z_RGJ8QUVY",
