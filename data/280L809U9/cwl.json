@@ -814,7 +814,7 @@
    },
    "#8GLVYPQUR": {
     "round": 6,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#YRUYG20Q",
      "stars": 29,
@@ -822,17 +822,17 @@
     },
     "b": {
      "tag": "#2YG0YRY22",
-     "stars": 78,
-     "pct": 89.9
+     "stars": 81,
+     "pct": 93.23333333333333
     }
    },
    "#8GLVYPYP2": {
     "round": 6,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2JQ99RCUV",
-     "stars": 69,
-     "pct": 84.9
+     "stars": 72,
+     "pct": 88.23333333333333
     },
     "b": {
      "tag": "#2LLCUQRGG",
@@ -842,7 +842,7 @@
    },
    "#8GLVYPLGY": {
     "round": 6,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2GVGYCPCP",
      "stars": 71,
@@ -856,7 +856,7 @@
    },
    "#8GQ2GR9P2": {
     "round": 7,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#280P2JVLQ",
      "stars": 0,
@@ -870,7 +870,7 @@
    },
    "#8GQ2GRPGY": {
     "round": 7,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#2GVGYCPCP",
      "stars": 0,
@@ -884,7 +884,7 @@
    },
    "#8GQ2GRYUR": {
     "round": 7,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#2YG0YRY22",
      "stars": 0,
