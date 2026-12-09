@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 54,
-   "pct": 66.67,
-   "attacks": 21
+   "stars": 57,
+   "pct": 70.0,
+   "attacks": 22
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -428,7 +428,19 @@
     "name": "Dream®",
     "th": 17,
     "pos": 21,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G0JGPVYLL",
+      "dn": "❤️นารีสวรรค์❤️",
+      "dpos": 21,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 50,
+      "n": 3,
+      "dur": 125
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -643,7 +655,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-09T16:10:35Z"
+  "snap": "2026-12-09T16:20:35Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
