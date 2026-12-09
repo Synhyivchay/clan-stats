@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 7,
   "warTag": "#8JYVLCYRC",
-  "snap": "2026-12-09T16:25:35Z"
+  "snap": "2026-12-09T16:30:35Z"
  },
  {
   "id": "cwl_20261208T061033Z_2QC8RLLUC",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 23,
-   "pct": 52.2,
-   "attacks": 8
+   "stars": 25,
+   "pct": 57.87,
+   "attacks": 9
   },
   "them": {
    "tag": "#2QC8RLLUC",
@@ -294,7 +294,19 @@
     "name": "Louis™️187",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y9LCPQYRU",
+      "dn": "FD-Boktor",
+      "dpos": 4,
+      "dth": 19,
+      "s": 2,
+      "p": 85,
+      "o": 18,
+      "n": 2,
+      "dur": 169
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -521,7 +533,7 @@
   "season": "2026-12-03",
   "round": 6,
   "warTag": "#8JYUP9CUR",
-  "snap": "2026-12-09T16:25:35Z"
+  "snap": "2026-12-09T16:30:35Z"
  },
  {
   "id": "cwl_20261207T060608Z_PL09C9QQ",

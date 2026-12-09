@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 62,
-   "pct": 76.6,
-   "attacks": 24
+   "stars": 67,
+   "pct": 81.9,
+   "attacks": 26
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -152,7 +152,19 @@
     "name": "OO REEBOK OO",
     "th": 18,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#C88CYG2P",
+      "dn": "น้องมู๋น้อย",
+      "dpos": 6,
+      "dth": 19,
+      "s": 2,
+      "p": 59,
+      "o": 53,
+      "n": 2,
+      "dur": 98
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -224,7 +236,19 @@
     "name": "DimagFM",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GQVULCG2",
+      "dn": "Nurse_wst",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 54,
+      "n": 3,
+      "dur": 140
+     }
+    ],
     "def": {
      "n": 1,
      "s": 1,
@@ -679,7 +703,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-09T16:25:35Z"
+  "snap": "2026-12-09T16:30:35Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
