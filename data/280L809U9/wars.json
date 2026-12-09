@@ -2,7 +2,7 @@
  {
   "id": "cwl_20261207T163825Z_2LLCUQRGG",
   "type": "cwl",
-  "state": "inWar",
+  "state": "warEnded",
   "prep": "2026-12-07T16:38:25Z",
   "start": "2026-12-08T17:09:51Z",
   "end": "2026-12-09T17:09:51Z",
@@ -736,10 +736,11 @@
     }
    }
   ],
+  "result": "win",
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-09T17:05:35Z"
+  "snap": "2026-12-09T17:10:35Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",

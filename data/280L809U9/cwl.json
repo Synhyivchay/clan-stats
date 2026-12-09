@@ -856,7 +856,7 @@
    },
    "#8GQ2GR9P2": {
     "round": 7,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#280P2JVLQ",
      "stars": 72,
@@ -870,7 +870,7 @@
    },
    "#8GQ2GRPGY": {
     "round": 7,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2GVGYCPCP",
      "stars": 80,
@@ -884,7 +884,7 @@
    },
    "#8GQ2GRYUR": {
     "round": 7,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2YG0YRY22",
      "stars": 72,
@@ -897,7 +897,7 @@
     }
    }
   },
-  "state": "inWar",
+  "state": "ended",
   "clans": [
    {
     "tag": "#280P2JVLQ",
