@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 38,
-   "pct": 47.63,
-   "attacks": 15
+   "stars": 43,
+   "pct": 54.0,
+   "attacks": 17
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -332,7 +332,19 @@
     "name": "Қыран) •_•",
     "th": 18,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QCC2209VU",
+      "dn": "สวยสุดซอย",
+      "dpos": 18,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 25,
+      "n": 3,
+      "dur": 138
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -464,7 +476,19 @@
     "name": "салфетка",
     "th": 16,
     "pos": 25,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GQ2GQ9Y2R",
+      "dn": "Ekachai",
+      "dpos": 25,
+      "dth": 17,
+      "s": 2,
+      "p": 91,
+      "o": 26,
+      "n": 2,
+      "dur": 153
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -571,7 +595,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-09T03:27:06Z"
+  "snap": "2026-12-09T03:32:06Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
