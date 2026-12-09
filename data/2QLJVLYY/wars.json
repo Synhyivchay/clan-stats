@@ -22,9 +22,9 @@
    "name": "Sonargaon warri",
    "badge": "https://api-assets.clashofclans.com/badges/200/-y8ynv0Ybn8IO64Q-XT949G4VjOYZaXE1APnOItiC5U.png",
    "level": 25,
-   "stars": 22,
-   "pct": 57.33,
-   "attacks": 9
+   "stars": 25,
+   "pct": 64.0,
+   "attacks": 10
   },
   "members": [
    {
@@ -142,9 +142,9 @@
     "pos": 7,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -331,7 +331,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8RYJ0RRY0",
-  "snap": "2026-12-09T06:47:06Z"
+  "snap": "2026-12-09T06:52:06Z"
  },
  {
   "id": "cwl_20261206T160524Z_2LUGP8RCJ",
