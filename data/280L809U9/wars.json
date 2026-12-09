@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 57,
-   "pct": 70.0,
-   "attacks": 22
+   "stars": 62,
+   "pct": 76.6,
+   "attacks": 24
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -128,7 +128,19 @@
     "name": "Relax",
     "th": 18,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G0V9VRV2G",
+      "dn": "JAPAN",
+      "dpos": 5,
+      "dth": 19,
+      "s": 2,
+      "p": 98,
+      "o": 51,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -248,7 +260,19 @@
     "name": "Stars",
     "th": 18,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QYV2VJ0VP",
+      "dn": "นรินทร์",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 52,
+      "n": 3,
+      "dur": 147
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -655,7 +679,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-09T16:20:35Z"
+  "snap": "2026-12-09T16:25:35Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
