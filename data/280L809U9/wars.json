@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 43,
-   "pct": 54.0,
-   "attacks": 17
+   "stars": 46,
+   "pct": 57.33,
+   "attacks": 18
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -32,7 +32,19 @@
     "name": "Ragnar",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9VQGUCVLL",
+      "dn": "⚡⚡❤TUM TRITON❤⚡",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 28,
+      "n": 3,
+      "dur": 95
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -595,7 +607,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-09T04:07:06Z"
+  "snap": "2026-12-09T04:17:06Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
