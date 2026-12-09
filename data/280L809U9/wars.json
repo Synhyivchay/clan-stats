@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 72,
-   "pct": 88.2,
-   "attacks": 28
+   "stars": 75,
+   "pct": 91.53,
+   "attacks": 29
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -320,7 +320,19 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#RVP9VC2J",
+      "dn": "yoy",
+      "dpos": 26,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 57,
+      "n": 3,
+      "dur": 101
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -727,7 +739,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-09T16:40:35Z"
+  "snap": "2026-12-09T16:45:35Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",

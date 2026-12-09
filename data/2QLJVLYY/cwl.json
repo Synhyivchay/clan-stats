@@ -844,7 +844,7 @@
    },
    "#8RYJ0RG0J": {
     "round": 7,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2PY9YYYUR",
      "stars": 36,
