@@ -13,18 +13,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 16,
-   "pct": 38.07,
-   "attacks": 6
+   "stars": 24,
+   "pct": 57.0,
+   "attacks": 9
   },
   "them": {
    "tag": "#2QCVJ8ULR",
    "name": "Sonargaon warri",
    "badge": "https://api-assets.clashofclans.com/badges/200/-y8ynv0Ybn8IO64Q-XT949G4VjOYZaXE1APnOItiC5U.png",
    "level": 25,
-   "stars": 15,
-   "pct": 33.33,
-   "attacks": 5
+   "stars": 16,
+   "pct": 38.13,
+   "attacks": 6
   },
   "members": [
    {
@@ -32,7 +32,19 @@
     "name": "Denton",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L099GJP2U",
+      "dn": "IMON IS♥",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 84,
+      "o": 13,
+      "n": 2,
+      "dur": 85
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -140,7 +152,19 @@
     "name": "NumTorum",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GPRP2LJYR",
+      "dn": "SAIF NAWSHAD 2",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 12,
+      "n": 3,
+      "dur": 100
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -214,9 +238,9 @@
     "pos": 12,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 72
     }
    },
    {
@@ -272,7 +296,19 @@
     "name": "Артем",
     "th": 18,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GUCUJ98V0",
+      "dn": "Ny Chan Lin 2",
+      "dpos": 15,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 15,
+      "n": 3,
+      "dur": 121
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -283,7 +319,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8RYJ0RRY0",
-  "snap": "2026-12-08T19:52:18Z"
+  "snap": "2026-12-09T01:17:06Z"
  },
  {
   "id": "cwl_20261206T160524Z_2LUGP8RCJ",

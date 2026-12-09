@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 6,
   "warTag": "#8JYUP9CUR",
-  "snap": "2026-12-08T19:52:18Z"
+  "snap": "2026-12-09T01:17:06Z"
  },
  {
   "id": "cwl_20261207T060608Z_PL09C9QQ",
@@ -227,18 +227,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 26,
-   "pct": 59.87,
-   "attacks": 9
+   "stars": 35,
+   "pct": 79.87,
+   "attacks": 12
   },
   "them": {
    "tag": "#PL09C9QQ",
    "name": "مملكة الظلام",
    "badge": "https://api-assets.clashofclans.com/badges/200/bbWsWPRLgCjLfYOr78_82MbIIn2LGn27J8ogoLh5RKw.png",
    "level": 21,
-   "stars": 21,
-   "pct": 51.4,
-   "attacks": 8
+   "stars": 37,
+   "pct": 91.07,
+   "attacks": 14
   },
   "members": [
    {
@@ -296,9 +296,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -320,9 +320,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -344,9 +344,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -354,7 +354,19 @@
     "name": "xXDamage",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YG8U0P8V2",
+      "dn": "ITS✨حســ℘ـيےـن",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 19,
+      "n": 3,
+      "dur": 72
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -390,7 +402,19 @@
     "name": "Killer 2000",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8GQU828JJ",
+      "dn": "★ ↤[ᴏʙᴀɪᴅᴀ]↦ ★",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 26,
+      "n": 3,
+      "dur": 149
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -416,9 +440,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -450,7 +474,19 @@
     "name": "AnoNymous",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2Y0U980Y",
+      "dn": "الباشا",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 18,
+      "n": 3,
+      "dur": 116
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -476,9 +512,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 99
     }
    },
    {
@@ -500,9 +536,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 96
     }
    },
    {
@@ -533,7 +569,7 @@
   "season": "2026-12-03",
   "round": 5,
   "warTag": "#8JYJ0LY8Y",
-  "snap": "2026-12-08T19:52:18Z"
+  "snap": "2026-12-09T01:17:06Z"
  },
  {
   "id": "cwl_20261206T060026Z_2LVYQC2QU",
