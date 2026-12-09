@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 35,
-   "pct": 44.3,
-   "attacks": 14
+   "stars": 38,
+   "pct": 47.63,
+   "attacks": 15
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -200,7 +200,19 @@
     "name": "Kaktyc",
     "th": 18,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QR2LQG9VL",
+      "dn": "oFเพื่อนแท้",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 22,
+      "n": 3,
+      "dur": 144
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -559,7 +571,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-09T02:37:06Z"
+  "snap": "2026-12-09T02:42:06Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
