@@ -22,9 +22,9 @@
    "name": "หมู่บ้านฟาร์ม",
    "badge": "https://api-assets.clashofclans.com/badges/200/r_DQUqWO7T4irjcsjI0ub9j12ihoaq2oQbQ3JMHfmSA.png",
    "level": 29,
-   "stars": 23,
-   "pct": 26.7,
-   "attacks": 9
+   "stars": 26,
+   "pct": 30.03,
+   "attacks": 10
   },
   "members": [
    {
@@ -34,9 +34,9 @@
     "pos": 1,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -595,7 +595,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-09T03:42:06Z"
+  "snap": "2026-12-09T03:47:06Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
