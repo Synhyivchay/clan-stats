@@ -816,7 +816,7 @@
    },
    "#8RYJ0RYL8": {
     "round": 7,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2RJ0VJLG9",
      "stars": 42,
@@ -830,7 +830,7 @@
    },
    "#8RYJ0RLJL": {
     "round": 7,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#GYCJ0UR9",
      "stars": 39,
@@ -857,7 +857,7 @@
     }
    }
   },
-  "state": "inWar",
+  "state": "ended",
   "clans": [
    {
     "tag": "#2RJ0VJLG9",

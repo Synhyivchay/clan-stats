@@ -2,7 +2,7 @@
  {
   "id": "cwl_20261207T160641Z_2QCVJ8ULR",
   "type": "cwl",
-  "state": "inWar",
+  "state": "warEnded",
   "prep": "2026-12-07T16:06:41Z",
   "start": "2026-12-08T16:38:31Z",
   "end": "2026-12-09T16:38:31Z",
@@ -376,6 +376,7 @@
     }
    }
   ],
+  "result": "lose",
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8RYJ0RRY0",

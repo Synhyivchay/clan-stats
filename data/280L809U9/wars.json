@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 70,
-   "pct": 85.23,
-   "attacks": 27
+   "stars": 72,
+   "pct": 88.2,
+   "attacks": 28
   },
   "them": {
    "tag": "#2LLCUQRGG",
@@ -332,7 +332,19 @@
     "name": "Boston",
     "th": 18,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LCR9GG0JR",
+      "dn": "เดอะกอล์ฟ",
+      "dpos": 14,
+      "dth": 18,
+      "s": 2,
+      "p": 89,
+      "o": 56,
+      "n": 2,
+      "dur": 167
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -715,7 +727,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-09T16:35:35Z"
+  "snap": "2026-12-09T16:40:35Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
