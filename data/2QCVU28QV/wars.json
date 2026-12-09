@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 7,
   "warTag": "#8JYVLCYRC",
-  "snap": "2026-12-09T14:45:35Z"
+  "snap": "2026-12-09T14:55:35Z"
  },
  {
   "id": "cwl_20261208T061033Z_2QC8RLLUC",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 20,
-   "pct": 45.53,
-   "attacks": 7
+   "stars": 23,
+   "pct": 52.2,
+   "attacks": 8
   },
   "them": {
    "tag": "#2QC8RLLUC",
@@ -402,7 +402,19 @@
     "name": "Ｍ Λ Ｘ",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YY8VCPLCY",
+      "dn": "NLW ⚡️ Ryan",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 16,
+      "n": 3,
+      "dur": 143
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -509,7 +521,7 @@
   "season": "2026-12-03",
   "round": 6,
   "warTag": "#8JYUP9CUR",
-  "snap": "2026-12-09T14:45:35Z"
+  "snap": "2026-12-09T14:55:35Z"
  },
  {
   "id": "cwl_20261207T060608Z_PL09C9QQ",
