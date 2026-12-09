@@ -13,18 +13,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 49,
-   "pct": 60.67,
-   "attacks": 19
+   "stars": 54,
+   "pct": 66.67,
+   "attacks": 21
   },
   "them": {
    "tag": "#2LLCUQRGG",
    "name": "หมู่บ้านฟาร์ม",
    "badge": "https://api-assets.clashofclans.com/badges/200/r_DQUqWO7T4irjcsjI0ub9j12ihoaq2oQbQ3JMHfmSA.png",
    "level": 29,
-   "stars": 34,
-   "pct": 39.6,
-   "attacks": 13
+   "stars": 51,
+   "pct": 62.77,
+   "attacks": 21
   },
   "members": [
    {
@@ -56,7 +56,19 @@
     "name": "F.A.N.T.O.M",
     "th": 18,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y02G2QQYC",
+      "dn": "golffy",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 40,
+      "n": 3,
+      "dur": 116
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -166,9 +178,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -190,9 +202,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 85
     }
    },
    {
@@ -202,9 +214,9 @@
     "pos": 10,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 63
     }
    },
    {
@@ -310,9 +322,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 92
     }
    },
    {
@@ -334,9 +346,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -392,7 +404,19 @@
     "name": "Aviasales",
     "th": 17,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QQY9UCLUJ",
+      "dn": "สาวงามเมืองสกล",
+      "dpos": 20,
+      "dth": 18,
+      "s": 2,
+      "p": 80,
+      "o": 36,
+      "n": 2,
+      "dur": 83
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -454,9 +478,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -514,9 +538,9 @@
     "pos": 26,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -538,9 +562,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 55
     }
    },
    {
@@ -619,7 +643,7 @@
   "season": "2026-12-01",
   "round": 7,
   "warTag": "#8GQ2GRRCQ",
-  "snap": "2026-12-09T06:52:06Z"
+  "snap": "2026-12-09T14:45:35Z"
  },
  {
   "id": "cwl_20261206T163916Z_280P2JVLQ",
