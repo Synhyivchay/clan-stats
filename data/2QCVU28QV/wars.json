@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 7,
   "warTag": "#8JYVLCYRC",
-  "snap": "2026-12-09T17:40:35Z"
+  "snap": "2026-12-09T17:45:35Z"
  },
  {
   "id": "cwl_20261208T061033Z_2QC8RLLUC",
@@ -236,9 +236,9 @@
    "name": "FIRE DRAGON",
    "badge": "https://api-assets.clashofclans.com/badges/200/OEIdhe42VA9InoxLY6AcgPgJxLbHPPU5lWcdBuW4KS0.png",
    "level": 27,
-   "stars": 27,
-   "pct": 64.2,
-   "attacks": 10
+   "stars": 29,
+   "pct": 69.07,
+   "attacks": 11
   },
   "members": [
    {
@@ -452,9 +452,9 @@
     "pos": 12,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 73
     }
    },
    {
@@ -533,7 +533,7 @@
   "season": "2026-12-03",
   "round": 6,
   "warTag": "#8JYUP9CUR",
-  "snap": "2026-12-09T17:40:35Z"
+  "snap": "2026-12-09T17:45:35Z"
  },
  {
   "id": "cwl_20261207T060608Z_PL09C9QQ",
