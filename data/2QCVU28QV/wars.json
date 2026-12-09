@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 7,
   "warTag": "#8JYVLCYRC",
-  "snap": "2026-12-09T20:00:35Z"
+  "snap": "2026-12-09T20:10:35Z"
  },
  {
   "id": "cwl_20261208T061033Z_2QC8RLLUC",
@@ -227,9 +227,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 28,
-   "pct": 64.53,
-   "attacks": 10
+   "stars": 31,
+   "pct": 71.2,
+   "attacks": 11
   },
   "them": {
    "tag": "#2QC8RLLUC",
@@ -342,7 +342,19 @@
     "name": "xXDamage",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#80JY822V8",
+      "dn": "『MW』Arr",
+      "dpos": 6,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 24,
+      "n": 3,
+      "dur": 85
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -545,7 +557,7 @@
   "season": "2026-12-03",
   "round": 6,
   "warTag": "#8JYUP9CUR",
-  "snap": "2026-12-09T20:00:35Z"
+  "snap": "2026-12-09T20:10:35Z"
  },
  {
   "id": "cwl_20261207T060608Z_PL09C9QQ",
