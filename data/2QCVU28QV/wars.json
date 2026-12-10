@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 40,
-   "pct": 92.53,
-   "attacks": 14
+   "stars": 43,
+   "pct": 99.2,
+   "attacks": 15
   },
   "them": {
    "tag": "#2LVY82PVR",
@@ -224,7 +224,19 @@
     "name": "Killer 2000",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8QJ0P88U",
+      "dn": "LoSt",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 28,
+      "n": 3,
+      "dur": 109
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -379,7 +391,7 @@
   "season": "2026-12-03",
   "round": 7,
   "warTag": "#8JYVLCYRC",
-  "snap": "2026-12-10T23:26:46Z"
+  "snap": "2026-12-10T23:31:46Z"
  },
  {
   "id": "cwl_20261208T061033Z_2QC8RLLUC",
