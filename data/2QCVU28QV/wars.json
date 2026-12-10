@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 18,
-   "pct": 40.0,
-   "attacks": 6
+   "stars": 40,
+   "pct": 92.53,
+   "attacks": 14
   },
   "them": {
    "tag": "#2LVY82PVR",
    "name": "Aldeia Lusa",
    "badge": "https://api-assets.clashofclans.com/badges/200/F-m54_g_tuMWgFIAddQIjvbn_jECzw84mBlqbisXwpc.png",
    "level": 21,
-   "stars": 11,
-   "pct": 23.6,
-   "attacks": 4
+   "stars": 34,
+   "pct": 78.4,
+   "attacks": 13
   },
   "members": [
    {
@@ -32,11 +32,23 @@
     "name": "Rudi",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L9VYLVVGC",
+      "dn": "Elite 010",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 19,
+      "n": 3,
+      "dur": 94
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 89
     }
    },
    {
@@ -44,11 +56,23 @@
     "name": "RudiV2",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#CYPCVQQL",
+      "dn": "Paulo Eira",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 16,
+      "n": 3,
+      "dur": 118
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -56,7 +80,19 @@
     "name": "Kingdingeling",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9PU29R8L",
+      "dn": "J@fostes",
+      "dpos": 13,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 27,
+      "n": 3,
+      "dur": 117
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -92,7 +128,19 @@
     "name": "Louis™️187",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2PYRQ20VY",
+      "dn": "Francisco B.",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 18,
+      "n": 3,
+      "dur": 157
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -104,11 +152,23 @@
     "name": "xXDamage",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#202V0PRCV",
+      "dn": "Toneomaior",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 22,
+      "n": 3,
+      "dur": 117
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -130,9 +190,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 96
     }
    },
    {
@@ -166,9 +226,9 @@
     "pos": 9,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 57
     }
    },
    {
@@ -190,9 +250,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 80
     }
    },
    {
@@ -200,7 +260,19 @@
     "name": "LokiPhil",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#28GVY0UL",
+      "dn": "CoelhoLeeT",
+      "dpos": 10,
+      "dth": 19,
+      "s": 2,
+      "p": 92,
+      "o": 21,
+      "n": 2,
+      "dur": 130
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -212,11 +284,23 @@
     "name": "AnoNymous",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LQGGPRPG",
+      "dn": "Nelson Maia",
+      "dpos": 4,
+      "dth": 19,
+      "s": 2,
+      "p": 96,
+      "o": 23,
+      "n": 2,
+      "dur": 156
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -224,11 +308,23 @@
     "name": "Noah",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8RV29GGR8",
+      "dn": "#RL®#",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 20,
+      "n": 3,
+      "dur": 95
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -274,16 +370,16 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    }
   ],
   "season": "2026-12-03",
   "round": 7,
   "warTag": "#8JYVLCYRC",
-  "snap": "2026-12-10T11:10:33Z"
+  "snap": "2026-12-10T22:31:46Z"
  },
  {
   "id": "cwl_20261208T061033Z_2QC8RLLUC",
