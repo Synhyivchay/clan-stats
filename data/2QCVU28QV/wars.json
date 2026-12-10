@@ -22,9 +22,9 @@
    "name": "Aldeia Lusa",
    "badge": "https://api-assets.clashofclans.com/badges/200/F-m54_g_tuMWgFIAddQIjvbn_jECzw84mBlqbisXwpc.png",
    "level": 21,
-   "stars": 34,
-   "pct": 78.4,
-   "attacks": 13
+   "stars": 36,
+   "pct": 83.6,
+   "attacks": 14
   },
   "members": [
    {
@@ -142,9 +142,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 78
     }
    },
    {
@@ -391,7 +391,7 @@
   "season": "2026-12-03",
   "round": 7,
   "warTag": "#8JYVLCYRC",
-  "snap": "2026-12-10T23:46:46Z"
+  "snap": "2026-12-10T23:56:46Z"
  },
  {
   "id": "cwl_20261208T061033Z_2QC8RLLUC",
