@@ -2,7 +2,7 @@
  {
   "id": "cwl_20261209T064737Z_2LVY82PVR",
   "type": "cwl",
-  "state": "preparation",
+  "state": "inWar",
   "prep": "2026-12-09T06:47:37Z",
   "start": "2026-12-10T06:47:35Z",
   "end": "2026-12-11T06:47:35Z",
@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 7,
   "warTag": "#8JYVLCYRC",
-  "snap": "2026-12-10T06:50:33Z"
+  "snap": "2026-12-10T06:55:33Z"
  },
  {
   "id": "cwl_20261208T061033Z_2QC8RLLUC",

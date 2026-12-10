@@ -789,13 +789,13 @@
     },
     "b": {
      "tag": "#2LVYQC2QU",
-     "stars": 0,
-     "pct": 0.0
+     "stars": 3,
+     "pct": 6.666666666666667
     }
    },
    "#8JYVLCRGR": {
     "round": 7,
-    "state": "preparation",
+    "state": "inWar",
     "a": {
      "tag": "#2QLL8RG92",
      "stars": 0,
