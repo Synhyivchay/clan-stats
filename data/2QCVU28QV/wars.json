@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 3,
-   "pct": 6.67,
-   "attacks": 1
+   "stars": 6,
+   "pct": 13.33,
+   "attacks": 2
   },
   "them": {
    "tag": "#2LVY82PVR",
    "name": "Aldeia Lusa",
    "badge": "https://api-assets.clashofclans.com/badges/200/F-m54_g_tuMWgFIAddQIjvbn_jECzw84mBlqbisXwpc.png",
    "level": 21,
-   "stars": 2,
-   "pct": 3.6,
-   "attacks": 1
+   "stars": 5,
+   "pct": 10.27,
+   "attacks": 2
   },
   "members": [
    {
@@ -70,9 +70,9 @@
     "pos": 4,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -212,7 +212,19 @@
     "name": "Bassko",
     "th": 19,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LGGLLPGJ8",
+      "dn": "Lucho",
+      "dpos": 14,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 3,
+      "n": 3,
+      "dur": 128
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -223,7 +235,7 @@
   "season": "2026-12-03",
   "round": 7,
   "warTag": "#8JYVLCYRC",
-  "snap": "2026-12-10T07:40:33Z"
+  "snap": "2026-12-10T07:45:33Z"
  },
  {
   "id": "cwl_20261208T061033Z_2QC8RLLUC",
