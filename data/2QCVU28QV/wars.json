@@ -211,7 +211,7 @@
   "season": "2026-12-03",
   "round": 7,
   "warTag": "#8JYVLCYRC",
-  "snap": "2026-12-09T20:15:35Z"
+  "snap": "2026-12-10T05:40:33Z"
  },
  {
   "id": "cwl_20261208T061033Z_2QC8RLLUC",
@@ -227,18 +227,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 31,
-   "pct": 71.2,
-   "attacks": 11
+   "stars": 42,
+   "pct": 97.73,
+   "attacks": 15
   },
   "them": {
    "tag": "#2QC8RLLUC",
    "name": "FIRE DRAGON",
    "badge": "https://api-assets.clashofclans.com/badges/200/OEIdhe42VA9InoxLY6AcgPgJxLbHPPU5lWcdBuW4KS0.png",
    "level": 27,
-   "stars": 35,
-   "pct": 82.4,
-   "attacks": 13
+   "stars": 40,
+   "pct": 94.8,
+   "attacks": 15
   },
   "members": [
    {
@@ -246,7 +246,19 @@
     "name": "Rudi",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#99YPC2R2",
+      "dn": "FD Duif",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 29,
+      "n": 3,
+      "dur": 132
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -258,7 +270,19 @@
     "name": "RudiV2",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9V2GVVP8C",
+      "dn": "NLW ⚡️Jay²",
+      "dpos": 3,
+      "dth": 19,
+      "s": 2,
+      "p": 98,
+      "o": 30,
+      "n": 2,
+      "dur": 172
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -308,9 +332,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -390,7 +414,19 @@
     "name": "Killer 2000",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9R8C8PCPG",
+      "dn": "DPA Rick",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 28,
+      "n": 3,
+      "dur": 112
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -450,7 +486,19 @@
     "name": "LokiPhil",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#29QPY8Y2",
+      "dn": "Kyan",
+      "dpos": 13,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 25,
+      "n": 3,
+      "dur": 149
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -524,9 +572,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 86
     }
    },
    {
@@ -557,7 +605,7 @@
   "season": "2026-12-03",
   "round": 6,
   "warTag": "#8JYUP9CUR",
-  "snap": "2026-12-09T20:15:35Z"
+  "snap": "2026-12-10T05:40:33Z"
  },
  {
   "id": "cwl_20261207T060608Z_PL09C9QQ",
