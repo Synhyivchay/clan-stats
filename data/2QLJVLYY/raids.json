@@ -4,26 +4,26 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 231561,
+  "loot": 237056,
   "raids": 3,
-  "attacks": 58,
+  "attacks": 59,
   "districts": 19,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#8GGC8UY08",
+    "name": "Super Men",
+    "a": 6,
+    "lim": 6,
+    "loot": 34101
+   },
    {
     "tag": "#QL0J0RY8Q",
     "name": "Pudge",
     "a": 6,
     "lim": 6,
     "loot": 32740
-   },
-   {
-    "tag": "#8GGC8UY08",
-    "name": "Super Men",
-    "a": 5,
-    "lim": 6,
-    "loot": 28606
    },
    {
     "tag": "#2LCGCPR80",
