@@ -1,5 +1,40 @@
 [
  {
+  "id": "2026-12-11",
+  "state": "ongoing",
+  "start": "2026-12-11T07:00:00Z",
+  "end": "2026-12-14T07:00:00Z",
+  "loot": 80870,
+  "raids": 0,
+  "attacks": 18,
+  "districts": 7,
+  "offReward": 0,
+  "defReward": 0,
+  "members": [
+   {
+    "tag": "#QUUCY9VYQ",
+    "name": "Marc",
+    "a": 6,
+    "lim": 6,
+    "loot": 33489
+   },
+   {
+    "tag": "#8LCP8GR2L",
+    "name": "Leon",
+    "a": 6,
+    "lim": 6,
+    "loot": 24928
+   },
+   {
+    "tag": "#P9C8Q9RCR",
+    "name": "Hattrickser",
+    "a": 6,
+    "lim": 6,
+    "loot": 22453
+   }
+  ]
+ },
+ {
   "id": "2026-12-04",
   "state": "ended",
   "start": "2026-12-04T07:00:00Z",

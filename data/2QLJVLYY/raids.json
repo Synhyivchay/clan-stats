@@ -1,5 +1,54 @@
 [
  {
+  "id": "2026-12-11",
+  "state": "ongoing",
+  "start": "2026-12-11T07:00:00Z",
+  "end": "2026-12-14T07:00:00Z",
+  "loot": 107887,
+  "raids": 1,
+  "attacks": 30,
+  "districts": 9,
+  "offReward": 0,
+  "defReward": 0,
+  "members": [
+   {
+    "tag": "#YRYYYGY90",
+    "name": "naik",
+    "a": 6,
+    "lim": 6,
+    "loot": 23799
+   },
+   {
+    "tag": "#Q89CLY00Y",
+    "name": "JOVI",
+    "a": 6,
+    "lim": 6,
+    "loot": 21735
+   },
+   {
+    "tag": "#PUCPRP9YV",
+    "name": "малько",
+    "a": 6,
+    "lim": 6,
+    "loot": 21250
+   },
+   {
+    "tag": "#LQGGPPC92",
+    "name": "~LuciFer~",
+    "a": 6,
+    "lim": 6,
+    "loot": 20991
+   },
+   {
+    "tag": "#89RL09YL9",
+    "name": "Разрушитель",
+    "a": 6,
+    "lim": 6,
+    "loot": 20112
+   }
+  ]
+ },
+ {
   "id": "2026-12-04",
   "state": "ended",
   "start": "2026-12-04T07:00:00Z",

@@ -1,5 +1,75 @@
 [
  {
+  "id": "2026-12-11",
+  "state": "ongoing",
+  "start": "2026-12-11T07:00:00Z",
+  "end": "2026-12-14T07:00:00Z",
+  "loot": 187467,
+  "raids": 1,
+  "attacks": 41,
+  "districts": 16,
+  "offReward": 0,
+  "defReward": 0,
+  "members": [
+   {
+    "tag": "#LVVCQ82L0",
+    "name": "uchiha_obito",
+    "a": 6,
+    "lim": 6,
+    "loot": 32158
+   },
+   {
+    "tag": "#LRR9VR0CY",
+    "name": "Begbus",
+    "a": 6,
+    "lim": 6,
+    "loot": 28990
+   },
+   {
+    "tag": "#GRQC2829L",
+    "name": "ed_sans_123",
+    "a": 6,
+    "lim": 6,
+    "loot": 27529
+   },
+   {
+    "tag": "#GVYYYUG29",
+    "name": "kin",
+    "a": 6,
+    "lim": 6,
+    "loot": 27147
+   },
+   {
+    "tag": "#9LLUUULPG",
+    "name": "F.A.N.T.O.M",
+    "a": 6,
+    "lim": 6,
+    "loot": 27033
+   },
+   {
+    "tag": "#GRGRRJLR9",
+    "name": "prime",
+    "a": 4,
+    "lim": 6,
+    "loot": 21570
+   },
+   {
+    "tag": "#GUPG2L9RL",
+    "name": "Х҉А҉О҉С҉",
+    "a": 6,
+    "lim": 6,
+    "loot": 18095
+   },
+   {
+    "tag": "#GLCVPCCQ2",
+    "name": "Ragnar",
+    "a": 1,
+    "lim": 5,
+    "loot": 4945
+   }
+  ]
+ },
+ {
   "id": "2026-12-04",
   "state": "ended",
   "start": "2026-12-04T07:00:00Z",

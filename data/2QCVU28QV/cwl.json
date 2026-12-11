@@ -781,11 +781,11 @@
    },
    "#8JYVLC929": {
     "round": 7,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2R2Q9JQRL",
-     "stars": 41,
-     "pct": 93.13333333333334
+     "stars": 44,
+     "pct": 99.8
     },
     "b": {
      "tag": "#2LVYQC2QU",
@@ -795,11 +795,11 @@
    },
    "#8JYVLCRGR": {
     "round": 7,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2QLL8RG92",
-     "stars": 37,
-     "pct": 90.2
+     "stars": 39,
+     "pct": 96.8
     },
     "b": {
      "tag": "#PL09C9QQ",
@@ -809,7 +809,7 @@
    },
    "#8JYVLCPYQ": {
     "round": 7,
-    "state": "inWar",
+    "state": "warEnded",
     "a": {
      "tag": "#2PVC8V9R",
      "stars": 43,
@@ -822,7 +822,7 @@
     }
    }
   },
-  "state": "inWar",
+  "state": "ended",
   "clans": [
    {
     "tag": "#2QCVU28QV",
