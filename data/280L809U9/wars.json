@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 3,
+   "pct": 5.0,
+   "attacks": 1
   },
   "them": {
    "tag": "#20LUQRG9Q",
@@ -260,7 +260,19 @@
     "name": "Pavel",
     "th": 12,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#R00VR9R22",
+      "dn": "jihaf raj",
+      "dpos": 20,
+      "dth": 12,
+      "s": 3,
+      "p": 100,
+      "o": 1,
+      "n": 3,
+      "dur": 76
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -268,7 +280,7 @@
     }
    }
   ],
-  "snap": "2026-12-11T12:39:54Z"
+  "snap": "2026-12-11T12:44:54Z"
  },
  {
   "id": "cwl_20261207T163825Z_2LLCUQRGG",

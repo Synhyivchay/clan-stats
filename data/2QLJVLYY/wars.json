@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 14,
-   "pct": 24.45,
-   "attacks": 5
+   "stars": 17,
+   "pct": 29.45,
+   "attacks": 6
   },
   "them": {
    "tag": "#2PVLPY9CY",
@@ -176,7 +176,19 @@
     "name": "sleace",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QGY29R9PL",
+      "dn": "ミ★TS★彡",
+      "dpos": 13,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 6,
+      "n": 3,
+      "dur": 103
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -326,7 +338,7 @@
     }
    }
   ],
-  "snap": "2026-12-11T12:39:54Z"
+  "snap": "2026-12-11T12:44:54Z"
  },
  {
   "id": "cwl_20261207T160641Z_2QCVJ8ULR",
