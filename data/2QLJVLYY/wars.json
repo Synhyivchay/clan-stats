@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 17,
-   "pct": 29.45,
-   "attacks": 6
+   "stars": 20,
+   "pct": 34.45,
+   "attacks": 7
   },
   "them": {
    "tag": "#2PVLPY9CY",
@@ -187,6 +187,17 @@
       "o": 6,
       "n": 3,
       "dur": 103
+     },
+     {
+      "d": "#G89PGJU2G",
+      "dn": "Kiên BG",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 7,
+      "n": 3,
+      "dur": 149
      }
     ],
     "def": {
@@ -338,7 +349,7 @@
     }
    }
   ],
-  "snap": "2026-12-11T12:44:54Z"
+  "snap": "2026-12-11T12:49:54Z"
  },
  {
   "id": "cwl_20261207T160641Z_2QCVJ8ULR",
