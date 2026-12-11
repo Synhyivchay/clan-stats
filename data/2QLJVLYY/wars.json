@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 35,
-   "pct": 59.45,
-   "attacks": 12
+   "stars": 38,
+   "pct": 64.45,
+   "attacks": 13
   },
   "them": {
    "tag": "#2PVLPY9CY",
@@ -139,7 +139,19 @@
     "name": "NumTorum",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8PURG2JG",
+      "dn": "༺࿈ིོ༒BỜM༒࿈ིོ༻",
+      "dpos": 6,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 13,
+      "n": 3,
+      "dur": 97
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -407,7 +419,7 @@
     }
    }
   ],
-  "snap": "2026-12-11T14:44:55Z"
+  "snap": "2026-12-11T14:49:55Z"
  },
  {
   "id": "cwl_20261207T160641Z_2QCVJ8ULR",
