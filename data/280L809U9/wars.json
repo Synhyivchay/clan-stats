@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 3,
-   "pct": 5.0,
-   "attacks": 1
+   "stars": 5,
+   "pct": 9.8,
+   "attacks": 2
   },
   "them": {
    "tag": "#20LUQRG9Q",
@@ -32,7 +32,19 @@
     "name": "Ragnar",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GYJ9LRQQU",
+      "dn": "Sifat",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 96,
+      "o": 2,
+      "n": 2,
+      "dur": 145
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -280,7 +292,7 @@
     }
    }
   ],
-  "snap": "2026-12-11T13:39:54Z"
+  "snap": "2026-12-11T13:49:55Z"
  },
  {
   "id": "cwl_20261207T163825Z_2LLCUQRGG",
