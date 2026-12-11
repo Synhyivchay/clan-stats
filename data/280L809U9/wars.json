@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 8,
-   "pct": 14.8,
-   "attacks": 3
+   "stars": 10,
+   "pct": 19.05,
+   "attacks": 4
   },
   "them": {
    "tag": "#20LUQRG9Q",
@@ -163,7 +163,19 @@
     "name": "ed_sans_123",
     "th": 17,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#99JUJJURC",
+      "dn": "araragi",
+      "dpos": 10,
+      "dth": 17,
+      "s": 2,
+      "p": 85,
+      "o": 4,
+      "n": 2,
+      "dur": 143
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -303,7 +315,7 @@
     }
    }
   ],
-  "snap": "2026-12-11T13:59:54Z"
+  "snap": "2026-12-11T14:04:55Z"
  },
  {
   "id": "cwl_20261207T163825Z_2LLCUQRGG",
