@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 48,
-   "pct": 82.95,
-   "attacks": 18
+   "stars": 51,
+   "pct": 87.95,
+   "attacks": 19
   },
   "them": {
    "tag": "#2PVLPY9CY",
@@ -420,7 +420,19 @@
     "name": "MR.KING",
     "th": 18,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#CUCU9R8U",
+      "dn": "HOANG MINH 1",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 19,
+      "n": 3,
+      "dur": 131
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -475,7 +487,7 @@
     }
    }
   ],
-  "snap": "2026-12-11T16:39:55Z"
+  "snap": "2026-12-11T16:44:55Z"
  },
  {
   "id": "cwl_20261207T160641Z_2QCVJ8ULR",

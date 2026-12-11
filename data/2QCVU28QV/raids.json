@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 92708,
-  "raids": 0,
-  "attacks": 21,
-  "districts": 8,
+  "loot": 106612,
+  "raids": 1,
+  "attacks": 25,
+  "districts": 9,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -33,6 +33,13 @@
     "loot": 22453
    },
    {
+    "tag": "#9U20UCLV2",
+    "name": "LokiPhil",
+    "a": 4,
+    "lim": 6,
+    "loot": 13904
+   },
+   {
     "tag": "#LG8YC2Y92",
     "name": "Kingdingeling",
     "a": 1,
@@ -52,13 +59,6 @@
     "a": 1,
     "lim": 5,
     "loot": 3320
-   },
-   {
-    "tag": "#9U20UCLV2",
-    "name": "LokiPhil",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
