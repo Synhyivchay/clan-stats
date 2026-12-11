@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 249694,
+  "loot": 259827,
   "raids": 2,
-  "attacks": 57,
-  "districts": 22,
+  "attacks": 59,
+  "districts": 23,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -77,9 +77,9 @@
    {
     "tag": "#G298UUQQL",
     "name": "Қыран) •_•",
-    "a": 1,
-    "lim": 5,
-    "loot": 6105
+    "a": 3,
+    "lim": 6,
+    "loot": 16238
    },
    {
     "tag": "#9LQ2YUVUY",
