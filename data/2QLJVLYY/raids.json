@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 250131,
+  "loot": 261406,
   "raids": 3,
-  "attacks": 61,
-  "districts": 19,
+  "attacks": 63,
+  "districts": 20,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -24,6 +24,13 @@
     "a": 6,
     "lim": 6,
     "loot": 32740
+   },
+   {
+    "tag": "#9GV90LCR8",
+    "name": "■◇LEGENDARNIY◇■",
+    "a": 5,
+    "lim": 6,
+    "loot": 31275
    },
    {
     "tag": "#2LCGCPR80",
@@ -66,13 +73,6 @@
     "a": 6,
     "lim": 6,
     "loot": 20112
-   },
-   {
-    "tag": "#9GV90LCR8",
-    "name": "■◇LEGENDARNIY◇■",
-    "a": 3,
-    "lim": 5,
-    "loot": 20000
    },
    {
     "tag": "#QUGLJVJP9",
