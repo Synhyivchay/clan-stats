@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 191274,
+  "loot": 199809,
   "raids": 2,
-  "attacks": 50,
-  "districts": 15,
+  "attacks": 52,
+  "districts": 17,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -19,18 +19,18 @@
     "loot": 32740
    },
    {
+    "tag": "#8GGC8UY08",
+    "name": "Super Men",
+    "a": 5,
+    "lim": 6,
+    "loot": 28606
+   },
+   {
     "tag": "#YRYYYGY90",
     "name": "naik",
     "a": 6,
     "lim": 6,
     "loot": 23799
-   },
-   {
-    "tag": "#8GGC8UY08",
-    "name": "Super Men",
-    "a": 4,
-    "lim": 6,
-    "loot": 22481
    },
    {
     "tag": "#Q89CLY00Y",
@@ -73,6 +73,13 @@
     "a": 4,
     "lim": 6,
     "loot": 11934
+   },
+   {
+    "tag": "#2LCGCPR80",
+    "name": "NumTorum",
+    "a": 1,
+    "lim": 6,
+    "loot": 2410
    }
   ]
  },
