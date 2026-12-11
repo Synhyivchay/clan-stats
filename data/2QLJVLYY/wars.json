@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 5,
+   "pct": 9.45,
+   "attacks": 2
   },
   "them": {
    "tag": "#2PVLPY9CY",
@@ -188,7 +188,19 @@
     "name": "Разрушитель",
     "th": 18,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LLVGJ0J9",
+      "dn": "CHIVAS18",
+      "dpos": 14,
+      "dth": 18,
+      "s": 2,
+      "p": 89,
+      "o": 2,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -224,7 +236,19 @@
     "name": "Адик",
     "th": 18,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GQCV0GUJG",
+      "dn": "Khanhle126",
+      "dpos": 17,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 1,
+      "n": 3,
+      "dur": 137
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -268,7 +292,7 @@
     }
    }
   ],
-  "snap": "2026-12-11T12:19:55Z"
+  "snap": "2026-12-11T12:24:54Z"
  },
  {
   "id": "cwl_20261207T160641Z_2QCVJ8ULR",
