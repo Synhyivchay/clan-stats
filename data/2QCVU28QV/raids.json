@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 84190,
+  "loot": 88860,
   "raids": 0,
-  "attacks": 19,
+  "attacks": 20,
   "districts": 7,
   "offReward": 0,
   "defReward": 0,
@@ -33,18 +33,18 @@
     "loot": 22453
    },
    {
+    "tag": "#LG8YC2Y92",
+    "name": "Kingdingeling",
+    "a": 1,
+    "lim": 5,
+    "loot": 4670
+   },
+   {
     "tag": "#2JCQPL89R",
     "name": "؞۩׀ＰＲ０Ｔ０ＴＹＰＥ׀۩؞",
     "a": 1,
     "lim": 5,
     "loot": 3320
-   },
-   {
-    "tag": "#LG8YC2Y92",
-    "name": "Kingdingeling",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
