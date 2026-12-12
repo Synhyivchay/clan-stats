@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 38,
-   "pct": 70.35,
-   "attacks": 16
+   "stars": 42,
+   "pct": 76.35,
+   "attacks": 18
   },
   "them": {
    "tag": "#20LUQRG9Q",
@@ -162,7 +162,30 @@
     "name": "ㅤㅤㅤㅤ",
     "th": 18,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YRGG0RVLL",
+      "dn": "TAWSIF SHAH ♡︎",
+      "dpos": 7,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 31,
+      "n": 1,
+      "dur": 88
+     },
+     {
+      "d": "#Y9VQCVRJ9",
+      "dn": "Sohan c^c",
+      "dpos": 11,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 32,
+      "n": 3,
+      "dur": 80
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -454,7 +477,7 @@
     }
    }
   ],
-  "snap": "2026-12-12T07:34:16Z"
+  "snap": "2026-12-12T07:39:16Z"
  },
  {
   "id": "cwl_20261207T163825Z_2LLCUQRGG",

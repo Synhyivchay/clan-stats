@@ -22,9 +22,9 @@
    "name": "AE Chịu Cày",
    "badge": "https://api-assets.clashofclans.com/badges/200/S5gVt-HqTZhrwTzIbUCRV-pgXXUZPkJNF-35sF17W0s.png",
    "level": 27,
-   "stars": 41,
-   "pct": 77.8,
-   "attacks": 20
+   "stars": 44,
+   "pct": 82.8,
+   "attacks": 21
   },
   "members": [
    {
@@ -421,9 +421,9 @@
     "pos": 16,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -567,7 +567,7 @@
     }
    }
   ],
-  "snap": "2026-12-12T07:34:16Z"
+  "snap": "2026-12-12T07:39:16Z"
  },
  {
   "id": "cwl_20261207T160641Z_2QCVJ8ULR",
