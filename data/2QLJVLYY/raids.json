@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 385310,
-  "raids": 4,
-  "attacks": 91,
-  "districts": 32,
+  "loot": 437976,
+  "raids": 5,
+  "attacks": 103,
+  "districts": 38,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -40,6 +40,13 @@
     "loot": 29610
    },
    {
+    "tag": "#QG0URUJ0Y",
+    "name": "SAMURAY",
+    "a": 6,
+    "lim": 6,
+    "loot": 28864
+   },
+   {
     "tag": "#2LCGCPR80",
     "name": "NumTorum",
     "a": 6,
@@ -52,6 +59,13 @@
     "a": 6,
     "lim": 6,
     "loot": 24202
+   },
+   {
+    "tag": "#YPR9QR0G8",
+    "name": "hunter",
+    "a": 6,
+    "lim": 6,
+    "loot": 23802
    },
    {
     "tag": "#YRYYYGY90",

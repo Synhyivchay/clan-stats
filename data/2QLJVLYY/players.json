@@ -7,7 +7,7 @@
   ],
   "th": 19,
   "inClan": true,
-  "role": "member",
+  "role": "admin",
   "firstSeen": "2026-10-15T22:46:46Z",
   "events": [
    {
@@ -24,13 +24,13 @@
    }
   ],
   "exp": 251,
-  "trophies": 1041,
+  "trophies": 1167,
   "league": "Legend League II",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/2fQPjjBJCXzHdYY8Eul4DQUBB232Bhiw5KPv6TOLMgQ.png",
-  "donations": 236,
-  "received": 94,
+  "donations": 364,
+  "received": 373,
   "rank": 1,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -148,13 +148,13 @@
    }
   ],
   "exp": 257,
-  "trophies": 543,
+  "trophies": 604,
   "league": "Legend League III",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
-  "donations": 91,
-  "received": 346,
-  "rank": 5,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "donations": 151,
+  "received": 564,
+  "rank": 6,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -250,7 +250,7 @@
   "donations": 562,
   "received": 512,
   "rank": 7,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -311,10 +311,10 @@
   "trophies": 0,
   "league": "Electro League 33",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
-  "donations": 1467,
+  "donations": 1601,
   "received": 1580,
   "rank": 9,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -340,13 +340,13 @@
    }
   ],
   "exp": 265,
-  "trophies": 884,
+  "trophies": 900,
   "league": "Legend League III",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
   "donations": 128,
-  "received": 64,
+  "received": 248,
   "rank": 2,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -435,10 +435,10 @@
   "trophies": 779,
   "league": "Legend League III",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
-  "donations": 158,
+  "donations": 218,
   "received": 380,
   "rank": 3,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -507,10 +507,10 @@
   "trophies": 650,
   "league": "Electro League 33",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
-  "donations": 306,
+  "donations": 386,
   "received": 0,
   "rank": 8,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -593,8 +593,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png",
   "donations": 0,
   "received": 0,
-  "rank": 15,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 16,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -645,8 +645,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png",
   "donations": 318,
   "received": 0,
-  "rank": 14,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 15,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -738,13 +738,13 @@
    }
   ],
   "exp": 210,
-  "trophies": 474,
+  "trophies": 684,
   "league": "Legend League III",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
-  "donations": 0,
+  "donations": 169,
   "received": 0,
-  "rank": 6,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 4,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -826,13 +826,13 @@
    }
   ],
   "exp": 246,
-  "trophies": 635,
+  "trophies": 650,
   "league": "Legend League III",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
-  "donations": 272,
-  "received": 318,
-  "rank": 4,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "donations": 332,
+  "received": 378,
+  "rank": 5,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -913,10 +913,10 @@
   "trophies": 760,
   "league": "Electro League 32",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png",
-  "donations": 914,
-  "received": 1242,
+  "donations": 978,
+  "received": 1366,
   "rank": 10,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -968,8 +968,8 @@
    "MR.KING"
   ],
   "th": 18,
-  "inClan": false,
-  "role": null,
+  "inClan": true,
+  "role": "admin",
   "firstSeen": "2026-10-15T22:46:46Z",
   "events": [
    {
@@ -1003,16 +1003,20 @@
    {
     "t": "leave",
     "at": "2026-12-12T08:04:16Z"
+   },
+   {
+    "t": "join",
+    "at": "2026-12-12T22:01:44Z"
    }
   ],
   "exp": 186,
   "trophies": 635,
   "league": "Electro League 32",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png",
-  "donations": 821,
+  "donations": 5,
   "received": 0,
   "rank": 11,
-  "lastSeen": "2026-12-12T07:59:16Z",
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1045,9 +1049,13 @@
    [
     "2026-12-08T18:17:18Z",
     2681055
+   ],
+   [
+    "2026-12-12T22:01:44Z",
+    2710254
    ]
   ],
-  "capContrib": 2681055
+  "capContrib": 2710254
  },
  "#LJQU0Q0VV": {
   "tag": "#LJQU0Q0VV",
@@ -1069,10 +1077,10 @@
   "trophies": 0,
   "league": "Electro League 32",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png",
-  "donations": 1658,
+  "donations": 1782,
   "received": 447,
-  "rank": 11,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 12,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1235,8 +1243,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png",
   "donations": 4,
   "received": 0,
-  "rank": 19,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 20,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1315,8 +1323,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png",
   "donations": 162,
   "received": 0,
-  "rank": 13,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 14,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1382,13 +1390,13 @@
    }
   ],
   "exp": 245,
-  "trophies": 659,
+  "trophies": 676,
   "league": "Electro League 31",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png",
   "donations": 64,
   "received": 60,
-  "rank": 12,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 13,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1465,10 +1473,10 @@
   "trophies": 164,
   "league": "Dragon League 28",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/YCZ7O_3_c8eCBYvX-92qiWeLc6Md6eNJ5A8O-2vUg7I.png",
-  "donations": 455,
-  "received": 744,
-  "rank": 18,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "donations": 459,
+  "received": 808,
+  "rank": 19,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1523,8 +1531,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png",
   "donations": 34,
   "received": 0,
-  "rank": 20,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 21,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1575,8 +1583,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png",
   "donations": 0,
   "received": 0,
-  "rank": 21,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 22,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1626,13 +1634,13 @@
    }
   ],
   "exp": 208,
-  "trophies": 85,
+  "trophies": 125,
   "league": "Dragon League 30",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png",
   "donations": 53,
   "received": 0,
-  "rank": 17,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 18,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -1887,8 +1895,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png",
   "donations": 0,
   "received": 0,
-  "rank": 24,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 25,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -2231,8 +2239,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/vxV7LI0votsz0_n-8lW-Lag96D5HwKsEgEk_7247zC4.png",
   "donations": 0,
   "received": 0,
-  "rank": 22,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 23,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -2291,8 +2299,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/GeLamlTvRYNnZp5lEW64pyaORN30rCdrxTjU7oJoTN8.png",
   "donations": 0,
   "received": 0,
-  "rank": 28,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 29,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -2595,8 +2603,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/vT-0ssHYx5zJbBbbjB5NHPXnlHk76MDxJmG7iKmghc4.png",
   "donations": 110,
   "received": 212,
-  "rank": 30,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 31,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -2665,10 +2673,10 @@
   "trophies": 123,
   "league": "Valkyrie League 15",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/vT-0ssHYx5zJbBbbjB5NHPXnlHk76MDxJmG7iKmghc4.png",
-  "donations": 304,
+  "donations": 359,
   "received": 691,
-  "rank": 31,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 32,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -2766,9 +2774,9 @@
   "league": "Unranked",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
   "donations": 1104,
-  "received": 642,
-  "rank": 33,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "received": 702,
+  "rank": 34,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -2883,8 +2891,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
   "donations": 51,
   "received": 0,
-  "rank": 34,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 35,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -2973,7 +2981,7 @@
   ],
   "th": 19,
   "inClan": true,
-  "role": "admin",
+  "role": "member",
   "firstSeen": "2026-10-15T22:46:46Z",
   "events": [
    {
@@ -2985,10 +2993,10 @@
   "trophies": 0,
   "league": "Unranked",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
-  "donations": 100,
+  "donations": 0,
   "received": 0,
-  "rank": 36,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 37,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -3021,9 +3029,13 @@
    [
     "2026-12-10T22:31:46Z",
     3562347
+   ],
+   [
+    "2026-12-12T22:01:44Z",
+    3587349
    ]
   ],
-  "capContrib": 3562347
+  "capContrib": 3587349
  },
  "#R8JL0QJUP": {
   "tag": "#R8JL0QJUP",
@@ -3097,10 +3109,10 @@
   "trophies": 0,
   "league": "Unranked",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
-  "donations": 934,
-  "received": 293,
-  "rank": 37,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "donations": 1028,
+  "received": 352,
+  "rank": 38,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -3185,10 +3197,10 @@
   "trophies": 0,
   "league": "Unranked",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
-  "donations": 704,
+  "donations": 824,
   "received": 0,
-  "rank": 38,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 39,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-15T22:46:46Z",
@@ -3483,8 +3495,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/WkqDvnK0CXI-Nc0TNTKG_fSuzRYoLRC54HFOdMCxVTI.png",
   "donations": 91,
   "received": 0,
-  "rank": 25,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 26,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-17T08:52:14Z",
@@ -4294,7 +4306,7 @@
   ],
   "th": 13,
   "inClan": true,
-  "role": "member",
+  "role": "admin",
   "firstSeen": "2026-10-31T03:14:12Z",
   "events": [
    {
@@ -4316,8 +4328,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/vT-0ssHYx5zJbBbbjB5NHPXnlHk76MDxJmG7iKmghc4.png",
   "donations": 0,
   "received": 76,
-  "rank": 29,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 30,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-10-31T03:59:12Z",
@@ -4564,8 +4576,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/vT-0ssHYx5zJbBbbjB5NHPXnlHk76MDxJmG7iKmghc4.png",
   "donations": 46,
   "received": 0,
-  "rank": 32,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 33,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-11-08T20:56:29Z",
@@ -4646,7 +4658,7 @@
   ],
   "th": 16,
   "inClan": true,
-  "role": "admin",
+  "role": "member",
   "firstSeen": "2026-11-11T14:10:11Z",
   "events": [
    {
@@ -4671,13 +4683,13 @@
    }
   ],
   "exp": 186,
-  "trophies": 519,
+  "trophies": 545,
   "league": "P.E.K.K.A League 23",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/0eDMQmsiZ0gs8xzViGfVETnYjwzgELTKwYhH3izevT4.png",
   "donations": 0,
-  "received": 82,
-  "rank": 23,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "received": 0,
+  "rank": 24,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-11-11T14:50:11Z",
@@ -4698,9 +4710,13 @@
    [
     "2026-12-11T16:59:55Z",
     1925737
+   ],
+   [
+    "2026-12-12T22:01:44Z",
+    1954601
    ]
   ],
-  "capContrib": 1925737
+  "capContrib": 1954601
  },
  "#GRRCCRPRQ": {
   "tag": "#GRRCCRPRQ",
@@ -4869,8 +4885,8 @@
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
   "donations": 116,
   "received": 124,
-  "rank": 35,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 36,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-11-16T07:05:05Z",
@@ -5092,14 +5108,14 @@
     "at": "2026-12-10T05:40:33Z"
    }
   ],
-  "exp": 166,
+  "exp": 167,
   "trophies": 608,
   "league": "Golem League 20",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/uizNRh8glQZuAbLdCa-EQSf3oJnge3nqoXHjtQ6O8pw.png",
   "donations": 1,
   "received": 0,
-  "rank": 26,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 27,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-11-18T13:38:43Z",
@@ -5233,13 +5249,13 @@
    }
   ],
   "exp": 136,
-  "trophies": 337,
+  "trophies": 353,
   "league": "Witch League 18",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/GeLamlTvRYNnZp5lEW64pyaORN30rCdrxTjU7oJoTN8.png",
   "donations": 125,
   "received": 1481,
-  "rank": 27,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "rank": 28,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-11-24T15:50:04Z",
@@ -5908,9 +5924,9 @@
   "league": "Dragon League 30",
   "leagueIcon": "https://api-assets.clashofclans.com/leaguetiers/125/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png",
   "donations": 76,
-  "received": 332,
-  "rank": 16,
-  "lastSeen": "2026-12-12T11:19:16Z",
+  "received": 362,
+  "rank": 17,
+  "lastSeen": "2026-12-12T22:01:44Z",
   "capHist": [
    [
     "2026-12-11T16:59:55Z",

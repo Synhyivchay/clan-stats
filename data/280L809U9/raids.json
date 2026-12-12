@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 363029,
-  "raids": 4,
-  "attacks": 85,
-  "districts": 34,
+  "loot": 412453,
+  "raids": 5,
+  "attacks": 99,
+  "districts": 37,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -82,6 +82,13 @@
     "loot": 22290
    },
    {
+    "tag": "#GC0V2V2Y0",
+    "name": "sgrassi",
+    "a": 6,
+    "lim": 6,
+    "loot": 21224
+   },
+   {
     "tag": "#QG29GRYJR",
     "name": "JEKA",
     "a": 6,
@@ -96,11 +103,25 @@
     "loot": 18095
    },
    {
+    "tag": "#2P0JQ09CY",
+    "name": "grootich",
+    "a": 5,
+    "lim": 5,
+    "loot": 18055
+   },
+   {
     "tag": "#2Q8JLJGCJ",
     "name": "Kaktyc",
     "a": 6,
     "lim": 6,
     "loot": 13392
+   },
+   {
+    "tag": "#YJ9UPVQ2G",
+    "name": "over_lord",
+    "a": 5,
+    "lim": 5,
+    "loot": 12190
    },
    {
     "tag": "#9LQ2YUVUY",
@@ -115,13 +136,6 @@
     "a": 1,
     "lim": 5,
     "loot": 4945
-   },
-   {
-    "tag": "#YJ9UPVQ2G",
-    "name": "over_lord",
-    "a": 2,
-    "lim": 5,
-    "loot": 2045
    }
   ]
  },
