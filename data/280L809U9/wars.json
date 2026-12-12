@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 34,
-   "pct": 62.4,
-   "attacks": 14
+   "stars": 36,
+   "pct": 66.7,
+   "attacks": 15
   },
   "them": {
    "tag": "#20LUQRG9Q",
@@ -67,7 +67,19 @@
     "name": "Patrik",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PLU2PQR0P",
+      "dn": "TAWSIF ☄️",
+      "dpos": 3,
+      "dth": 19,
+      "s": 2,
+      "p": 86,
+      "o": 29,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -431,7 +443,7 @@
     }
    }
   ],
-  "snap": "2026-12-12T06:59:16Z"
+  "snap": "2026-12-12T07:09:16Z"
  },
  {
   "id": "cwl_20261207T163825Z_2LLCUQRGG",
