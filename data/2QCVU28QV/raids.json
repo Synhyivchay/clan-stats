@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 366503,
+  "loot": 375425,
   "raids": 3,
-  "attacks": 80,
-  "districts": 31,
+  "attacks": 82,
+  "districts": 32,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -89,6 +89,13 @@
     "loot": 22453
    },
    {
+    "tag": "#CCLJJJ80",
+    "name": "受理freestyle",
+    "a": 5,
+    "lim": 6,
+    "loot": 20898
+   },
+   {
     "tag": "#9090P29L9",
     "name": "Louis™️187",
     "a": 6,
@@ -101,13 +108,6 @@
     "a": 4,
     "lim": 6,
     "loot": 16582
-   },
-   {
-    "tag": "#CCLJJJ80",
-    "name": "受理freestyle",
-    "a": 3,
-    "lim": 6,
-    "loot": 11976
    },
    {
     "tag": "#PYYCP9JY",
