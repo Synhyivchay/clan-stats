@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 55,
-   "pct": 97.75,
-   "attacks": 23
+   "stars": 57,
+   "pct": 98.6,
+   "attacks": 24
   },
   "them": {
    "tag": "#2PVLPY9CY",
@@ -32,7 +32,19 @@
     "name": "Melata",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GG8V2G2UG",
+      "dn": "❤️✨ ᖇ ᑌ ᗷ Ƴ ✨❤️",
+      "dpos": 16,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 41,
+      "n": 2,
+      "dur": 92
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -533,7 +545,7 @@
     }
    }
   ],
-  "snap": "2026-12-12T06:19:16Z"
+  "snap": "2026-12-12T06:24:16Z"
  },
  {
   "id": "cwl_20261207T160641Z_2QCVJ8ULR",
