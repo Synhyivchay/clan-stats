@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 59,
-   "pct": 99.7,
-   "attacks": 26
+   "stars": 60,
+   "pct": 100.0,
+   "attacks": 27
   },
   "them": {
    "tag": "#2PVLPY9CY",
@@ -325,7 +325,19 @@
     "name": "Mi4man",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LLVGJ0J9",
+      "dn": "CHIVAS18",
+      "dpos": 14,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 51,
+      "n": 1,
+      "dur": 153
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -567,7 +579,7 @@
     }
    }
   ],
-  "snap": "2026-12-12T09:19:16Z"
+  "snap": "2026-12-12T09:24:16Z"
  },
  {
   "id": "cwl_20261207T160641Z_2QCVJ8ULR",
