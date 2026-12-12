@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 354527,
+  "loot": 366503,
   "raids": 3,
-  "attacks": 77,
-  "districts": 30,
+  "attacks": 80,
+  "districts": 31,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -101,6 +101,13 @@
     "a": 4,
     "lim": 6,
     "loot": 16582
+   },
+   {
+    "tag": "#CCLJJJ80",
+    "name": "受理freestyle",
+    "a": 3,
+    "lim": 6,
+    "loot": 11976
    },
    {
     "tag": "#PYYCP9JY",
