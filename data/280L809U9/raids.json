@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 305865,
+  "loot": 319365,
   "raids": 4,
-  "attacks": 73,
+  "attacks": 75,
   "districts": 28,
   "offReward": 0,
   "defReward": 0,
@@ -38,6 +38,13 @@
     "a": 6,
     "lim": 6,
     "loot": 27529
+   },
+   {
+    "tag": "#VV02PYVV",
+    "name": "Patrik",
+    "a": 5,
+    "lim": 6,
+    "loot": 27426
    },
    {
     "tag": "#G298UUQQL",
@@ -80,13 +87,6 @@
     "a": 6,
     "lim": 6,
     "loot": 18095
-   },
-   {
-    "tag": "#VV02PYVV",
-    "name": "Patrik",
-    "a": 3,
-    "lim": 6,
-    "loot": 13926
    },
    {
     "tag": "#2Q8JLJGCJ",
