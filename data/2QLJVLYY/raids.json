@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 369768,
+  "loot": 374871,
   "raids": 4,
-  "attacks": 88,
-  "districts": 30,
+  "attacks": 89,
+  "districts": 31,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -119,9 +119,9 @@
    {
     "tag": "#9GYVL8QQJ",
     "name": "PRO 777",
-    "a": 1,
-    "lim": 5,
-    "loot": 5970
+    "a": 2,
+    "lim": 6,
+    "loot": 11073
    }
   ]
  },
