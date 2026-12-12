@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 9,
-   "pct": 12.0,
-   "attacks": 3
+   "stars": 12,
+   "pct": 16.0,
+   "attacks": 4
   },
   "them": {
    "tag": "#80QJVCC0",
@@ -200,7 +200,19 @@
     "name": "Ｍ Λ Ｘ",
     "th": 19,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9Y982UC0",
+      "dn": "Necropolis",
+      "dpos": 14,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 10,
+      "n": 3,
+      "dur": 98
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -363,7 +375,7 @@
     }
    }
   ],
-  "snap": "2026-12-12T22:11:44Z"
+  "snap": "2026-12-12T22:21:44Z"
  },
  {
   "id": "cwl_20261209T064737Z_2LVY82PVR",
