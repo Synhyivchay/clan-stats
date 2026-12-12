@@ -13,18 +13,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 54,
-   "pct": 92.95,
-   "attacks": 20
+   "stars": 55,
+   "pct": 97.75,
+   "attacks": 23
   },
   "them": {
    "tag": "#2PVLPY9CY",
    "name": "AE Chịu Cày",
    "badge": "https://api-assets.clashofclans.com/badges/200/S5gVt-HqTZhrwTzIbUCRV-pgXXUZPkJNF-35sF17W0s.png",
    "level": 27,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 32,
+   "pct": 59.75,
+   "attacks": 16
   },
   "members": [
    {
@@ -34,9 +34,9 @@
     "pos": 1,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 91
     }
    },
    {
@@ -44,11 +44,23 @@
     "name": "малько",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#CCUUJU8L",
+      "dn": "༺༻SINH༇ཛ࿊HEO༺༻",
+      "dpos": 10,
+      "dth": 19,
+      "s": 2,
+      "p": 91,
+      "o": 39,
+      "n": 0,
+      "dur": 180
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 95
     }
    },
    {
@@ -81,9 +93,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -116,9 +128,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -128,9 +140,9 @@
     "pos": 5,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 83
     }
    },
    {
@@ -140,9 +152,9 @@
     "pos": 6,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -175,9 +187,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 65
     }
    },
    {
@@ -187,9 +199,9 @@
     "pos": 8,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -199,9 +211,9 @@
     "pos": 9,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 82
     }
    },
    {
@@ -234,9 +246,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -281,9 +293,9 @@
     "pos": 12,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 83
     }
    },
    {
@@ -351,9 +363,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -455,7 +467,30 @@
     "name": "алексей3",
     "th": 17,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GG8V2G2UG",
+      "dn": "❤️✨ ᖇ ᑌ ᗷ Ƴ ✨❤️",
+      "dpos": 16,
+      "dth": 19,
+      "s": 1,
+      "p": 83,
+      "o": 21,
+      "n": 1,
+      "dur": 132
+     },
+     {
+      "d": "#LLVGJ0J9",
+      "dn": "CHIVAS18",
+      "dpos": 14,
+      "dth": 18,
+      "s": 2,
+      "p": 94,
+      "o": 22,
+      "n": 0,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -492,13 +527,13 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 96
     }
    }
   ],
-  "snap": "2026-12-11T17:34:54Z"
+  "snap": "2026-12-12T05:49:16Z"
  },
  {
   "id": "cwl_20261207T160641Z_2QCVJ8ULR",

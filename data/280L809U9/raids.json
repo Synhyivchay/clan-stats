@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 259827,
-  "raids": 2,
-  "attacks": 59,
-  "districts": 23,
+  "loot": 291939,
+  "raids": 4,
+  "attacks": 70,
+  "districts": 27,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -38,6 +38,13 @@
     "a": 6,
     "lim": 6,
     "loot": 27529
+   },
+   {
+    "tag": "#G298UUQQL",
+    "name": "Қыран) •_•",
+    "a": 5,
+    "lim": 6,
+    "loot": 27399
    },
    {
     "tag": "#GVYYYUG29",
@@ -75,18 +82,18 @@
     "loot": 18095
    },
    {
-    "tag": "#G298UUQQL",
-    "name": "Қыран) •_•",
-    "a": 3,
+    "tag": "#2Q8JLJGCJ",
+    "name": "Kaktyc",
+    "a": 6,
     "lim": 6,
-    "loot": 16238
+    "loot": 13392
    },
    {
     "tag": "#9LQ2YUVUY",
     "name": "рома",
-    "a": 3,
+    "a": 4,
     "lim": 6,
-    "loot": 5498
+    "loot": 11012
    },
    {
     "tag": "#GLCVPCCQ2",
@@ -94,6 +101,13 @@
     "a": 1,
     "lim": 5,
     "loot": 4945
+   },
+   {
+    "tag": "#YJ9UPVQ2G",
+    "name": "over_lord",
+    "a": 2,
+    "lim": 5,
+    "loot": 2045
    }
   ]
  },

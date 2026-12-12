@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 261406,
-  "raids": 3,
-  "attacks": 63,
-  "districts": 20,
+  "loot": 355723,
+  "raids": 4,
+  "attacks": 85,
+  "districts": 30,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -19,6 +19,13 @@
     "loot": 34101
    },
    {
+    "tag": "#9GV90LCR8",
+    "name": "■◇LEGENDARNIY◇■",
+    "a": 6,
+    "lim": 6,
+    "loot": 33955
+   },
+   {
     "tag": "#QL0J0RY8Q",
     "name": "Pudge",
     "a": 6,
@@ -26,11 +33,11 @@
     "loot": 32740
    },
    {
-    "tag": "#9GV90LCR8",
-    "name": "■◇LEGENDARNIY◇■",
-    "a": 5,
+    "tag": "#YRVR292UG",
+    "name": "Адик",
+    "a": 6,
     "lim": 6,
-    "loot": 31275
+    "loot": 29610
    },
    {
     "tag": "#2LCGCPR80",
@@ -40,11 +47,25 @@
     "loot": 27237
    },
    {
+    "tag": "#LPQJQ2RJP",
+    "name": "Denton",
+    "a": 6,
+    "lim": 6,
+    "loot": 24202
+   },
+   {
     "tag": "#YRYYYGY90",
     "name": "naik",
     "a": 6,
     "lim": 6,
     "loot": 23799
+   },
+   {
+    "tag": "#YRQQ80QQ",
+    "name": "nurik",
+    "a": 6,
+    "lim": 6,
+    "loot": 22896
    },
    {
     "tag": "#Q89CLY00Y",
@@ -84,9 +105,16 @@
    {
     "tag": "#YR908CCLC",
     "name": "sridhar",
-    "a": 4,
+    "a": 5,
     "lim": 6,
-    "loot": 11934
+    "loot": 15839
+   },
+   {
+    "tag": "#QUULVGRYQ",
+    "name": "MR.KING",
+    "a": 2,
+    "lim": 6,
+    "loot": 11024
    }
   ]
  },
