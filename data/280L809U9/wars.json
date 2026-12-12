@@ -22,9 +22,9 @@
    "name": "\"FIGHT or FLY\"",
    "badge": "https://api-assets.clashofclans.com/badges/200/3svCFldFKv3tFC6UCwhjxBrvQPQkwqibn5ZnehuRoyw.png",
    "level": 18,
-   "stars": 37,
-   "pct": 66.45,
-   "attacks": 14
+   "stars": 38,
+   "pct": 68.85,
+   "attacks": 15
   },
   "members": [
    {
@@ -424,9 +424,9 @@
     "pos": 18,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 48
     }
    },
    {
@@ -500,7 +500,7 @@
     }
    }
   ],
-  "snap": "2026-12-12T09:14:16Z"
+  "snap": "2026-12-12T09:19:16Z"
  },
  {
   "id": "cwl_20261207T163825Z_2LLCUQRGG",
