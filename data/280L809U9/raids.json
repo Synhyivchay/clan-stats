@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 356910,
+  "loot": 363029,
   "raids": 4,
-  "attacks": 84,
-  "districts": 33,
+  "attacks": 85,
+  "districts": 34,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -17,6 +17,13 @@
     "a": 6,
     "lim": 6,
     "loot": 33589
+   },
+   {
+    "tag": "#GRGRRJLR9",
+    "name": "prime",
+    "a": 6,
+    "lim": 6,
+    "loot": 32379
    },
    {
     "tag": "#LVVCQ82L0",
@@ -66,13 +73,6 @@
     "a": 6,
     "lim": 6,
     "loot": 27033
-   },
-   {
-    "tag": "#GRGRRJLR9",
-    "name": "prime",
-    "a": 5,
-    "lim": 6,
-    "loot": 26260
    },
    {
     "tag": "#GJ8R8L2C8",
