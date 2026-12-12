@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 15,
-   "pct": 20.0,
-   "attacks": 5
+   "stars": 21,
+   "pct": 28.0,
+   "attacks": 7
   },
   "them": {
    "tag": "#80QJVCC0",
    "name": "!! LA KIMERA !!",
    "badge": "https://api-assets.clashofclans.com/badges/200/sRoB9S_zhD7GRB7GLcBZXRQn8NWsO2Vqq9HaIY3uVGc.png",
    "level": 38,
-   "stars": 23,
-   "pct": 31.52,
-   "attacks": 8
+   "stars": 26,
+   "pct": 35.52,
+   "attacks": 9
   },
   "members": [
    {
@@ -80,7 +80,30 @@
     "name": "Bigmac's sohn",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2PU2VGC9C",
+      "dn": "Rapuu",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 14,
+      "n": 3,
+      "dur": 170
+     },
+     {
+      "d": "#L8QVYL9YP",
+      "dn": "Francis75",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 15,
+      "n": 3,
+      "dur": 115
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -333,9 +356,9 @@
     "pos": 23,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -386,7 +409,7 @@
     }
    }
   ],
-  "snap": "2026-12-12T22:31:44Z"
+  "snap": "2026-12-12T22:36:44Z"
  },
  {
   "id": "cwl_20261209T064737Z_2LVY82PVR",
