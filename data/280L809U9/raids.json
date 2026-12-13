@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 412453,
+  "loot": 415891,
   "raids": 5,
-  "attacks": 99,
-  "districts": 37,
+  "attacks": 101,
+  "districts": 39,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -110,6 +110,13 @@
     "loot": 18055
    },
    {
+    "tag": "#9LQ2YUVUY",
+    "name": "рома",
+    "a": 6,
+    "lim": 6,
+    "loot": 14450
+   },
+   {
     "tag": "#2Q8JLJGCJ",
     "name": "Kaktyc",
     "a": 6,
@@ -122,13 +129,6 @@
     "a": 5,
     "lim": 5,
     "loot": 12190
-   },
-   {
-    "tag": "#9LQ2YUVUY",
-    "name": "рома",
-    "a": 4,
-    "lim": 6,
-    "loot": 11012
    },
    {
     "tag": "#GLCVPCCQ2",
