@@ -22,9 +22,9 @@
    "name": "!! LA KIMERA !!",
    "badge": "https://api-assets.clashofclans.com/badges/200/sRoB9S_zhD7GRB7GLcBZXRQn8NWsO2Vqq9HaIY3uVGc.png",
    "level": 38,
-   "stars": 44,
-   "pct": 59.96,
-   "attacks": 17
+   "stars": 46,
+   "pct": 63.28,
+   "attacks": 18
   },
   "members": [
    {
@@ -400,9 +400,9 @@
     "pos": 18,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 83
     }
    },
    {
@@ -582,7 +582,7 @@
     }
    }
   ],
-  "snap": "2026-12-13T09:48:41Z"
+  "snap": "2026-12-13T09:58:41Z"
  },
  {
   "id": "cwl_20261209T064737Z_2LVY82PVR",
