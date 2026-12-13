@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 64,
-   "pct": 86.96,
-   "attacks": 25
+   "stars": 67,
+   "pct": 90.96,
+   "attacks": 26
   },
   "them": {
    "tag": "#80QJVCC0",
@@ -538,6 +538,17 @@
       "o": 50,
       "n": 3,
       "dur": 82
+     },
+     {
+      "d": "#PGUVC0",
+      "dn": "Rubén",
+      "dpos": 18,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 55,
+      "n": 3,
+      "dur": 85
      }
     ],
     "def": {
@@ -617,7 +628,7 @@
     }
    }
   ],
-  "snap": "2026-12-13T12:08:41Z"
+  "snap": "2026-12-13T12:18:41Z"
  },
  {
   "id": "cwl_20261209T064737Z_2LVY82PVR",
