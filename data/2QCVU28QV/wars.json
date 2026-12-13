@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 58,
-   "pct": 79.04,
-   "attacks": 22
+   "stars": 61,
+   "pct": 82.96,
+   "attacks": 24
   },
   "them": {
    "tag": "#80QJVCC0",
    "name": "!! LA KIMERA !!",
    "badge": "https://api-assets.clashofclans.com/badges/200/sRoB9S_zhD7GRB7GLcBZXRQn8NWsO2Vqq9HaIY3uVGc.png",
    "level": 38,
-   "stars": 47,
-   "pct": 63.36,
-   "attacks": 20
+   "stars": 50,
+   "pct": 67.36,
+   "attacks": 21
   },
   "members": [
    {
@@ -233,7 +233,30 @@
     "name": "Evil Kruemel",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#UYU2GGQQ",
+      "dn": "Javiti100",
+      "dpos": 9,
+      "dth": 19,
+      "s": 2,
+      "p": 79,
+      "o": 43,
+      "n": 2,
+      "dur": 141
+     },
+     {
+      "d": "#20R9JU9JJ",
+      "dn": "Adri",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 45,
+      "n": 1,
+      "dur": 127
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -282,9 +305,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -582,7 +605,7 @@
     }
    }
   ],
-  "snap": "2026-12-13T10:58:41Z"
+  "snap": "2026-12-13T11:08:41Z"
  },
  {
   "id": "cwl_20261209T064737Z_2LVY82PVR",
