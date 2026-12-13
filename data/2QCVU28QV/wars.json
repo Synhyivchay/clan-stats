@@ -14,8 +14,8 @@
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
    "stars": 67,
-   "pct": 90.96,
-   "attacks": 26
+   "pct": 91.68,
+   "attacks": 27
   },
   "them": {
    "tag": "#80QJVCC0",
@@ -78,6 +78,17 @@
       "p": 95,
       "o": 30,
       "n": 2,
+      "dur": 180
+     },
+     {
+      "d": "#UYU2GGQQ",
+      "dn": "Javiti100",
+      "dpos": 9,
+      "dth": 19,
+      "s": 2,
+      "p": 97,
+      "o": 59,
+      "n": 0,
       "dur": 180
      }
     ],
@@ -628,7 +639,7 @@
     }
    }
   ],
-  "snap": "2026-12-13T13:33:41Z"
+  "snap": "2026-12-13T13:38:41Z"
  },
  {
   "id": "cwl_20261209T064737Z_2LVY82PVR",
