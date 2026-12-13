@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 26,
-   "pct": 35.48,
-   "attacks": 9
+   "stars": 32,
+   "pct": 43.48,
+   "attacks": 11
   },
   "them": {
    "tag": "#80QJVCC0",
@@ -353,7 +353,30 @@
     "name": "受理freestyle",
     "th": 19,
     "pos": 21,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#JJJC8L20",
+      "dn": "josesire7",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 23,
+      "n": 3,
+      "dur": 152
+     },
+     {
+      "d": "#22RUQ2J0L",
+      "dn": "Jorge",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 24,
+      "n": 3,
+      "dur": 127
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -432,7 +455,7 @@
     }
    }
   ],
-  "snap": "2026-12-13T01:46:44Z"
+  "snap": "2026-12-13T01:56:44Z"
  },
  {
   "id": "cwl_20261209T064737Z_2LVY82PVR",
