@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 615097,
-  "raids": 5,
-  "attacks": 133,
-  "districts": 53,
+  "loot": 670139,
+  "raids": 7,
+  "attacks": 145,
+  "districts": 60,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -82,11 +82,25 @@
     "loot": 29031
    },
    {
+    "tag": "#G2LR2QVLQ",
+    "name": "Terciero36",
+    "a": 6,
+    "lim": 6,
+    "loot": 28105
+   },
+   {
     "tag": "#CCLJJJ80",
     "name": "受理freestyle",
     "a": 6,
     "lim": 6,
     "loot": 27335
+   },
+   {
+    "tag": "#LRV88C0RQ",
+    "name": "Bigmac's sohn",
+    "a": 6,
+    "lim": 6,
+    "loot": 26937
    },
    {
     "tag": "#2GG9VVGQJ",

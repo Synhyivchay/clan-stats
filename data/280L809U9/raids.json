@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 442665,
-  "raids": 5,
-  "attacks": 107,
-  "districts": 41,
+  "loot": 520028,
+  "raids": 7,
+  "attacks": 124,
+  "districts": 47,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -17,6 +17,13 @@
     "a": 6,
     "lim": 6,
     "loot": 33589
+   },
+   {
+    "tag": "#YC9G9Y0YQ",
+    "name": "чёрт",
+    "a": 6,
+    "lim": 6,
+    "loot": 33452
    },
    {
     "tag": "#GRGRRJLR9",
@@ -82,11 +89,25 @@
     "loot": 26774
    },
    {
+    "tag": "#GLCVPCCQ2",
+    "name": "Ragnar",
+    "a": 6,
+    "lim": 6,
+    "loot": 26656
+   },
+   {
     "tag": "#GJ8R8L2C8",
     "name": "Pavel",
     "a": 6,
     "lim": 6,
     "loot": 22290
+   },
+   {
+    "tag": "#LV9VQJ8GP",
+    "name": "Фалирит",
+    "a": 6,
+    "lim": 6,
+    "loot": 22200
    },
    {
     "tag": "#GC0V2V2Y0",
@@ -136,13 +157,6 @@
     "a": 5,
     "lim": 5,
     "loot": 12190
-   },
-   {
-    "tag": "#GLCVPCCQ2",
-    "name": "Ragnar",
-    "a": 1,
-    "lim": 5,
-    "loot": 4945
    }
   ]
  },

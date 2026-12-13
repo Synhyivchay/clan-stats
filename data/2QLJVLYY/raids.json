@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 437976,
+  "loot": 484928,
   "raids": 5,
-  "attacks": 103,
-  "districts": 38,
+  "attacks": 113,
+  "districts": 42,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -26,11 +26,25 @@
     "loot": 33955
    },
    {
+    "tag": "#P0GUJ290P",
+    "name": "алексей3",
+    "a": 6,
+    "lim": 6,
+    "loot": 33677
+   },
+   {
     "tag": "#QL0J0RY8Q",
     "name": "Pudge",
     "a": 6,
     "lim": 6,
     "loot": 32740
+   },
+   {
+    "tag": "#9GYVL8QQJ",
+    "name": "PRO 777",
+    "a": 6,
+    "lim": 6,
+    "loot": 32212
    },
    {
     "tag": "#YRVR292UG",
@@ -89,13 +103,6 @@
     "loot": 21735
    },
    {
-    "tag": "#9GYVL8QQJ",
-    "name": "PRO 777",
-    "a": 4,
-    "lim": 6,
-    "loot": 21512
-   },
-   {
     "tag": "#PUCPRP9YV",
     "name": "малько",
     "a": 6,
@@ -133,9 +140,16 @@
    {
     "tag": "#QUULVGRYQ",
     "name": "MR.KING",
-    "a": 3,
+    "a": 4,
     "lim": 6,
     "loot": 15004
+   },
+   {
+    "tag": "#LYQL2PCL0",
+    "name": "Родион",
+    "a": 1,
+    "lim": 5,
+    "loot": 2575
    }
   ]
  },
