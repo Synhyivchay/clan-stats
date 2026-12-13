@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 61,
-   "pct": 82.96,
-   "attacks": 24
+   "stars": 64,
+   "pct": 86.96,
+   "attacks": 25
   },
   "them": {
    "tag": "#80QJVCC0",
    "name": "!! LA KIMERA !!",
    "badge": "https://api-assets.clashofclans.com/badges/200/sRoB9S_zhD7GRB7GLcBZXRQn8NWsO2Vqq9HaIY3uVGc.png",
    "level": 38,
-   "stars": 54,
-   "pct": 74.68,
-   "attacks": 24
+   "stars": 57,
+   "pct": 78.68,
+   "attacks": 25
   },
   "members": [
    {
@@ -270,9 +270,9 @@
     "pos": 11,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -527,7 +527,19 @@
     "name": "Noah",
     "th": 19,
     "pos": 23,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YPU80LQG",
+      "dn": "Mario",
+      "dpos": 16,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 50,
+      "n": 3,
+      "dur": 82
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -605,7 +617,7 @@
     }
    }
   ],
-  "snap": "2026-12-13T11:28:41Z"
+  "snap": "2026-12-13T11:33:41Z"
  },
  {
   "id": "cwl_20261209T064737Z_2LVY82PVR",
