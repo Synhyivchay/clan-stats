@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 415891,
+  "loot": 417941,
   "raids": 5,
-  "attacks": 101,
+  "attacks": 102,
   "districts": 39,
   "offReward": 0,
   "defReward": 0,
@@ -136,6 +136,13 @@
     "a": 1,
     "lim": 5,
     "loot": 4945
+   },
+   {
+    "tag": "#QQ90VV9L2",
+    "name": "Aviasales",
+    "a": 1,
+    "lim": 5,
+    "loot": 2050
    }
   ]
  },
