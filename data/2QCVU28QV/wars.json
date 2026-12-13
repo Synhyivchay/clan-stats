@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 21,
-   "pct": 28.0,
-   "attacks": 7
+   "stars": 23,
+   "pct": 31.48,
+   "attacks": 8
   },
   "them": {
    "tag": "#80QJVCC0",
@@ -163,7 +163,19 @@
     "name": "Louis™️187",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#CL0JQPQU",
+      "dn": "TETE-AMUNT",
+      "dpos": 6,
+      "dth": 19,
+      "s": 2,
+      "p": 87,
+      "o": 21,
+      "n": 2,
+      "dur": 175
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -409,7 +421,7 @@
     }
    }
   ],
-  "snap": "2026-12-13T01:06:44Z"
+  "snap": "2026-12-13T01:11:44Z"
  },
  {
   "id": "cwl_20261209T064737Z_2LVY82PVR",
