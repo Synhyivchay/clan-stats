@@ -13,18 +13,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 58,
-   "pct": 82.96,
-   "attacks": 24
+   "stars": 60,
+   "pct": 83.6,
+   "attacks": 25
   },
   "them": {
    "tag": "#28YR802YL",
    "name": "DOBRI MOMCI",
    "badge": "https://api-assets.clashofclans.com/badges/200/9hrnTYdXk0DLl85nbdy6UjsBBZS8HU8VH8rC7lUNx9A.png",
    "level": 29,
-   "stars": 63,
-   "pct": 85.88,
-   "attacks": 25
+   "stars": 66,
+   "pct": 89.88,
+   "attacks": 26
   },
   "members": [
    {
@@ -44,7 +44,19 @@
     "name": "малько",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#P82UR9UR9",
+      "dn": "Ivan8",
+      "dpos": 6,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 51,
+      "n": 2,
+      "dur": 178
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -246,9 +258,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -605,7 +617,7 @@
     }
    }
   ],
-  "snap": "2026-12-14T05:52:21Z"
+  "snap": "2026-12-14T05:57:21Z"
  },
  {
   "id": "war_20261210T122557Z_2PVLPY9CY",
