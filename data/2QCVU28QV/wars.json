@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 10,
-   "pct": 13.96,
-   "attacks": 4
+   "stars": 18,
+   "pct": 25.36,
+   "attacks": 7
   },
   "them": {
    "tag": "#2VJ2PGG0",
    "name": "UNFASSBAR",
    "badge": "https://api-assets.clashofclans.com/badges/200/YGgFBJEDUwBvW2yfmeKEY_GRFSykRB6fQEyK_9PrSJs.png",
    "level": 37,
-   "stars": 8,
-   "pct": 10.56,
-   "attacks": 4
+   "stars": 11,
+   "pct": 14.56,
+   "attacks": 5
   },
   "members": [
    {
@@ -237,9 +237,9 @@
     "pos": 16,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -318,7 +318,30 @@
     "name": "受理freestyle",
     "th": 19,
     "pos": 21,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QVG9VJJRG",
+      "dn": "Lakes_T",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 10,
+      "n": 3,
+      "dur": 154
+     },
+     {
+      "d": "#9JYU0R2J",
+      "dn": "Lars",
+      "dpos": 2,
+      "dth": 19,
+      "s": 2,
+      "p": 85,
+      "o": 11,
+      "n": 2,
+      "dur": 153
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -342,7 +365,19 @@
     "name": "Noah",
     "th": 19,
     "pos": 23,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9VGL0QJY",
+      "dn": "Jara",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 12,
+      "n": 3,
+      "dur": 84
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -374,7 +409,7 @@
     }
    }
   ],
-  "snap": "2026-12-14T21:33:51Z"
+  "snap": "2026-12-14T21:38:51Z"
  },
  {
   "id": "war_20261211T213914Z_80QJVCC0",
