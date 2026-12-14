@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 693477,
-  "raids": 8,
-  "attacks": 175,
-  "districts": 62,
+  "loot": 698851,
+  "raids": 9,
+  "attacks": 176,
+  "districts": 63,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -194,6 +194,13 @@
     "loot": 14450
    },
    {
+    "tag": "#LQUJ90PRU",
+    "name": "Champ",
+    "a": 5,
+    "lim": 6,
+    "loot": 13514
+   },
+   {
     "tag": "#2Q8JLJGCJ",
     "name": "Kaktyc",
     "a": 6,
@@ -213,13 +220,6 @@
     "a": 3,
     "lim": 6,
     "loot": 9589
-   },
-   {
-    "tag": "#LQUJ90PRU",
-    "name": "Champ",
-    "a": 4,
-    "lim": 5,
-    "loot": 8140
    },
    {
     "tag": "#LCRPUCU2V",

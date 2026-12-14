@@ -22,9 +22,9 @@
    "name": "DOBRI MOMCI",
    "badge": "https://api-assets.clashofclans.com/badges/200/9hrnTYdXk0DLl85nbdy6UjsBBZS8HU8VH8rC7lUNx9A.png",
    "level": 29,
-   "stars": 60,
-   "pct": 81.88,
-   "attacks": 24
+   "stars": 63,
+   "pct": 85.88,
+   "attacks": 25
   },
   "members": [
    {
@@ -540,9 +540,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -605,7 +605,7 @@
     }
    }
   ],
-  "snap": "2026-12-14T05:37:21Z"
+  "snap": "2026-12-14T05:42:21Z"
  },
  {
   "id": "war_20261210T122557Z_2PVLPY9CY",
