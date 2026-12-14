@@ -13,18 +13,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 36,
-   "pct": 60.0,
-   "attacks": 12
+   "stars": 57,
+   "pct": 96.5,
+   "attacks": 22
   },
   "them": {
    "tag": "#CPVL8ULR",
    "name": "ADITYAPUR BOYS",
    "badge": "https://api-assets.clashofclans.com/badges/200/TTQHkimTh4SgpKkEu1R3VSHoDoquUSqCH5xS5q_aqqo.png",
    "level": 20,
-   "stars": 17,
-   "pct": 29.2,
-   "attacks": 6
+   "stars": 60,
+   "pct": 100.0,
+   "attacks": 28
   },
   "members": [
    {
@@ -32,11 +32,34 @@
     "name": "Patrik",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PCQQR8JYC",
+      "dn": "PO",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 79,
+      "o": 33,
+      "n": 2,
+      "dur": 180
+     },
+     {
+      "d": "#PJULJC2UC",
+      "dn": "ROCK 2",
+      "dpos": 10,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 34,
+      "n": 3,
+      "dur": 149
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -46,9 +69,9 @@
     "pos": 2,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -68,7 +91,19 @@
     "name": "Partizan",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PPRP9LUVP",
+      "dn": "GHOST",
+      "dpos": 4,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 25,
+      "n": 3,
+      "dur": 100
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -129,9 +164,9 @@
     "pos": 7,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -164,9 +199,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -199,9 +234,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -209,11 +244,34 @@
     "name": "grootich",
     "th": 16,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GUL0RYVCU",
+      "dn": "bell Rahul",
+      "dpos": 13,
+      "dth": 17,
+      "s": 2,
+      "p": 80,
+      "o": 19,
+      "n": 2,
+      "dur": 117
+     },
+     {
+      "d": "#QVGR0YRQL",
+      "dn": "DON PABLO",
+      "dpos": 19,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 20,
+      "n": 3,
+      "dur": 63
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -232,12 +290,23 @@
       "o": 3,
       "n": 3,
       "dur": 76
+     },
+     {
+      "d": "#GUL0RYVCU",
+      "dn": "bell Rahul",
+      "dpos": 13,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 22,
+      "n": 1,
+      "dur": 103
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -245,11 +314,23 @@
     "name": "sgrassi",
     "th": 16,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YURL80C8V",
+      "dn": "Demonstar❤️3",
+      "dpos": 12,
+      "dth": 16,
+      "s": 2,
+      "p": 75,
+      "o": 21,
+      "n": 2,
+      "dur": 110
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -259,9 +340,9 @@
     "pos": 13,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -294,9 +375,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -329,9 +410,9 @@
      }
     ],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 84
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -339,11 +420,34 @@
     "name": "тренер боря",
     "th": 15,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QVC9V29JG",
+      "dn": "SHAURYA RANA",
+      "dpos": 18,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 31,
+      "n": 3,
+      "dur": 158
+     },
+     {
+      "d": "#Y9U2L0PR2",
+      "dn": "JÆ",
+      "dpos": 2,
+      "dth": 19,
+      "s": 2,
+      "p": 72,
+      "o": 32,
+      "n": 2,
+      "dur": 127
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -353,9 +457,9 @@
     "pos": 17,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -365,9 +469,9 @@
     "pos": 18,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -398,16 +502,27 @@
       "o": 16,
       "n": 3,
       "dur": 71
+     },
+     {
+      "d": "#YURL80C8V",
+      "dn": "Demonstar❤️3",
+      "dpos": 12,
+      "dth": 16,
+      "s": 2,
+      "p": 79,
+      "o": 26,
+      "n": 0,
+      "dur": 119
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    }
   ],
-  "snap": "2026-12-14T06:12:21Z"
+  "snap": "2026-12-14T17:18:51Z"
  },
  {
   "id": "war_20261210T124017Z_20LUQRG9Q",

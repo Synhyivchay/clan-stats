@@ -1,15 +1,15 @@
 [
  {
   "id": "2026-12-11",
-  "state": "ongoing",
+  "state": "ended",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 716969,
+  "loot": 754870,
   "raids": 9,
-  "attacks": 180,
-  "districts": 64,
-  "offReward": 0,
-  "defReward": 0,
+  "attacks": 190,
+  "districts": 67,
+  "offReward": 193,
+  "defReward": 329,
   "members": [
    {
     "tag": "#G298UUQQL",
@@ -45,6 +45,13 @@
     "a": 6,
     "lim": 6,
     "loot": 31801
+   },
+   {
+    "tag": "#8QUG9QQ8G",
+    "name": "ReTrO",
+    "a": 6,
+    "lim": 6,
+    "loot": 30073
    },
    {
     "tag": "#Y9YQV8CUR",
@@ -94,6 +101,13 @@
     "a": 6,
     "lim": 6,
     "loot": 26656
+   },
+   {
+    "tag": "#QU0QU0Q80",
+    "name": "Dream®",
+    "a": 6,
+    "lim": 6,
+    "loot": 24048
    },
    {
     "tag": "#PCUY9YUYU",
@@ -194,13 +208,6 @@
     "loot": 16699
    },
    {
-    "tag": "#8QUG9QQ8G",
-    "name": "ReTrO",
-    "a": 3,
-    "lim": 6,
-    "loot": 14933
-   },
-   {
     "tag": "#9LQ2YUVUY",
     "name": "рома",
     "a": 6,
@@ -222,11 +229,11 @@
     "loot": 12190
    },
    {
-    "tag": "#QU0QU0Q80",
-    "name": "Dream®",
-    "a": 3,
+    "tag": "#GUPY0JL0C",
+    "name": "салфетка",
+    "a": 4,
     "lim": 6,
-    "loot": 9589
+    "loot": 8302
    },
    {
     "tag": "#LCRPUCU2V",

@@ -1,15 +1,15 @@
 [
  {
   "id": "2026-12-11",
-  "state": "ongoing",
+  "state": "ended",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 770026,
+  "loot": 797311,
   "raids": 10,
-  "attacks": 177,
-  "districts": 68,
-  "offReward": 0,
-  "defReward": 0,
+  "attacks": 183,
+  "districts": 71,
+  "offReward": 209,
+  "defReward": 277,
   "members": [
    {
     "tag": "#8GGC8UY08",
@@ -101,6 +101,13 @@
     "a": 6,
     "lim": 6,
     "loot": 27415
+   },
+   {
+    "tag": "#YR9GYYQC2",
+    "name": "Stars",
+    "a": 6,
+    "lim": 6,
+    "loot": 27285
    },
    {
     "tag": "#2LCGCPR80",

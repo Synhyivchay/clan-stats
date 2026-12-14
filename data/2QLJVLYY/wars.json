@@ -13,18 +13,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 60,
-   "pct": 83.6,
-   "attacks": 25
+   "stars": 75,
+   "pct": 100.0,
+   "attacks": 44
   },
   "them": {
    "tag": "#28YR802YL",
    "name": "DOBRI MOMCI",
    "badge": "https://api-assets.clashofclans.com/badges/200/9hrnTYdXk0DLl85nbdy6UjsBBZS8HU8VH8rC7lUNx9A.png",
    "level": 29,
-   "stars": 66,
-   "pct": 89.88,
-   "attacks": 26
+   "stars": 75,
+   "pct": 100.0,
+   "attacks": 42
   },
   "members": [
    {
@@ -34,7 +34,7 @@
     "pos": 1,
     "attacks": [],
     "def": {
-     "n": 1,
+     "n": 3,
      "s": 3,
      "p": 100
     }
@@ -55,10 +55,21 @@
       "o": 51,
       "n": 2,
       "dur": 178
+     },
+     {
+      "d": "#YQCRJCYVL",
+      "dn": "Freza",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 65,
+      "n": 3,
+      "dur": 156
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 3,
      "p": 100
     }
@@ -128,9 +139,9 @@
      }
     ],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 92
+     "n": 4,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -140,7 +151,7 @@
     "pos": 5,
     "attacks": [],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 3,
      "p": 100
     }
@@ -150,7 +161,30 @@
     "name": "000Sergey000",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PVLGYVG",
+      "dn": "Aaron",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 9,
+      "o": 85,
+      "n": 0,
+      "dur": 11
+     },
+     {
+      "d": "#LULV98QR9",
+      "dn": "Baba Yaga",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 17,
+      "o": 86,
+      "n": 0,
+      "dur": 12
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -162,9 +196,32 @@
     "name": "SHANARA",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PVLGYVG",
+      "dn": "Aaron",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 15,
+      "o": 79,
+      "n": 0,
+      "dur": 19
+     },
+     {
+      "d": "#8UY0LY2P0",
+      "dn": "Stena",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 46,
+      "o": 80,
+      "n": 0,
+      "dur": 36
+     }
+    ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 3,
      "p": 100
     }
@@ -185,6 +242,17 @@
       "o": 45,
       "n": 1,
       "dur": 149
+     },
+     {
+      "d": "#PVLGYVG",
+      "dn": "Aaron",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 92,
+      "o": 81,
+      "n": 0,
+      "dur": 138
      }
     ],
     "def": {
@@ -223,9 +291,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -258,7 +326,7 @@
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 3,
      "p": 100
     }
@@ -338,11 +406,34 @@
     "name": "sleace",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#80CV2899G",
+      "dn": "muki",
+      "dpos": 16,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 77,
+      "n": 1,
+      "dur": 132
+     },
+     {
+      "d": "#2Y2C8VVGG",
+      "dn": "Dino",
+      "dpos": 18,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 78,
+      "n": 1,
+      "dur": 118
+     }
+    ],
     "def": {
-     "n": 3,
-     "s": 2,
-     "p": 93
+     "n": 4,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -432,7 +523,30 @@
     "name": "Relax",
     "th": 18,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PVLGYVG",
+      "dn": "Aaron",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 11,
+      "o": 83,
+      "n": 0,
+      "dur": 18
+     },
+     {
+      "d": "#LULV98QR9",
+      "dn": "Baba Yaga",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 11,
+      "o": 84,
+      "n": 0,
+      "dur": 12
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -444,7 +558,30 @@
     "name": "Адик",
     "th": 18,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2C8P28V9G",
+      "dn": "almir",
+      "dpos": 13,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 68,
+      "n": 1,
+      "dur": 116
+     },
+     {
+      "d": "#9UCLRR2R8",
+      "dn": "almir2906",
+      "dpos": 15,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 69,
+      "n": 1,
+      "dur": 117
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -491,7 +628,30 @@
     "name": "алексей3",
     "th": 17,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9P099LR92",
+      "dn": "ZIZO JUNIOR",
+      "dpos": 23,
+      "dth": 15,
+      "s": 3,
+      "p": 100,
+      "o": 60,
+      "n": 1,
+      "dur": 104
+     },
+     {
+      "d": "#LLGCPJLLJ",
+      "dn": "Ivan8.1",
+      "dpos": 25,
+      "dth": 14,
+      "s": 3,
+      "p": 100,
+      "o": 61,
+      "n": 1,
+      "dur": 75
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -549,10 +709,21 @@
       "o": 11,
       "n": 3,
       "dur": 177
+     },
+     {
+      "d": "#2Y2C8VVGG",
+      "dn": "Dino",
+      "dpos": 18,
+      "dth": 18,
+      "s": 2,
+      "p": 79,
+      "o": 72,
+      "n": 2,
+      "dur": 165
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 3,
      "p": 100
     }
@@ -562,11 +733,34 @@
     "name": "JOVI",
     "th": 15,
     "pos": 23,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9P099LR92",
+      "dn": "ZIZO JUNIOR",
+      "dpos": 23,
+      "dth": 15,
+      "s": 2,
+      "p": 97,
+      "o": 52,
+      "n": 2,
+      "dur": 180
+     },
+     {
+      "d": "#9C80PJ898",
+      "dn": "Kakarot",
+      "dpos": 24,
+      "dth": 15,
+      "s": 3,
+      "p": 100,
+      "o": 53,
+      "n": 2,
+      "dur": 140
+     }
+    ],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 62
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -599,9 +793,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -609,7 +803,30 @@
     "name": "ТЕЛЕПУЗИК",
     "th": 13,
     "pos": 25,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2Y2C8VVGG",
+      "dn": "Dino",
+      "dpos": 18,
+      "dth": 18,
+      "s": 0,
+      "p": 39,
+      "o": 66,
+      "n": 0,
+      "dur": 96
+     },
+     {
+      "d": "#80CV2899G",
+      "dn": "muki",
+      "dpos": 16,
+      "dth": 18,
+      "s": 0,
+      "p": 36,
+      "o": 67,
+      "n": 0,
+      "dur": 93
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -617,7 +834,7 @@
     }
    }
   ],
-  "snap": "2026-12-14T06:12:21Z"
+  "snap": "2026-12-14T17:18:51Z"
  },
  {
   "id": "war_20261210T122557Z_2PVLPY9CY",
