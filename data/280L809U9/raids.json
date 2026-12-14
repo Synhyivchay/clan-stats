@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 687887,
+  "loot": 693477,
   "raids": 8,
-  "attacks": 173,
+  "attacks": 175,
   "districts": 62,
   "offReward": 0,
   "defReward": 0,
@@ -215,18 +215,18 @@
     "loot": 9589
    },
    {
+    "tag": "#LQUJ90PRU",
+    "name": "Champ",
+    "a": 4,
+    "lim": 5,
+    "loot": 8140
+   },
+   {
     "tag": "#LCRPUCU2V",
     "name": "Хранитель",
     "a": 2,
     "lim": 6,
     "loot": 5770
-   },
-   {
-    "tag": "#LQUJ90PRU",
-    "name": "Champ",
-    "a": 2,
-    "lim": 5,
-    "loot": 2550
    }
   ]
  },
