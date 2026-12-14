@@ -15,7 +15,7 @@
    "level": 34,
    "stars": 75,
    "pct": 100.0,
-   "attacks": 44
+   "attacks": 46
   },
   "them": {
    "tag": "#28YR802YL",
@@ -149,7 +149,30 @@
     "name": "000Roma000",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PVLGYVG",
+      "dn": "Aaron",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 10,
+      "o": 87,
+      "n": 0,
+      "dur": 15
+     },
+     {
+      "d": "#LULV98QR9",
+      "dn": "Baba Yaga",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 15,
+      "o": 88,
+      "n": 0,
+      "dur": 14
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -834,7 +857,7 @@
     }
    }
   ],
-  "snap": "2026-12-14T17:18:51Z"
+  "snap": "2026-12-14T17:23:51Z"
  },
  {
   "id": "war_20261210T122557Z_2PVLPY9CY",
