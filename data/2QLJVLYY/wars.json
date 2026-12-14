@@ -13,18 +13,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 56,
-   "pct": 77.04,
-   "attacks": 22
+   "stars": 57,
+   "pct": 79.6,
+   "attacks": 23
   },
   "them": {
    "tag": "#28YR802YL",
    "name": "DOBRI MOMCI",
    "badge": "https://api-assets.clashofclans.com/badges/200/9hrnTYdXk0DLl85nbdy6UjsBBZS8HU8VH8rC7lUNx9A.png",
    "level": 29,
-   "stars": 54,
-   "pct": 72.84,
-   "attacks": 19
+   "stars": 56,
+   "pct": 76.52,
+   "attacks": 20
   },
   "members": [
    {
@@ -116,9 +116,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 92
     }
    },
    {
@@ -561,6 +561,17 @@
       "o": 41,
       "n": 2,
       "dur": 148
+     },
+     {
+      "d": "#9C80PJ898",
+      "dn": "Kakarot",
+      "dpos": 24,
+      "dth": 15,
+      "s": 1,
+      "p": 64,
+      "o": 42,
+      "n": 1,
+      "dur": 137
      }
     ],
     "def": {
@@ -582,7 +593,7 @@
     }
    }
   ],
-  "snap": "2026-12-14T05:02:21Z"
+  "snap": "2026-12-14T05:07:21Z"
  },
  {
   "id": "war_20261210T122557Z_2PVLPY9CY",
