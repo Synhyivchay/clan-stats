@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 57,
-   "pct": 96.5,
-   "attacks": 22
+   "stars": 59,
+   "pct": 98.95,
+   "attacks": 24
   },
   "them": {
    "tag": "#CPVL8ULR",
@@ -150,7 +150,19 @@
     "name": "DimagFM",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y9U2L0PR2",
+      "dn": "JÆ",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 54,
+      "n": 1,
+      "dur": 101
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -162,7 +174,19 @@
     "name": "Boston",
     "th": 18,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YURL80C8V",
+      "dn": "Demonstar❤️3",
+      "dpos": 12,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 53,
+      "n": 1,
+      "dur": 110
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -522,7 +546,7 @@
     }
    }
   ],
-  "snap": "2026-12-14T17:43:51Z"
+  "snap": "2026-12-14T17:53:51Z"
  },
  {
   "id": "war_20261210T124017Z_20LUQRG9Q",
