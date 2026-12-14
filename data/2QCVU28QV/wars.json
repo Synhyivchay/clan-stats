@@ -2,7 +2,7 @@
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
   "type": "war",
-  "state": "preparation",
+  "state": "inWar",
   "prep": "2026-12-13T21:59:19Z",
   "start": "2026-12-14T20:59:19Z",
   "end": "2026-12-15T20:59:19Z",
@@ -22,9 +22,9 @@
    "name": "UNFASSBAR",
    "badge": "https://api-assets.clashofclans.com/badges/200/YGgFBJEDUwBvW2yfmeKEY_GRFSykRB6fQEyK_9PrSJs.png",
    "level": 37,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 2,
+   "pct": 2.56,
+   "attacks": 1
   },
   "members": [
    {
@@ -46,9 +46,9 @@
     "pos": 2,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 64
     }
    },
    {
@@ -328,7 +328,7 @@
     }
    }
   ],
-  "snap": "2026-12-14T20:58:51Z"
+  "snap": "2026-12-14T21:03:51Z"
  },
  {
   "id": "war_20261211T213914Z_80QJVCC0",
