@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 651823,
+  "loot": 665323,
   "raids": 8,
-  "attacks": 162,
-  "districts": 59,
+  "attacks": 166,
+  "districts": 60,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -185,6 +185,13 @@
     "a": 6,
     "lim": 6,
     "loot": 14450
+   },
+   {
+    "tag": "#PCUY9YUYU",
+    "name": "OO REEBOK OO",
+    "a": 4,
+    "lim": 6,
+    "loot": 13500
    },
    {
     "tag": "#2Q8JLJGCJ",
