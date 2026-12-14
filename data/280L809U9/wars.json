@@ -22,9 +22,9 @@
    "name": "ADITYAPUR BOYS",
    "badge": "https://api-assets.clashofclans.com/badges/200/TTQHkimTh4SgpKkEu1R3VSHoDoquUSqCH5xS5q_aqqo.png",
    "level": 20,
-   "stars": 11,
-   "pct": 19.2,
-   "attacks": 4
+   "stars": 17,
+   "pct": 29.2,
+   "attacks": 6
   },
   "members": [
    {
@@ -105,9 +105,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -117,9 +117,9 @@
     "pos": 6,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -349,7 +349,7 @@
     }
    }
   ],
-  "snap": "2026-12-14T02:32:21Z"
+  "snap": "2026-12-14T02:37:21Z"
  },
  {
   "id": "war_20261210T124017Z_20LUQRG9Q",
