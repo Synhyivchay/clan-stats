@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 540153,
-  "raids": 6,
-  "attacks": 125,
-  "districts": 47,
+  "loot": 741654,
+  "raids": 10,
+  "attacks": 169,
+  "districts": 65,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -40,11 +40,32 @@
     "loot": 32740
    },
    {
+    "tag": "#P2GULCL8G",
+    "name": "000Sergey000",
+    "a": 6,
+    "lim": 6,
+    "loot": 32350
+   },
+   {
     "tag": "#9GYVL8QQJ",
     "name": "PRO 777",
     "a": 6,
     "lim": 6,
     "loot": 32212
+   },
+   {
+    "tag": "#YVP0G0V2G",
+    "name": "Relax",
+    "a": 6,
+    "lim": 6,
+    "loot": 31398
+   },
+   {
+    "tag": "#PVCPGJL9R",
+    "name": "000Roma000",
+    "a": 6,
+    "lim": 6,
+    "loot": 30920
    },
    {
     "tag": "#YRVR292UG",
@@ -68,11 +89,32 @@
     "loot": 28864
    },
    {
+    "tag": "#LLUP8P8L0",
+    "name": "sleace",
+    "a": 6,
+    "lim": 6,
+    "loot": 28471
+   },
+   {
+    "tag": "#28Q8J0RYG",
+    "name": "Mi4man",
+    "a": 6,
+    "lim": 6,
+    "loot": 27415
+   },
+   {
     "tag": "#2LCGCPR80",
     "name": "NumTorum",
     "a": 6,
     "lim": 6,
     "loot": 27237
+   },
+   {
+    "tag": "#QUULVGRYQ",
+    "name": "MR.KING",
+    "a": 6,
+    "lim": 6,
+    "loot": 26774
    },
    {
     "tag": "#9P28CV0L0",
@@ -131,6 +173,13 @@
     "loot": 20991
    },
    {
+    "tag": "#9J02VCC8J",
+    "name": "Денис",
+    "a": 6,
+    "lim": 6,
+    "loot": 20682
+   },
+   {
     "tag": "#89RL09YL9",
     "name": "Разрушитель",
     "a": 6,
@@ -145,18 +194,18 @@
     "loot": 19934
    },
    {
+    "tag": "#YCU8JR28U",
+    "name": "SHANARA",
+    "a": 6,
+    "lim": 6,
+    "loot": 18495
+   },
+   {
     "tag": "#QUGLJVJP9",
     "name": "ТЕЛЕПУЗИК",
     "a": 6,
     "lim": 6,
     "loot": 16232
-   },
-   {
-    "tag": "#QUULVGRYQ",
-    "name": "MR.KING",
-    "a": 4,
-    "lim": 6,
-    "loot": 15004
    },
    {
     "tag": "#LYQL2PCL0",

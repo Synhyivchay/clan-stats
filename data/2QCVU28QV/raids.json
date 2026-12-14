@@ -4,13 +4,27 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 681533,
-  "raids": 7,
-  "attacks": 148,
-  "districts": 61,
+  "loot": 839444,
+  "raids": 9,
+  "attacks": 181,
+  "districts": 75,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#YL0QYGP0V",
+    "name": "Bassko",
+    "a": 6,
+    "lim": 6,
+    "loot": 35515
+   },
+   {
+    "tag": "#22L9YGQ2U",
+    "name": "slory",
+    "a": 6,
+    "lim": 6,
+    "loot": 34108
+   },
    {
     "tag": "#QUUCY9VYQ",
     "name": "Marc",
@@ -54,6 +68,20 @@
     "loot": 30700
    },
    {
+    "tag": "#9J0QP2CU8",
+    "name": "xXDamage",
+    "a": 6,
+    "lim": 6,
+    "loot": 30506
+   },
+   {
+    "tag": "#PYYCP9JY",
+    "name": "ExXtrAkkT",
+    "a": 6,
+    "lim": 6,
+    "loot": 30472
+   },
+   {
     "tag": "#YU99PU9GQ",
     "name": "Luka Tate",
     "a": 6,
@@ -80,6 +108,13 @@
     "a": 6,
     "lim": 6,
     "loot": 29031
+   },
+   {
+    "tag": "#Y82GLVV9U",
+    "name": "kevin",
+    "a": 6,
+    "lim": 6,
+    "loot": 28346
    },
    {
     "tag": "#G2LR2QVLQ",
@@ -173,11 +208,11 @@
     "loot": 22295
    },
    {
-    "tag": "#PYYCP9JY",
-    "name": "ExXtrAkkT",
-    "a": 4,
+    "tag": "#PJP0008CV",
+    "name": "AnoNymous",
+    "a": 6,
     "lim": 6,
-    "loot": 22254
+    "loot": 19357
    },
    {
     "tag": "#9090P29L9",
@@ -187,18 +222,11 @@
     "loot": 18512
    },
    {
-    "tag": "#Y82GLVV9U",
-    "name": "kevin",
-    "a": 1,
+    "tag": "#2RJ9YL8Y0",
+    "name": "ThomasCzika",
+    "a": 3,
     "lim": 6,
-    "loot": 4599
-   },
-   {
-    "tag": "#9J0QP2CU8",
-    "name": "xXDamage",
-    "a": 1,
-    "lim": 6,
-    "loot": 3848
+    "loot": 10308
    }
   ]
  },

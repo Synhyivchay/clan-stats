@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 520028,
-  "raids": 7,
-  "attacks": 124,
-  "districts": 47,
+  "loot": 629505,
+  "raids": 8,
+  "attacks": 156,
+  "districts": 57,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -96,11 +96,25 @@
     "loot": 26656
    },
    {
+    "tag": "#L9GQPGPYV",
+    "name": "Johan",
+    "a": 6,
+    "lim": 6,
+    "loot": 22850
+   },
+   {
     "tag": "#GJ8R8L2C8",
     "name": "Pavel",
     "a": 6,
     "lim": 6,
     "loot": 22290
+   },
+   {
+    "tag": "#YUUQCGL2J",
+    "name": "SanixX",
+    "a": 6,
+    "lim": 6,
+    "loot": 22254
    },
    {
     "tag": "#LV9VQJ8GP",
@@ -117,11 +131,25 @@
     "loot": 21224
    },
    {
+    "tag": "#QPG999QV0",
+    "name": "Dipper Painz",
+    "a": 6,
+    "lim": 6,
+    "loot": 21170
+   },
+   {
     "tag": "#QG29GRYJR",
     "name": "JEKA",
     "a": 6,
     "lim": 6,
     "loot": 21140
+   },
+   {
+    "tag": "#G88ULYV9Y",
+    "name": "дмитрий",
+    "a": 6,
+    "lim": 6,
+    "loot": 19785
    },
    {
     "tag": "#GUPG2L9RL",
@@ -136,6 +164,13 @@
     "a": 5,
     "lim": 5,
     "loot": 18055
+   },
+   {
+    "tag": "#GLL20U2Q9",
+    "name": "ㅤㅤㅤㅤ",
+    "a": 6,
+    "lim": 6,
+    "loot": 17648
    },
    {
     "tag": "#9LQ2YUVUY",
@@ -157,6 +192,13 @@
     "a": 5,
     "lim": 5,
     "loot": 12190
+   },
+   {
+    "tag": "#LCRPUCU2V",
+    "name": "Хранитель",
+    "a": 2,
+    "lim": 6,
+    "loot": 5770
    }
   ]
  },

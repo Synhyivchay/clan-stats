@@ -2,7 +2,7 @@
  {
   "id": "war_20261212T200525Z_28YR802YL",
   "type": "war",
-  "state": "preparation",
+  "state": "inWar",
   "prep": "2026-12-12T20:05:25Z",
   "start": "2026-12-13T19:05:25Z",
   "end": "2026-12-14T19:05:25Z",
@@ -13,18 +13,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 48,
+   "pct": 65.92,
+   "attacks": 19
   },
   "them": {
    "tag": "#28YR802YL",
    "name": "DOBRI MOMCI",
    "badge": "https://api-assets.clashofclans.com/badges/200/9hrnTYdXk0DLl85nbdy6UjsBBZS8HU8VH8rC7lUNx9A.png",
    "level": 29,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 49,
+   "pct": 65.76,
+   "attacks": 17
   },
   "members": [
    {
@@ -34,9 +34,9 @@
     "pos": 1,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -46,9 +46,9 @@
     "pos": 2,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -58,9 +58,9 @@
     "pos": 3,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -68,7 +68,30 @@
     "name": "■◇LEGENDARNIY◇■",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PVLGYVG",
+      "dn": "Aaron",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 25,
+      "n": 2,
+      "dur": 154
+     },
+     {
+      "d": "#8UY0LY2P0",
+      "dn": "Stena",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 31,
+      "n": 3,
+      "dur": 124
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -82,9 +105,9 @@
     "pos": 5,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -94,9 +117,9 @@
     "pos": 6,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -106,9 +129,9 @@
     "pos": 7,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -118,9 +141,9 @@
     "pos": 8,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -128,7 +151,30 @@
     "name": "NumTorum",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L2988JUR9",
+      "dn": "jole",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 29,
+      "n": 3,
+      "dur": 104
+     },
+     {
+      "d": "#9RJQ0QRPV",
+      "dn": "TERMINATOR",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 30,
+      "n": 3,
+      "dur": 115
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -140,7 +186,30 @@
     "name": "Super Men",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#CQVYUPR0",
+      "dn": "magla",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 27,
+      "n": 3,
+      "dur": 148
+     },
+     {
+      "d": "#URPV2UC9",
+      "dn": "RR",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 32,
+      "n": 3,
+      "dur": 106
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -152,11 +221,34 @@
     "name": "~LuciFer~",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PPJJPPCRV",
+      "dn": "Đole225",
+      "dpos": 11,
+      "dth": 19,
+      "s": 2,
+      "p": 81,
+      "o": 1,
+      "n": 2,
+      "dur": 91
+     },
+     {
+      "d": "#2C8P28V9G",
+      "dn": "almir",
+      "dpos": 13,
+      "dth": 19,
+      "s": 2,
+      "p": 94,
+      "o": 3,
+      "n": 2,
+      "dur": 133
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -164,7 +256,30 @@
     "name": "Mi4man",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#JYVC0LP8",
+      "dn": "Zeljko Hrvatska",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 33,
+      "n": 3,
+      "dur": 144
+     },
+     {
+      "d": "#PPJJPPCRV",
+      "dn": "Đole225",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 34,
+      "n": 1,
+      "dur": 141
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -188,11 +303,34 @@
     "name": "Разрушитель",
     "th": 18,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YL0P2U20U",
+      "dn": "preljo",
+      "dpos": 14,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 2,
+      "n": 3,
+      "dur": 159
+     },
+     {
+      "d": "#9UCLRR2R8",
+      "dn": "almir2906",
+      "dpos": 15,
+      "dth": 18,
+      "s": 2,
+      "p": 99,
+      "o": 5,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 82
     }
    },
    {
@@ -202,9 +340,9 @@
     "pos": 15,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -212,11 +350,34 @@
     "name": "Артем",
     "th": 18,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#80CV2899G",
+      "dn": "muki",
+      "dpos": 16,
+      "dth": 18,
+      "s": 2,
+      "p": 55,
+      "o": 26,
+      "n": 2,
+      "dur": 87
+     },
+     {
+      "d": "#QYG0JCQVV",
+      "dn": "NIXI",
+      "dpos": 17,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 28,
+      "n": 3,
+      "dur": 163
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -226,9 +387,9 @@
     "pos": 17,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -238,9 +399,9 @@
     "pos": 18,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -248,11 +409,34 @@
     "name": "MR.KING",
     "th": 18,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#R09QJLYGG",
+      "dn": "damon",
+      "dpos": 19,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 15,
+      "n": 3,
+      "dur": 150
+     },
+     {
+      "d": "#PVLGYVG",
+      "dn": "Aaron",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 83,
+      "o": 17,
+      "n": 1,
+      "dur": 161
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -262,9 +446,9 @@
     "pos": 20,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -272,7 +456,30 @@
     "name": "PRO 777",
     "th": 16,
     "pos": 21,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#99GYGCV08",
+      "dn": "cane",
+      "dpos": 21,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 4,
+      "n": 3,
+      "dur": 129
+     },
+     {
+      "d": "#90L29CQPC",
+      "dn": "mali cane",
+      "dpos": 20,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 6,
+      "n": 3,
+      "dur": 109
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -284,7 +491,19 @@
     "name": "SAMURAY",
     "th": 16,
     "pos": 22,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GCVRL8PCU",
+      "dn": "bozinho",
+      "dpos": 22,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 11,
+      "n": 3,
+      "dur": 177
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -298,9 +517,9 @@
     "pos": 23,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 62
     }
    },
    {
@@ -322,13 +541,13 @@
     "pos": 25,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    }
   ],
-  "snap": "2026-12-13T15:13:41Z"
+  "snap": "2026-12-14T01:52:21Z"
  },
  {
   "id": "war_20261210T122557Z_2PVLPY9CY",
