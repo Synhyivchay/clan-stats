@@ -22,9 +22,9 @@
    "name": "UNFASSBAR",
    "badge": "https://api-assets.clashofclans.com/badges/200/YGgFBJEDUwBvW2yfmeKEY_GRFSykRB6fQEyK_9PrSJs.png",
    "level": 37,
-   "stars": 6,
-   "pct": 8.0,
-   "attacks": 3
+   "stars": 8,
+   "pct": 10.56,
+   "attacks": 4
   },
   "members": [
    {
@@ -201,9 +201,9 @@
     "pos": 13,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 64
     }
    },
    {
@@ -374,7 +374,7 @@
     }
    }
   ],
-  "snap": "2026-12-14T21:28:51Z"
+  "snap": "2026-12-14T21:33:51Z"
  },
  {
   "id": "war_20261211T213914Z_80QJVCC0",
