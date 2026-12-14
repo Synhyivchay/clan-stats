@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 4,
+   "pct": 5.96,
+   "attacks": 2
   },
   "them": {
    "tag": "#2VJ2PGG0",
@@ -152,7 +152,30 @@
     "name": "Louis™️187",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8QQ0GRRV",
+      "dn": "Shovelmike",
+      "dpos": 9,
+      "dth": 19,
+      "s": 2,
+      "p": 77,
+      "o": 2,
+      "n": 2,
+      "dur": 171
+     },
+     {
+      "d": "#LR2YCU",
+      "dn": "J.RAMBO",
+      "dpos": 10,
+      "dth": 19,
+      "s": 2,
+      "p": 72,
+      "o": 3,
+      "n": 2,
+      "dur": 150
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -328,7 +351,7 @@
     }
    }
   ],
-  "snap": "2026-12-14T21:03:51Z"
+  "snap": "2026-12-14T21:08:51Z"
  },
  {
   "id": "war_20261211T213914Z_80QJVCC0",
