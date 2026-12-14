@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 629505,
+  "loot": 632830,
   "raids": 8,
-  "attacks": 156,
+  "attacks": 157,
   "districts": 57,
   "offReward": 0,
   "defReward": 0,
@@ -199,6 +199,13 @@
     "a": 2,
     "lim": 6,
     "loot": 5770
+   },
+   {
+    "tag": "#G0GP90YCL",
+    "name": "Boston",
+    "a": 1,
+    "lim": 5,
+    "loot": 3325
    }
   ]
  },
