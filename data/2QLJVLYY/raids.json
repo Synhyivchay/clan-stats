@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-11T07:00:00Z",
   "end": "2026-12-14T07:00:00Z",
-  "loot": 762236,
+  "loot": 764666,
   "raids": 10,
-  "attacks": 175,
+  "attacks": 176,
   "districts": 68,
   "offReward": 0,
   "defReward": 0,
@@ -194,6 +194,13 @@
     "loot": 19934
    },
    {
+    "tag": "#GJY0R0JCJ",
+    "name": "denchik",
+    "a": 6,
+    "lim": 6,
+    "loot": 18532
+   },
+   {
     "tag": "#YCU8JR28U",
     "name": "SHANARA",
     "a": 6,
@@ -206,13 +213,6 @@
     "a": 6,
     "lim": 6,
     "loot": 16232
-   },
-   {
-    "tag": "#GJY0R0JCJ",
-    "name": "denchik",
-    "a": 5,
-    "lim": 6,
-    "loot": 16102
    },
    {
     "tag": "#Q9JRVCUYY",
