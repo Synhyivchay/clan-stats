@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 7,
-   "pct": 9.96,
-   "attacks": 3
+   "stars": 10,
+   "pct": 13.96,
+   "attacks": 4
   },
   "them": {
    "tag": "#2VJ2PGG0",
    "name": "UNFASSBAR",
    "badge": "https://api-assets.clashofclans.com/badges/200/YGgFBJEDUwBvW2yfmeKEY_GRFSykRB6fQEyK_9PrSJs.png",
    "level": 37,
-   "stars": 4,
-   "pct": 5.48,
-   "attacks": 2
+   "stars": 6,
+   "pct": 8.0,
+   "attacks": 3
   },
   "members": [
    {
@@ -106,9 +106,9 @@
     "pos": 7,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 63
     }
    },
    {
@@ -258,6 +258,17 @@
       "o": 5,
       "n": 3,
       "dur": 118
+     },
+     {
+      "d": "#9C80RCC",
+      "dn": "Kowalski",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 6,
+      "n": 3,
+      "dur": 129
      }
     ],
     "def": {
@@ -363,7 +374,7 @@
     }
    }
   ],
-  "snap": "2026-12-14T21:23:51Z"
+  "snap": "2026-12-14T21:28:51Z"
  },
  {
   "id": "war_20261211T213914Z_80QJVCC0",
