@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 48,
-   "pct": 65.92,
-   "attacks": 19
+   "stars": 51,
+   "pct": 69.92,
+   "attacks": 20
   },
   "them": {
    "tag": "#28YR802YL",
@@ -56,7 +56,19 @@
     "name": "naik",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LULV98QR9",
+      "dn": "Baba Yaga",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 37,
+      "n": 3,
+      "dur": 153
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -547,7 +559,7 @@
     }
    }
   ],
-  "snap": "2026-12-14T03:27:21Z"
+  "snap": "2026-12-14T03:37:21Z"
  },
  {
   "id": "war_20261210T122557Z_2PVLPY9CY",
