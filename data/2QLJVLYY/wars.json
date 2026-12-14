@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 54,
-   "pct": 73.92,
-   "attacks": 21
+   "stars": 56,
+   "pct": 77.04,
+   "attacks": 22
   },
   "them": {
    "tag": "#28YR802YL",
@@ -550,7 +550,19 @@
     "name": "sridhar",
     "th": 13,
     "pos": 24,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LLGCPJLLJ",
+      "dn": "Ivan8.1",
+      "dpos": 25,
+      "dth": 14,
+      "s": 2,
+      "p": 78,
+      "o": 41,
+      "n": 2,
+      "dur": 148
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -570,7 +582,7 @@
     }
    }
   ],
-  "snap": "2026-12-14T04:52:21Z"
+  "snap": "2026-12-14T05:02:21Z"
  },
  {
   "id": "war_20261210T122557Z_2PVLPY9CY",
