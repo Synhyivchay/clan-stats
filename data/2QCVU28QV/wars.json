@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 66,
-   "pct": 92.64,
-   "attacks": 27
+   "stars": 68,
+   "pct": 93.08,
+   "attacks": 28
   },
   "them": {
    "tag": "#2VJ2PGG0",
@@ -385,7 +385,19 @@
     "name": "Ｍ Λ Ｘ",
     "th": 19,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QU2QQ8VL",
+      "dn": "Rido",
+      "dpos": 24,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 67,
+      "n": 2,
+      "dur": 110
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -639,7 +651,7 @@
     }
    }
   ],
-  "snap": "2026-12-15T16:02:10Z"
+  "snap": "2026-12-15T16:12:10Z"
  },
  {
   "id": "war_20261211T213914Z_80QJVCC0",
