@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 74,
-   "pct": 99.08,
-   "attacks": 31
+   "stars": 75,
+   "pct": 100.0,
+   "attacks": 33
   },
   "them": {
    "tag": "#2VJ2PGG0",
@@ -572,7 +572,30 @@
     "name": "Leon",
     "th": 19,
     "pos": 22,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8QQ0GRRV",
+      "dn": "Shovelmike",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 71,
+      "n": 1,
+      "dur": 145
+     },
+     {
+      "d": "#GJRQRR22",
+      "dn": "Carl",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 72,
+      "n": 0,
+      "dur": 155
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -685,7 +708,7 @@
     }
    }
   ],
-  "snap": "2026-12-15T17:17:10Z"
+  "snap": "2026-12-15T17:27:10Z"
  },
  {
   "id": "war_20261211T213914Z_80QJVCC0",
