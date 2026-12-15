@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 63,
-   "pct": 90.36,
-   "attacks": 25
+   "stars": 65,
+   "pct": 91.52,
+   "attacks": 26
   },
   "them": {
    "tag": "#2VJ2PGG0",
@@ -91,7 +91,19 @@
     "name": "Marc",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2889UYQRL",
+      "dn": "LADYofTHUNDER",
+      "dpos": 16,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 64,
+      "n": 2,
+      "dur": 128
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -616,7 +628,7 @@
     }
    }
   ],
-  "snap": "2026-12-15T15:12:10Z"
+  "snap": "2026-12-15T15:22:10Z"
  },
  {
   "id": "war_20261211T213914Z_80QJVCC0",
