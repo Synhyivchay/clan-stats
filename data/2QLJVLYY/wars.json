@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 6,
+   "pct": 10.0,
+   "attacks": 2
   },
   "them": {
    "tag": "#2RJGGUQCL",
@@ -44,7 +44,19 @@
     "name": "naik",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9P0CG8J9",
+      "dn": "HULK",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 2,
+      "n": 3,
+      "dur": 111
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -176,7 +188,19 @@
     "name": "Разрушитель",
     "th": 18,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2PVYVCCG9",
+      "dn": "athena",
+      "dpos": 13,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 1,
+      "n": 3,
+      "dur": 176
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -268,7 +292,7 @@
     }
    }
   ],
-  "snap": "2026-12-15T19:17:10Z"
+  "snap": "2026-12-15T19:22:10Z"
  },
  {
   "id": "war_20261212T200525Z_28YR802YL",
