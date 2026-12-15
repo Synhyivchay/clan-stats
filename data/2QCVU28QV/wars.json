@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 22,
-   "pct": 29.96,
-   "attacks": 9
+   "stars": 57,
+   "pct": 82.36,
+   "attacks": 23
   },
   "them": {
    "tag": "#2VJ2PGG0",
    "name": "UNFASSBAR",
    "badge": "https://api-assets.clashofclans.com/badges/200/YGgFBJEDUwBvW2yfmeKEY_GRFSykRB6fQEyK_9PrSJs.png",
    "level": 37,
-   "stars": 24,
-   "pct": 34.76,
-   "attacks": 11
+   "stars": 63,
+   "pct": 86.96,
+   "attacks": 33
   },
   "members": [
    {
@@ -34,9 +34,9 @@
     "pos": 1,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -56,11 +56,34 @@
     "name": "kevin",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#RLG8UR8",
+      "dn": "martin",
+      "dpos": 18,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 49,
+      "n": 3,
+      "dur": 127
+     },
+     {
+      "d": "#2902JYUQ",
+      "dn": "Andy",
+      "dpos": 23,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 50,
+      "n": 3,
+      "dur": 146
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -80,11 +103,34 @@
     "name": "Riesen_Stinker",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LV2UCVYQ",
+      "dn": "Balrok",
+      "dpos": 7,
+      "dth": 19,
+      "s": 2,
+      "p": 99,
+      "o": 25,
+      "n": 2,
+      "dur": 180
+     },
+     {
+      "d": "#90VYPJYG",
+      "dn": "Thor",
+      "dpos": 13,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 47,
+      "n": 3,
+      "dur": 126
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -94,9 +140,9 @@
     "pos": 6,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -106,9 +152,9 @@
     "pos": 7,
     "attacks": [],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 63
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -118,9 +164,9 @@
     "pos": 8,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -128,7 +174,30 @@
     "name": "Bigmac's sohn",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#J0UPR20V",
+      "dn": "begood2",
+      "dpos": 6,
+      "dth": 19,
+      "s": 1,
+      "p": 51,
+      "o": 31,
+      "n": 1,
+      "dur": 55
+     },
+     {
+      "d": "#QGGVGJ8QG",
+      "dn": "Globalnoob",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 32,
+      "n": 3,
+      "dur": 119
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -140,11 +209,34 @@
     "name": "slory",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PPP8VLVL0",
+      "dn": "Mad dog",
+      "dpos": 14,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 29,
+      "n": 3,
+      "dur": 134
+     },
+     {
+      "d": "#RC0Q8LYG",
+      "dn": "andreas",
+      "dpos": 15,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 30,
+      "n": 3,
+      "dur": 121
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 66
     }
    },
    {
@@ -199,7 +291,19 @@
     "name": "Gzuzvonnazareth",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2889UYQRL",
+      "dn": "LADYofTHUNDER",
+      "dpos": 16,
+      "dth": 19,
+      "s": 1,
+      "p": 71,
+      "o": 51,
+      "n": 1,
+      "dur": 131
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -213,9 +317,9 @@
     "pos": 14,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 71
     }
    },
    {
@@ -272,9 +376,9 @@
      }
     ],
     "def": {
-     "n": 1,
-     "s": 1,
-     "p": 81
+     "n": 2,
+     "s": 2,
+     "p": 74
     }
    },
    {
@@ -282,7 +386,30 @@
     "name": "hazhir ro",
     "th": 19,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8GVL88YL",
+      "dn": "--<mike007",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 45,
+      "n": 3,
+      "dur": 112
+     },
+     {
+      "d": "#8P2C0VY9R",
+      "dn": "Tartaros",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 46,
+      "n": 3,
+      "dur": 126
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -296,9 +423,9 @@
     "pos": 19,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 84
     }
    },
    {
@@ -308,9 +435,9 @@
     "pos": 20,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 2,
+     "p": 74
     }
    },
    {
@@ -343,9 +470,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -355,9 +482,9 @@
     "pos": 22,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -390,9 +517,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -400,11 +527,34 @@
     "name": "Bassko",
     "th": 19,
     "pos": 24,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YQ0V0LGP",
+      "dn": "micha.5Z",
+      "dpos": 20,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 27,
+      "n": 3,
+      "dur": 140
+     },
+     {
+      "d": "#PJQJVYV9",
+      "dn": "Predator",
+      "dpos": 17,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 28,
+      "n": 3,
+      "dur": 109
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 4,
+     "s": 2,
+     "p": 80
     }
    },
    {
@@ -423,16 +573,27 @@
       "o": 19,
       "n": 3,
       "dur": 109
+     },
+     {
+      "d": "#QU2QQ8VL",
+      "dn": "Rido",
+      "dpos": 24,
+      "dth": 19,
+      "s": 1,
+      "p": 89,
+      "o": 39,
+      "n": 1,
+      "dur": 131
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    }
   ],
-  "snap": "2026-12-14T22:53:51Z"
+  "snap": "2026-12-15T13:52:10Z"
  },
  {
   "id": "war_20261211T213914Z_80QJVCC0",
