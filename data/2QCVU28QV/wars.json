@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 68,
-   "pct": 93.08,
-   "attacks": 28
+   "stars": 71,
+   "pct": 97.08,
+   "attacks": 29
   },
   "them": {
    "tag": "#2VJ2PGG0",
@@ -396,6 +396,17 @@
       "o": 67,
       "n": 2,
       "dur": 110
+     },
+     {
+      "d": "#9PCPJ98R",
+      "dn": "Mugel 2.0",
+      "dpos": 19,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 68,
+      "n": 3,
+      "dur": 113
      }
     ],
     "def": {
@@ -651,7 +662,7 @@
     }
    }
   ],
-  "snap": "2026-12-15T16:12:10Z"
+  "snap": "2026-12-15T16:17:10Z"
  },
  {
   "id": "war_20261211T213914Z_80QJVCC0",
