@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 34,
-   "pct": 57.5,
-   "attacks": 14
+   "stars": 38,
+   "pct": 65.2,
+   "attacks": 16
   },
   "them": {
    "tag": "#2LY9C9YV0",
@@ -222,7 +222,19 @@
     "name": "prime",
     "th": 18,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#P9YQPL9L8",
+      "dn": "erc",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 39,
+      "n": 3,
+      "dur": 128
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -234,7 +246,19 @@
     "name": "салфетка",
     "th": 17,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#28URQVPL2",
+      "dn": "YoLDaS_2",
+      "dpos": 10,
+      "dth": 17,
+      "s": 1,
+      "p": 54,
+      "o": 40,
+      "n": 1,
+      "dur": 82
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -430,7 +454,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T10:37:28Z"
+  "snap": "2026-12-16T10:42:28Z"
  },
  {
   "id": "war_20261212T200304Z_CPVL8ULR",
