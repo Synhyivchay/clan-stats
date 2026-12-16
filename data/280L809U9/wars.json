@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 49,
-   "pct": 84.05,
-   "attacks": 23
+   "stars": 51,
+   "pct": 86.35,
+   "attacks": 24
   },
   "them": {
    "tag": "#2LY9C9YV0",
@@ -209,7 +209,19 @@
     "name": "Boston",
     "th": 18,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#28URQVPL2",
+      "dn": "YoLDaS_2",
+      "dpos": 10,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 52,
+      "n": 2,
+      "dur": 137
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -534,7 +546,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T18:05:45Z"
+  "snap": "2026-12-16T18:10:45Z"
  },
  {
   "id": "war_20261212T200304Z_CPVL8ULR",
