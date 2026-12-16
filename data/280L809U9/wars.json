@@ -15,7 +15,7 @@
    "level": 25,
    "stars": 54,
    "pct": 91.35,
-   "attacks": 25
+   "attacks": 27
   },
   "them": {
    "tag": "#2LY9C9YV0",
@@ -114,7 +114,30 @@
     "name": "OO REEBOK OO",
     "th": 18,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PC9YL0Y9",
+      "dn": "Akenaton",
+      "dpos": 2,
+      "dth": 19,
+      "s": 2,
+      "p": 70,
+      "o": 54,
+      "n": 0,
+      "dur": 180
+     },
+     {
+      "d": "#P8PC8PQ8G",
+      "dn": "meyz",
+      "dpos": 6,
+      "dth": 18,
+      "s": 1,
+      "p": 23,
+      "o": 55,
+      "n": 0,
+      "dur": 27
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -557,7 +580,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T19:10:45Z"
+  "snap": "2026-12-16T19:20:45Z"
  },
  {
   "id": "war_20261212T200304Z_CPVL8ULR",
