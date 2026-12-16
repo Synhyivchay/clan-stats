@@ -2,7 +2,7 @@
  {
   "id": "war_20261214T202520Z_2LY9C9YV0",
   "type": "war",
-  "state": "inWar",
+  "state": "warEnded",
   "prep": "2026-12-14T20:25:20Z",
   "start": "2026-12-15T19:25:20Z",
   "end": "2026-12-16T19:25:20Z",
@@ -15,7 +15,7 @@
    "level": 25,
    "stars": 54,
    "pct": 91.35,
-   "attacks": 27
+   "attacks": 29
   },
   "them": {
    "tag": "#2LY9C9YV0",
@@ -149,7 +149,30 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PY0LLVYVJ",
+      "dn": "piton",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 23,
+      "o": 56,
+      "n": 0,
+      "dur": 26
+     },
+     {
+      "d": "#P8PC8PQ8G",
+      "dn": "meyz",
+      "dpos": 6,
+      "dth": 18,
+      "s": 1,
+      "p": 23,
+      "o": 57,
+      "n": 0,
+      "dur": 23
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -580,7 +603,9 @@
     }
    }
   ],
-  "snap": "2026-12-16T19:20:45Z"
+  "snap": "2026-12-16T19:25:45Z",
+  "result": "lose",
+  "partial": true
  },
  {
   "id": "war_20261212T200304Z_CPVL8ULR",
