@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 38,
-   "pct": 65.2,
-   "attacks": 16
+   "stars": 41,
+   "pct": 70.2,
+   "attacks": 17
   },
   "them": {
    "tag": "#2LY9C9YV0",
@@ -233,6 +233,17 @@
       "o": 39,
       "n": 3,
       "dur": 128
+     },
+     {
+      "d": "#22RGC9UJR",
+      "dn": "ömer 02",
+      "dpos": 5,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 41,
+      "n": 3,
+      "dur": 135
      }
     ],
     "def": {
@@ -454,7 +465,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T10:42:28Z"
+  "snap": "2026-12-16T10:47:28Z"
  },
  {
   "id": "war_20261212T200304Z_CPVL8ULR",
