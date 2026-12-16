@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 6,
-   "pct": 6.67,
-   "attacks": 2
+   "stars": 9,
+   "pct": 10.0,
+   "attacks": 3
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -272,7 +272,19 @@
     "name": "hazhir ro",
     "th": 19,
     "pos": 21,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2V0LR890C",
+      "dn": "Bachikho",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 3,
+      "n": 3,
+      "dur": 128
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -411,7 +423,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T21:10:45Z"
+  "snap": "2026-12-16T21:20:45Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
