@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 27,
-   "pct": 30.0,
-   "attacks": 9
+   "stars": 30,
+   "pct": 33.33,
+   "attacks": 10
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -353,6 +353,17 @@
       "o": 8,
       "n": 3,
       "dur": 123
+     },
+     {
+      "d": "#PGY80U2CY",
+      "dn": "Cường Nguyễn",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 10,
+      "n": 3,
+      "dur": 117
      }
     ],
     "def": {
@@ -493,7 +504,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T21:55:45Z"
+  "snap": "2026-12-16T22:00:45Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
