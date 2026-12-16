@@ -22,9 +22,9 @@
    "name": "Mala Legio",
    "badge": "https://api-assets.clashofclans.com/badges/200/UW1EvQes6UDaPEynVFvbYzAYDwqm7U6GyK5mdGwi6ok.png",
    "level": 21,
-   "stars": 22,
-   "pct": 39.75,
-   "attacks": 10
+   "stars": 25,
+   "pct": 44.75,
+   "attacks": 11
   },
   "members": [
    {
@@ -268,9 +268,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -533,7 +533,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T10:12:28Z"
+  "snap": "2026-12-16T10:17:28Z"
  },
  {
   "id": "war_20261212T200525Z_28YR802YL",
