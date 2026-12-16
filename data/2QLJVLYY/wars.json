@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 59,
-   "pct": 99.5,
-   "attacks": 31
+   "stars": 60,
+   "pct": 100.0,
+   "attacks": 35
   },
   "them": {
    "tag": "#2RJGGUQCL",
@@ -137,7 +137,19 @@
     "name": "000Roma000",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9P0CG8J9",
+      "dn": "HULK",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 11,
+      "o": 62,
+      "n": 0,
+      "dur": 20
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -149,7 +161,30 @@
     "name": "000Sergey000",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GR0G8U9RY",
+      "dn": "raspatrix",
+      "dpos": 14,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 60,
+      "n": 1,
+      "dur": 121
+     },
+     {
+      "d": "#9P0CG8J9",
+      "dn": "HULK",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 6,
+      "o": 61,
+      "n": 0,
+      "dur": 7
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -359,6 +394,17 @@
       "o": 46,
       "n": 1,
       "dur": 117
+     },
+     {
+      "d": "#2CU800Y0P",
+      "dn": "ALBY 21",
+      "dpos": 17,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 63,
+      "n": 0,
+      "dur": 103
      }
     ],
     "def": {
@@ -625,7 +671,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T17:55:45Z"
+  "snap": "2026-12-16T18:00:45Z"
  },
  {
   "id": "war_20261212T200525Z_28YR802YL",
