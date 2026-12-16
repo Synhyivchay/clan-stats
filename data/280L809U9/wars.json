@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 41,
-   "pct": 70.2,
-   "attacks": 17
+   "stars": 44,
+   "pct": 75.2,
+   "attacks": 18
   },
   "them": {
    "tag": "#2LY9C9YV0",
@@ -139,7 +139,19 @@
     "name": "DimagFM",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#28GY9U8GU",
+      "dn": "SultanMuradXan",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 42,
+      "n": 3,
+      "dur": 135
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -465,7 +477,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T11:22:28Z"
+  "snap": "2026-12-16T11:32:28Z"
  },
  {
   "id": "war_20261212T200304Z_CPVL8ULR",
