@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 30,
-   "pct": 33.33,
-   "attacks": 10
+   "stars": 31,
+   "pct": 36.63,
+   "attacks": 11
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -210,7 +210,19 @@
     "name": "Louis™️187",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#RLQ8GV2L",
+      "dn": "hoan",
+      "dpos": 10,
+      "dth": 19,
+      "s": 1,
+      "p": 99,
+      "o": 11,
+      "n": 1,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -504,7 +516,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T22:30:45Z"
+  "snap": "2026-12-16T22:35:45Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
