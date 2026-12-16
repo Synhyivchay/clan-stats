@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 49,
-   "pct": 91.85,
-   "attacks": 21
+   "stars": 50,
+   "pct": 92.55,
+   "attacks": 22
   },
   "them": {
    "tag": "#2RJGGUQCL",
@@ -32,7 +32,19 @@
     "name": "малько",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#992LL2JG",
+      "dn": "rossano",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 31,
+      "n": 1,
+      "dur": 142
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -510,7 +522,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T08:17:28Z"
+  "snap": "2026-12-16T08:22:28Z"
  },
  {
   "id": "war_20261212T200525Z_28YR802YL",
