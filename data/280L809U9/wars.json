@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 25,
-   "pct": 43.0,
-   "attacks": 10
+   "stars": 28,
+   "pct": 48.0,
+   "attacks": 11
   },
   "them": {
    "tag": "#2LY9C9YV0",
@@ -152,7 +152,19 @@
     "name": "Aviasales",
     "th": 18,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#20J00U9C9",
+      "dn": "ⓑⓞⓑⓞⓛⓘ'ⓜ",
+      "dpos": 12,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 35,
+      "n": 3,
+      "dur": 117
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -384,7 +396,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T08:47:28Z"
+  "snap": "2026-12-16T08:57:28Z"
  },
  {
   "id": "war_20261212T200304Z_CPVL8ULR",
