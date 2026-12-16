@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 6,
+   "pct": 6.67,
+   "attacks": 2
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -332,7 +332,30 @@
     "name": "受理freestyle",
     "th": 19,
     "pos": 26,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#99RRVYLV0",
+      "dn": "La Anh",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 1,
+      "n": 3,
+      "dur": 139
+     },
+     {
+      "d": "#88V980VY8",
+      "dn": "Gia Cát LượngTM",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 2,
+      "n": 3,
+      "dur": 146
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -388,7 +411,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T20:45:45Z"
+  "snap": "2026-12-16T20:55:45Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
