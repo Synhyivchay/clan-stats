@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 18,
-   "pct": 20.0,
-   "attacks": 6
+   "stars": 21,
+   "pct": 23.33,
+   "attacks": 7
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -116,7 +116,19 @@
     "name": "Kingdingeling",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2PVGYRY9J",
+      "dn": "Ngọc Quyền",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 7,
+      "n": 3,
+      "dur": 106
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -458,7 +470,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T21:45:45Z"
+  "snap": "2026-12-16T21:50:45Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
