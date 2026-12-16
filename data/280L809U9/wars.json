@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 44,
-   "pct": 75.2,
-   "attacks": 18
+   "stars": 49,
+   "pct": 84.05,
+   "attacks": 23
   },
   "them": {
    "tag": "#2LY9C9YV0",
@@ -24,7 +24,7 @@
    "level": 25,
    "stars": 60,
    "pct": 100.0,
-   "attacks": 24
+   "attacks": 26
   },
   "members": [
    {
@@ -32,7 +32,30 @@
     "name": "Ragnar",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PC9YL0Y9",
+      "dn": "Akenaton",
+      "dpos": 2,
+      "dth": 19,
+      "s": 2,
+      "p": 70,
+      "o": 45,
+      "n": 1,
+      "dur": 137
+     },
+     {
+      "d": "#PY0LLVYVJ",
+      "dn": "piton",
+      "dpos": 3,
+      "dth": 19,
+      "s": 2,
+      "p": 74,
+      "o": 46,
+      "n": 0,
+      "dur": 98
+     }
+    ],
     "def": {
      "n": 3,
      "s": 3,
@@ -44,7 +67,30 @@
     "name": "Patrik",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PY0LLVYVJ",
+      "dn": "piton",
+      "dpos": 3,
+      "dth": 19,
+      "s": 2,
+      "p": 77,
+      "o": 43,
+      "n": 2,
+      "dur": 178
+     },
+     {
+      "d": "#PC9YL0Y9",
+      "dn": "Akenaton",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 81,
+      "o": 44,
+      "n": 1,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -129,7 +175,7 @@
     "pos": 7,
     "attacks": [],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 3,
      "p": 100
     }
@@ -153,7 +199,7 @@
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 3,
      "p": 100
     }
@@ -339,6 +385,17 @@
       "o": 34,
       "n": 3,
       "dur": 116
+     },
+     {
+      "d": "#89CR0LCR9",
+      "dn": "vikinkler 2",
+      "dpos": 13,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 47,
+      "n": 1,
+      "dur": 142
      }
     ],
     "def": {
@@ -477,7 +534,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T12:32:28Z"
+  "snap": "2026-12-16T17:55:45Z"
  },
  {
   "id": "war_20261212T200304Z_CPVL8ULR",
