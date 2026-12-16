@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 28,
-   "pct": 48.0,
-   "attacks": 11
+   "stars": 29,
+   "pct": 49.0,
+   "attacks": 12
   },
   "them": {
    "tag": "#2LY9C9YV0",
@@ -103,6 +103,17 @@
       "o": 6,
       "n": 2,
       "dur": 107
+     },
+     {
+      "d": "#QVG8GR8GL",
+      "dn": "Vikinkler 3",
+      "dpos": 16,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 36,
+      "n": 1,
+      "dur": 86
      }
     ],
     "def": {
@@ -396,7 +407,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T08:57:28Z"
+  "snap": "2026-12-16T09:07:28Z"
  },
  {
   "id": "war_20261212T200304Z_CPVL8ULR",
