@@ -13,18 +13,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 22,
+   "pct": 38.0,
+   "attacks": 9
   },
   "them": {
    "tag": "#2LY9C9YV0",
    "name": "TÜRK KAMPI",
    "badge": "https://api-assets.clashofclans.com/badges/200/nzNLvzvBFHv5j_9wz7mSqmPt2DzYw1-_kb1t0iAW5sk.png",
    "level": 25,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 60,
+   "pct": 100.0,
+   "attacks": 24
   },
   "members": [
    {
@@ -34,9 +34,9 @@
     "pos": 1,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -46,9 +46,9 @@
     "pos": 2,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -58,9 +58,9 @@
     "pos": 3,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -70,9 +70,9 @@
     "pos": 4,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -82,9 +82,9 @@
     "pos": 5,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -92,11 +92,23 @@
     "name": "Partizan",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#P8PC8PQ8G",
+      "dn": "meyz",
+      "dpos": 6,
+      "dth": 18,
+      "s": 2,
+      "p": 80,
+      "o": 6,
+      "n": 2,
+      "dur": 107
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -106,9 +118,9 @@
     "pos": 7,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -118,9 +130,9 @@
     "pos": 8,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -130,9 +142,9 @@
     "pos": 9,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -142,9 +154,9 @@
     "pos": 10,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -152,11 +164,34 @@
     "name": "ed_sans_123",
     "th": 17,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LYVPU2PR9",
+      "dn": "yoldas",
+      "dpos": 11,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 19,
+      "n": 3,
+      "dur": 150
+     },
+     {
+      "d": "#V2LPGQCJ",
+      "dn": "Vikinkler",
+      "dpos": 9,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 22,
+      "n": 3,
+      "dur": 101
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -166,9 +201,9 @@
     "pos": 12,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -178,9 +213,9 @@
     "pos": 13,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -190,9 +225,9 @@
     "pos": 14,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -202,9 +237,9 @@
     "pos": 15,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -214,9 +249,9 @@
     "pos": 16,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -226,9 +261,9 @@
     "pos": 17,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -236,11 +271,34 @@
     "name": "JEKA",
     "th": 16,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#R0YCR9QYV",
+      "dn": "ÖmerMusab",
+      "dpos": 17,
+      "dth": 14,
+      "s": 3,
+      "p": 100,
+      "o": 28,
+      "n": 3,
+      "dur": 93
+     },
+     {
+      "d": "#GJ02P2Q8L",
+      "dn": "ASENA",
+      "dpos": 18,
+      "dth": 13,
+      "s": 3,
+      "p": 100,
+      "o": 29,
+      "n": 3,
+      "dur": 61
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -248,11 +306,34 @@
     "name": "тренер боря",
     "th": 15,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#R08YUYY2G",
+      "dn": "Trabzonspor",
+      "dpos": 19,
+      "dth": 13,
+      "s": 3,
+      "p": 100,
+      "o": 30,
+      "n": 3,
+      "dur": 121
+     },
+     {
+      "d": "#QVG8GR8GL",
+      "dn": "Vikinkler 3",
+      "dpos": 16,
+      "dth": 16,
+      "s": 2,
+      "p": 80,
+      "o": 33,
+      "n": 2,
+      "dur": 121
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -260,15 +341,38 @@
     "name": "XAOC",
     "th": 17,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#RP9LQYYL2",
+      "dn": "Akbaba42",
+      "dpos": 20,
+      "dth": 6,
+      "s": 3,
+      "p": 100,
+      "o": 31,
+      "n": 3,
+      "dur": 40
+     },
+     {
+      "d": "#P8PC8PQ8G",
+      "dn": "meyz",
+      "dpos": 6,
+      "dth": 18,
+      "s": 1,
+      "p": 68,
+      "o": 32,
+      "n": 0,
+      "dur": 109
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    }
   ],
-  "snap": "2026-12-15T19:27:10Z"
+  "snap": "2026-12-16T06:57:28Z"
  },
  {
   "id": "war_20261212T200304Z_CPVL8ULR",
