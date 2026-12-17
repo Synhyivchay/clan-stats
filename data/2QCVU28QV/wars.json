@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 84,
-   "pct": 95.63,
-   "attacks": 32
+   "stars": 87,
+   "pct": 98.97,
+   "attacks": 33
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -442,7 +442,19 @@
     "name": "Gzuzvonnazareth",
     "th": 19,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PLV0V0Y8C",
+      "dn": "the_poussecafe",
+      "dpos": 24,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 83,
+      "n": 3,
+      "dur": 168
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -756,7 +768,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T18:00:30Z"
+  "snap": "2026-12-17T18:05:30Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
