@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 62,
-   "pct": 71.6,
-   "attacks": 23
+   "stars": 71,
+   "pct": 81.6,
+   "attacks": 26
   },
   "them": {
    "tag": "#U0CUGJR",
    "name": "HA NOI",
    "badge": "https://api-assets.clashofclans.com/badges/200/jY9KWgAe1sOoGKc0sWwDPoebAI05lFhaioduRQ2l8Fg.png",
    "level": 38,
-   "stars": 75,
-   "pct": 91.57,
-   "attacks": 37
+   "stars": 76,
+   "pct": 93.53,
+   "attacks": 41
   },
   "members": [
    {
@@ -56,7 +56,30 @@
     "name": "Riesen_Stinker",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#988G8UGY",
+      "dn": "polite",
+      "dpos": 20,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 63,
+      "n": 3,
+      "dur": 121
+     },
+     {
+      "d": "#CCJVGPVY",
+      "dn": "CV Nhật",
+      "dpos": 27,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 64,
+      "n": 3,
+      "dur": 140
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -89,6 +112,17 @@
       "s": 3,
       "p": 100,
       "o": 56,
+      "n": 3,
+      "dur": 130
+     },
+     {
+      "d": "#8VUGYV2L8",
+      "dn": "Tai lo86",
+      "dpos": 21,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 62,
       "n": 3,
       "dur": 130
      }
@@ -506,9 +540,9 @@
     "pos": 24,
     "attacks": [],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 71
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -518,9 +552,9 @@
     "pos": 25,
     "attacks": [],
     "def": {
-     "n": 2,
+     "n": 3,
      "s": 2,
-     "p": 70
+     "p": 78
     }
    },
    {
@@ -577,9 +611,9 @@
     "pos": 28,
     "attacks": [],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 2,
-     "p": 80
+     "p": 87
     }
    },
    {
@@ -612,9 +646,9 @@
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 2,
-     "p": 63
+     "p": 78
     }
    },
    {
@@ -653,7 +687,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T11:20:21Z"
+  "snap": "2026-12-17T12:55:30Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
