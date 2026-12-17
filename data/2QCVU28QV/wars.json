@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 55,
-   "pct": 65.37,
-   "attacks": 20
+   "stars": 57,
+   "pct": 65.4,
+   "attacks": 21
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -280,7 +280,19 @@
     "name": "Evil Kruemel",
     "th": 19,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#RLQ8GV2L",
+      "dn": "hoan",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 52,
+      "n": 2,
+      "dur": 105
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -618,7 +630,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T09:00:21Z"
+  "snap": "2026-12-17T09:10:21Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
