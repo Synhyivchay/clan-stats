@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 39,
-   "pct": 45.9,
-   "attacks": 14
+   "stars": 42,
+   "pct": 49.23,
+   "attacks": 15
   },
   "them": {
    "tag": "#U0CUGJR",
    "name": "HA NOI",
    "badge": "https://api-assets.clashofclans.com/badges/200/jY9KWgAe1sOoGKc0sWwDPoebAI05lFhaioduRQ2l8Fg.png",
    "level": 38,
-   "stars": 9,
-   "pct": 13.23,
-   "attacks": 5
+   "stars": 12,
+   "pct": 16.57,
+   "attacks": 6
   },
   "members": [
    {
@@ -198,7 +198,19 @@
     "name": "slory",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QV9LP2CL",
+      "dn": "cupin",
+      "dpos": 13,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 21,
+      "n": 3,
+      "dur": 122
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -473,9 +485,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -550,7 +562,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T01:34:42Z"
+  "snap": "2026-12-17T01:39:42Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
