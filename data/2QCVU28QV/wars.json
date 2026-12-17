@@ -2,7 +2,7 @@
  {
   "id": "war_20261215T214350Z_U0CUGJR",
   "type": "war",
-  "state": "inWar",
+  "state": "warEnded",
   "prep": "2026-12-15T21:43:50Z",
   "start": "2026-12-16T20:43:50Z",
   "end": "2026-12-17T20:43:50Z",
@@ -1009,7 +1009,9 @@
     }
    }
   ],
-  "snap": "2026-12-17T20:40:42Z"
+  "snap": "2026-12-17T20:45:42Z",
+  "partial": true,
+  "result": "win"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
