@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 82,
-   "pct": 94.83,
-   "attacks": 30
+   "stars": 84,
+   "pct": 95.63,
+   "attacks": 32
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -114,7 +114,30 @@
     "name": "アイドル",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L2GG8PPGU",
+      "dn": "Bư Bư",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 81,
+      "n": 1,
+      "dur": 155
+     },
+     {
+      "d": "#V09PPUC8",
+      "dn": "be mun",
+      "dpos": 19,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 82,
+      "n": 1,
+      "dur": 112
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -733,7 +756,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T17:55:30Z"
+  "snap": "2026-12-17T18:00:30Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
