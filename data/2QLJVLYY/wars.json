@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 3,
-   "pct": 5.0,
-   "attacks": 1
+   "stars": 6,
+   "pct": 10.0,
+   "attacks": 2
   },
   "them": {
    "tag": "#2G9R8R9CL",
@@ -67,6 +67,17 @@
       "o": 7,
       "n": 3,
       "dur": 144
+     },
+     {
+      "d": "#9VP0J0CQ",
+      "dn": "king ricky",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 8,
+      "n": 3,
+      "dur": 136
      }
     ],
     "def": {
@@ -280,7 +291,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T21:05:42Z"
+  "snap": "2026-12-17T21:10:42Z"
  },
  {
   "id": "war_20261214T200620Z_2RJGGUQCL",
