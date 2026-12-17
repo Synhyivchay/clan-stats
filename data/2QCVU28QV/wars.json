@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 42,
-   "pct": 49.23,
-   "attacks": 15
+   "stars": 45,
+   "pct": 52.57,
+   "attacks": 16
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -209,6 +209,17 @@
       "o": 21,
       "n": 3,
       "dur": 122
+     },
+     {
+      "d": "#9LG299QC0",
+      "dn": "Huỳnh Đức",
+      "dpos": 14,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 22,
+      "n": 3,
+      "dur": 117
      }
     ],
     "def": {
@@ -562,7 +573,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T01:39:42Z"
+  "snap": "2026-12-17T01:44:42Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
