@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 88,
-   "pct": 99.17,
-   "attacks": 38
+   "stars": 89,
+   "pct": 99.27,
+   "attacks": 39
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -735,7 +735,19 @@
     "name": "Leon",
     "th": 19,
     "pos": 27,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#20G09PR20",
+      "dn": "*hoangdepzai*",
+      "dpos": 26,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 91,
+      "n": 1,
+      "dur": 104
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -825,7 +837,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T18:30:30Z"
+  "snap": "2026-12-17T18:35:42Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
