@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 47,
-   "pct": 55.7,
-   "attacks": 17
+   "stars": 50,
+   "pct": 59.03,
+   "attacks": 18
   },
   "them": {
    "tag": "#U0CUGJR",
    "name": "HA NOI",
    "badge": "https://api-assets.clashofclans.com/badges/200/jY9KWgAe1sOoGKc0sWwDPoebAI05lFhaioduRQ2l8Fg.png",
    "level": 38,
-   "stars": 12,
-   "pct": 16.57,
-   "attacks": 6
+   "stars": 14,
+   "pct": 19.43,
+   "attacks": 7
   },
   "members": [
    {
@@ -153,9 +153,9 @@
     "pos": 9,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 86
     }
    },
    {
@@ -541,6 +541,17 @@
       "o": 23,
       "n": 2,
       "dur": 140
+     },
+     {
+      "d": "#PPP0GPUJ8",
+      "dn": "\" Không Tặc \"",
+      "dpos": 28,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 24,
+      "n": 3,
+      "dur": 83
      }
     ],
     "def": {
@@ -585,7 +596,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T01:54:42Z"
+  "snap": "2026-12-17T01:59:42Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
