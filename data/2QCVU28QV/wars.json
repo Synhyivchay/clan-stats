@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 34,
-   "pct": 39.97,
-   "attacks": 12
+   "stars": 39,
+   "pct": 45.9,
+   "attacks": 14
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -353,6 +353,17 @@
       "o": 3,
       "n": 3,
       "dur": 128
+     },
+     {
+      "d": "#YJV8VRYP",
+      "dn": "Tâm Thánh Thiện",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 13,
+      "n": 3,
+      "dur": 114
      }
     ],
     "def": {
@@ -519,6 +530,17 @@
       "o": 6,
       "n": 3,
       "dur": 135
+     },
+     {
+      "d": "#L2Q292LUJ",
+      "dn": "TrúcLam",
+      "dpos": 29,
+      "dth": 19,
+      "s": 2,
+      "p": 78,
+      "o": 14,
+      "n": 2,
+      "dur": 134
      }
     ],
     "def": {
@@ -528,7 +550,7 @@
     }
    }
   ],
-  "snap": "2026-12-16T23:30:45Z"
+  "snap": "2026-12-16T23:59:42Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
