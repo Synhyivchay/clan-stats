@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 87,
    "pct": 99.07,
-   "attacks": 36
+   "attacks": 37
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -289,7 +289,19 @@
     "name": "@Michi@",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#20G09PR20",
+      "dn": "*hoangdepzai*",
+      "dpos": 26,
+      "dth": 19,
+      "s": 2,
+      "p": 78,
+      "o": 88,
+      "n": 0,
+      "dur": 102
+     }
+    ],
     "def": {
      "n": 3,
      "s": 3,
@@ -802,7 +814,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T18:10:30Z"
+  "snap": "2026-12-17T18:20:30Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
