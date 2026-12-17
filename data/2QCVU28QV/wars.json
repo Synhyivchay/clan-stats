@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 87,
-   "pct": 99.07,
-   "attacks": 37
+   "stars": 88,
+   "pct": 99.17,
+   "attacks": 38
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -300,6 +300,17 @@
       "o": 88,
       "n": 0,
       "dur": 102
+     },
+     {
+      "d": "#YYUCPULC2",
+      "dn": "Chủ Tịch",
+      "dpos": 23,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 90,
+      "n": 1,
+      "dur": 106
      }
     ],
     "def": {
@@ -814,7 +825,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T18:25:30Z"
+  "snap": "2026-12-17T18:30:30Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
