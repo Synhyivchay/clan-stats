@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 89,
-   "pct": 99.27,
-   "attacks": 39
+   "stars": 90,
+   "pct": 100.0,
+   "attacks": 40
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -746,6 +746,17 @@
       "o": 91,
       "n": 1,
       "dur": 104
+     },
+     {
+      "d": "#L2Q292LUJ",
+      "dn": "TrúcLam",
+      "dpos": 29,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 92,
+      "n": 1,
+      "dur": 130
      }
     ],
     "def": {
@@ -837,7 +848,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T18:35:42Z"
+  "snap": "2026-12-17T18:40:42Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
