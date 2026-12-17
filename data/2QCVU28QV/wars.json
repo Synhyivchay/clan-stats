@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 45,
-   "pct": 52.57,
-   "attacks": 16
+   "stars": 47,
+   "pct": 55.7,
+   "attacks": 17
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -530,7 +530,19 @@
     "name": "Bassko",
     "th": 19,
     "pos": 29,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#20G09PR20",
+      "dn": "*hoangdepzai*",
+      "dpos": 26,
+      "dth": 19,
+      "s": 2,
+      "p": 94,
+      "o": 23,
+      "n": 2,
+      "dur": 140
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -573,7 +585,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T01:44:42Z"
+  "snap": "2026-12-17T01:54:42Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
