@@ -22,9 +22,9 @@
    "name": "HA NOI",
    "badge": "https://api-assets.clashofclans.com/badges/200/jY9KWgAe1sOoGKc0sWwDPoebAI05lFhaioduRQ2l8Fg.png",
    "level": 38,
-   "stars": 52,
-   "pct": 64.93,
-   "attacks": 23
+   "stars": 55,
+   "pct": 68.27,
+   "attacks": 24
   },
   "members": [
    {
@@ -46,9 +46,9 @@
     "pos": 2,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -596,7 +596,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T06:15:21Z"
+  "snap": "2026-12-17T06:20:21Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
