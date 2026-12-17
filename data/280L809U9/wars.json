@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 9,
-   "pct": 15.0,
-   "attacks": 3
+   "stars": 12,
+   "pct": 20.0,
+   "attacks": 4
   },
   "them": {
    "tag": "#2Y992CRG2",
@@ -104,7 +104,19 @@
     "name": "Partizan",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LJ9C88JV2",
+      "dn": "Apuci",
+      "dpos": 7,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 6,
+      "n": 3,
+      "dur": 111
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -303,7 +315,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T21:30:42Z"
+  "snap": "2026-12-17T21:40:42Z"
  },
  {
   "id": "war_20261214T202520Z_2LY9C9YV0",
