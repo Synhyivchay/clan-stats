@@ -14,17 +14,17 @@
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
    "stars": 87,
-   "pct": 98.97,
-   "attacks": 33
+   "pct": 99.07,
+   "attacks": 36
   },
   "them": {
    "tag": "#U0CUGJR",
    "name": "HA NOI",
    "badge": "https://api-assets.clashofclans.com/badges/200/jY9KWgAe1sOoGKc0sWwDPoebAI05lFhaioduRQ2l8Fg.png",
    "level": 38,
-   "stars": 79,
-   "pct": 93.7,
-   "attacks": 50
+   "stars": 80,
+   "pct": 94.9,
+   "attacks": 51
   },
   "members": [
    {
@@ -67,7 +67,30 @@
     "name": "Rudi",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#20G09PR20",
+      "dn": "*hoangdepzai*",
+      "dpos": 26,
+      "dth": 19,
+      "s": 2,
+      "p": 83,
+      "o": 84,
+      "n": 0,
+      "dur": 160
+     },
+     {
+      "d": "#YYUCPULC2",
+      "dn": "Chủ Tịch",
+      "dpos": 23,
+      "dth": 19,
+      "s": 2,
+      "p": 76,
+      "o": 85,
+      "n": 0,
+      "dur": 94
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -174,9 +197,9 @@
      }
     ],
     "def": {
-     "n": 3,
-     "s": 2,
-     "p": 64
+     "n": 4,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -453,6 +476,17 @@
       "o": 83,
       "n": 3,
       "dur": 168
+     },
+     {
+      "d": "#20G09PR20",
+      "dn": "*hoangdepzai*",
+      "dpos": 26,
+      "dth": 19,
+      "s": 2,
+      "p": 97,
+      "o": 87,
+      "n": 0,
+      "dur": 180
      }
     ],
     "def": {
@@ -768,7 +802,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T18:05:30Z"
+  "snap": "2026-12-17T18:10:30Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
