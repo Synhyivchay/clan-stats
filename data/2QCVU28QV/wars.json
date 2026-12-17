@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 57,
-   "pct": 65.4,
-   "attacks": 21
+   "stars": 59,
+   "pct": 68.27,
+   "attacks": 22
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -291,6 +291,17 @@
       "o": 52,
       "n": 2,
       "dur": 105
+     },
+     {
+      "d": "#L2GG8PPGU",
+      "dn": "Bư Bư",
+      "dpos": 11,
+      "dth": 19,
+      "s": 2,
+      "p": 86,
+      "o": 53,
+      "n": 2,
+      "dur": 109
      }
     ],
     "def": {
@@ -630,7 +641,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T09:10:21Z"
+  "snap": "2026-12-17T09:15:21Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
