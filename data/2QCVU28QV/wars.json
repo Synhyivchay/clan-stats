@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 40
+   "attacks": 44
   },
   "them": {
    "tag": "#U0CUGJR",
@@ -476,7 +476,30 @@
     "name": "xXDamage",
     "th": 19,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#88V980VY8",
+      "dn": "Gia Cát LượngTM",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 26,
+      "o": 93,
+      "n": 0,
+      "dur": 17
+     },
+     {
+      "d": "#2V0LR890C",
+      "dn": "Bachikho",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 32,
+      "o": 95,
+      "n": 0,
+      "dur": 26
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -570,7 +593,19 @@
     "name": "LokiPhil",
     "th": 19,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PPP0GPUJ8",
+      "dn": "\" Không Tặc \"",
+      "dpos": 28,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 96,
+      "n": 0,
+      "dur": 112
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -582,7 +617,19 @@
     "name": "Lennart",
     "th": 19,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#99RRVYLV0",
+      "dn": "La Anh",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 94,
+      "n": 0,
+      "dur": 128
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -848,7 +895,7 @@
     }
    }
   ],
-  "snap": "2026-12-17T19:25:42Z"
+  "snap": "2026-12-17T19:30:42Z"
  },
  {
   "id": "war_20261213T215919Z_2VJ2PGG0",
