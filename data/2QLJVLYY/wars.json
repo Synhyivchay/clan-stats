@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 52,
-   "pct": 91.65,
-   "attacks": 23
+   "stars": 54,
+   "pct": 96.55,
+   "attacks": 24
   },
   "them": {
    "tag": "#2G9R8R9CL",
@@ -454,6 +454,17 @@
       "o": 43,
       "n": 2,
       "dur": 142
+     },
+     {
+      "d": "#G2U2PCL88",
+      "dn": "Yuri Orlov",
+      "dpos": 18,
+      "dth": 17,
+      "s": 2,
+      "p": 98,
+      "o": 44,
+      "n": 2,
+      "dur": 180
      }
     ],
     "def": {
@@ -534,7 +545,7 @@
     }
    }
   ],
-  "snap": "2026-12-18T15:16:16Z"
+  "snap": "2026-12-18T15:21:16Z"
  },
  {
   "id": "war_20261214T200620Z_2RJGGUQCL",
