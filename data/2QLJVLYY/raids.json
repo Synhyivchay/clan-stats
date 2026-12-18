@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 29868,
+  "loot": 35168,
   "raids": 0,
-  "attacks": 6,
+  "attacks": 7,
   "districts": 3,
   "offReward": 0,
   "defReward": 0,
@@ -21,9 +21,9 @@
    {
     "tag": "#PUCPRP9YV",
     "name": "малько",
-    "a": 0,
+    "a": 1,
     "lim": 5,
-    "loot": 0
+    "loot": 5300
    }
   ]
  },

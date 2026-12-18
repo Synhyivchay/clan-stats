@@ -4,19 +4,19 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 50682,
+  "loot": 58605,
   "raids": 0,
-  "attacks": 8,
-  "districts": 2,
+  "attacks": 10,
+  "districts": 4,
   "offReward": 0,
   "defReward": 0,
   "members": [
    {
     "tag": "#22L9YGQ2U",
     "name": "slory",
-    "a": 4,
-    "lim": 5,
-    "loot": 29075
+    "a": 6,
+    "lim": 6,
+    "loot": 36998
    },
    {
     "tag": "#LG8YC2Y92",
