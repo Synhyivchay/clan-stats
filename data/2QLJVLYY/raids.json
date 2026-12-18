@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 92703,
+  "loot": 102913,
   "raids": 1,
-  "attacks": 22,
+  "attacks": 24,
   "districts": 9,
   "offReward": 0,
   "defReward": 0,
@@ -38,6 +38,13 @@
     "a": 4,
     "lim": 6,
     "loot": 13682
+   },
+   {
+    "tag": "#8GGC8UY08",
+    "name": "Super Men",
+    "a": 2,
+    "lim": 5,
+    "loot": 10210
    }
   ]
  },
