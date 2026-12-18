@@ -15,7 +15,7 @@
    "level": 25,
    "stars": 60,
    "pct": 100.0,
-   "attacks": 26
+   "attacks": 29
   },
   "them": {
    "tag": "#2Y992CRG2",
@@ -184,7 +184,30 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8JVRVGYQ",
+      "dn": "Martin0321",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 5,
+      "o": 47,
+      "n": 0,
+      "dur": 12
+     },
+     {
+      "d": "#PRJ2JL9C",
+      "dn": "kszabii",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 15,
+      "o": 48,
+      "n": 0,
+      "dur": 41
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -301,7 +324,19 @@
     "name": "Boston",
     "th": 18,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8JVRVGYQ",
+      "dn": "Martin0321",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 5,
+      "o": 49,
+      "n": 0,
+      "dur": 6
+     }
+    ],
     "def": {
      "n": 2,
      "s": 1,
@@ -568,7 +603,7 @@
     }
    }
   ],
-  "snap": "2026-12-18T19:31:31Z"
+  "snap": "2026-12-18T19:36:31Z"
  },
  {
   "id": "war_20261214T202520Z_2LY9C9YV0",
