@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 90628,
-  "raids": 0,
-  "attacks": 19,
-  "districts": 8,
+  "loot": 108946,
+  "raids": 1,
+  "attacks": 23,
+  "districts": 10,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -26,18 +26,18 @@
     "loot": 31119
    },
    {
+    "tag": "#QJYVP0JJU",
+    "name": "Partizan",
+    "a": 5,
+    "lim": 6,
+    "loot": 23268
+   },
+   {
     "tag": "#2GCLCCURQ",
     "name": "⚡OSIRIS⚡",
     "a": 6,
     "lim": 6,
     "loot": 21786
-   },
-   {
-    "tag": "#QJYVP0JJU",
-    "name": "Partizan",
-    "a": 1,
-    "lim": 5,
-    "loot": 4950
    }
   ]
  },
