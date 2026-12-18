@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 209844,
+  "loot": 230724,
   "raids": 2,
-  "attacks": 50,
-  "districts": 19,
+  "attacks": 54,
+  "districts": 21,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#LQGGPPC92",
+    "name": "~LuciFer~",
+    "a": 6,
+    "lim": 6,
+    "loot": 31460
+   },
    {
     "tag": "#89RL09YL9",
     "name": "Разрушитель",
@@ -66,13 +73,6 @@
     "a": 5,
     "lim": 6,
     "loot": 20244
-   },
-   {
-    "tag": "#LQGGPPC92",
-    "name": "~LuciFer~",
-    "a": 2,
-    "lim": 6,
-    "loot": 10580
    },
    {
     "tag": "#9P28CV0L0",
