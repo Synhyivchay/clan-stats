@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 21,
-   "pct": 36.6,
-   "attacks": 8
+   "stars": 27,
+   "pct": 46.6,
+   "attacks": 10
   },
   "them": {
    "tag": "#2G9R8R9CL",
@@ -281,7 +281,30 @@
     "name": "MR.KING",
     "th": 18,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2YJYUPG2G",
+      "dn": "Zi MaKo",
+      "dpos": 16,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 15,
+      "n": 3,
+      "dur": 175
+     },
+     {
+      "d": "#LV2VURCRL",
+      "dn": "Talpa",
+      "dpos": 6,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 16,
+      "n": 3,
+      "dur": 178
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -360,7 +383,7 @@
     }
    }
   ],
-  "snap": "2026-12-18T02:15:52Z"
+  "snap": "2026-12-18T02:25:52Z"
  },
  {
   "id": "war_20261214T200620Z_2RJGGUQCL",
