@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 379542,
+  "loot": 384530,
   "raids": 4,
-  "attacks": 92,
-  "districts": 32,
+  "attacks": 94,
+  "districts": 34,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -82,6 +82,13 @@
     "loot": 23180
    },
    {
+    "tag": "#8Q9YGCJYC",
+    "name": "Артур",
+    "a": 6,
+    "lim": 6,
+    "loot": 21975
+   },
+   {
     "tag": "#2GCLCCURQ",
     "name": "⚡OSIRIS⚡",
     "a": 6,
@@ -101,13 +108,6 @@
     "a": 5,
     "lim": 6,
     "loot": 19860
-   },
-   {
-    "tag": "#8Q9YGCJYC",
-    "name": "Артур",
-    "a": 4,
-    "lim": 6,
-    "loot": 16987
    },
    {
     "tag": "#G8UVG8QU8",
