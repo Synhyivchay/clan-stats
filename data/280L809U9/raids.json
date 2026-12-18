@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 191053,
-  "raids": 1,
-  "attacks": 46,
-  "districts": 17,
+  "loot": 216339,
+  "raids": 2,
+  "attacks": 52,
+  "districts": 19,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -38,6 +38,13 @@
     "a": 6,
     "lim": 6,
     "loot": 27523
+   },
+   {
+    "tag": "#9LLUUULPG",
+    "name": "F.A.N.T.O.M",
+    "a": 6,
+    "lim": 6,
+    "loot": 25286
    },
    {
     "tag": "#GJ8R8L2C8",
