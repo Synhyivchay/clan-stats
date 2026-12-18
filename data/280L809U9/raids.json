@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 271969,
+  "loot": 278948,
   "raids": 2,
-  "attacks": 65,
-  "districts": 23,
+  "attacks": 67,
+  "districts": 24,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -91,9 +91,9 @@
    {
     "tag": "#LQUJ90PRU",
     "name": "Champ",
-    "a": 2,
-    "lim": 5,
-    "loot": 8455
+    "a": 4,
+    "lim": 6,
+    "loot": 15434
    }
   ]
  },
