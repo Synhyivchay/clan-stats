@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 127991,
+  "loot": 132801,
   "raids": 1,
-  "attacks": 28,
+  "attacks": 29,
   "districts": 11,
   "offReward": 0,
   "defReward": 0,
@@ -45,6 +45,13 @@
     "a": 6,
     "lim": 6,
     "loot": 20729
+   },
+   {
+    "tag": "#G2LR2QVLQ",
+    "name": "Terciero36",
+    "a": 1,
+    "lim": 5,
+    "loot": 4810
    }
   ]
  },
