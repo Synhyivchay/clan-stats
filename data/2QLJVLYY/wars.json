@@ -22,9 +22,9 @@
    "name": "White Devils",
    "badge": "https://api-assets.clashofclans.com/badges/200/uhTit0WkUgXYmPifJnWy6DJhlPoUyEpmiIaizn_WplY.png",
    "level": 24,
-   "stars": 37,
-   "pct": 63.45,
-   "attacks": 17
+   "stars": 41,
+   "pct": 72.75,
+   "attacks": 19
   },
   "members": [
    {
@@ -315,9 +315,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 86
     }
    },
    {
@@ -350,9 +350,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -510,7 +510,7 @@
     }
    }
   ],
-  "snap": "2026-12-18T14:11:16Z"
+  "snap": "2026-12-18T14:16:16Z"
  },
  {
   "id": "war_20261214T200620Z_2RJGGUQCL",
