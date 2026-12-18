@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 362555,
+  "loot": 366640,
   "raids": 4,
-  "attacks": 88,
+  "attacks": 89,
   "districts": 30,
   "offReward": 0,
   "defReward": 0,
@@ -115,6 +115,13 @@
     "a": 6,
     "lim": 6,
     "loot": 16067
+   },
+   {
+    "tag": "#8Q9YGCJYC",
+    "name": "Артур",
+    "a": 1,
+    "lim": 5,
+    "loot": 4085
    }
   ]
  },
