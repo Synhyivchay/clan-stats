@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 191086,
+  "loot": 195995,
   "raids": 2,
-  "attacks": 41,
-  "districts": 16,
+  "attacks": 43,
+  "districts": 17,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -59,6 +59,13 @@
     "a": 6,
     "lim": 6,
     "loot": 20729
+   },
+   {
+    "tag": "#QUUCY9VYQ",
+    "name": "Marc",
+    "a": 2,
+    "lim": 6,
+    "loot": 4909
    },
    {
     "tag": "#G2LR2QVLQ",
