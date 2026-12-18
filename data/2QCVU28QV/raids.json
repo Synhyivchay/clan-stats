@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 58605,
+  "loot": 63465,
   "raids": 0,
-  "attacks": 10,
-  "districts": 4,
+  "attacks": 12,
+  "districts": 6,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -24,6 +24,13 @@
     "a": 4,
     "lim": 6,
     "loot": 21607
+   },
+   {
+    "tag": "#8LCP8GR2L",
+    "name": "Leon",
+    "a": 2,
+    "lim": 6,
+    "loot": 4860
    }
   ]
  },
