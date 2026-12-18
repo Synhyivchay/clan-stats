@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 58,
-   "pct": 98.45,
-   "attacks": 30
+   "stars": 59,
+   "pct": 99.15,
+   "attacks": 32
   },
   "them": {
    "tag": "#2G9R8R9CL",
@@ -137,7 +137,19 @@
     "name": "000Sergey000",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y9V0GPL",
+      "dn": "JOE",
+      "dpos": 17,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 66,
+      "n": 1,
+      "dur": 128
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -161,7 +173,19 @@
     "name": "Pudge",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QY99U09G2",
+      "dn": "Niko",
+      "dpos": 13,
+      "dth": 18,
+      "s": 1,
+      "p": 93,
+      "o": 67,
+      "n": 0,
+      "dur": 126
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -613,7 +637,7 @@
     }
    }
   ],
-  "snap": "2026-12-18T19:41:31Z"
+  "snap": "2026-12-18T19:51:31Z"
  },
  {
   "id": "war_20261214T200620Z_2RJGGUQCL",

@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 334495,
+  "loot": 346700,
   "raids": 4,
-  "attacks": 81,
+  "attacks": 84,
   "districts": 29,
   "offReward": 0,
   "defReward": 0,
@@ -61,6 +61,13 @@
     "loot": 24242
    },
    {
+    "tag": "#GRGRRJLR9",
+    "name": "prime",
+    "a": 5,
+    "lim": 6,
+    "loot": 24203
+   },
+   {
     "tag": "#LQUJ90PRU",
     "name": "Champ",
     "a": 6,
@@ -103,11 +110,11 @@
     "loot": 16067
    },
    {
-    "tag": "#GRGRRJLR9",
-    "name": "prime",
-    "a": 3,
-    "lim": 6,
-    "loot": 16003
+    "tag": "#G298UUQQL",
+    "name": "Қыран) •_•",
+    "a": 1,
+    "lim": 5,
+    "loot": 4005
    }
   ]
  },
