@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 132801,
+  "loot": 145896,
   "raids": 1,
-  "attacks": 29,
-  "districts": 11,
+  "attacks": 31,
+  "districts": 12,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -47,18 +47,18 @@
     "loot": 20729
    },
    {
+    "tag": "#YU99PU9GQ",
+    "name": "Luka Tate",
+    "a": 2,
+    "lim": 6,
+    "loot": 13095
+   },
+   {
     "tag": "#G2LR2QVLQ",
     "name": "Terciero36",
     "a": 1,
     "lim": 5,
     "loot": 4810
-   },
-   {
-    "tag": "#YU99PU9GQ",
-    "name": "Luka Tate",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
