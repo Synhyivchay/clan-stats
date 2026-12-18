@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 54,
-   "pct": 97.6,
-   "attacks": 26
+   "stars": 58,
+   "pct": 98.45,
+   "attacks": 30
   },
   "them": {
    "tag": "#2G9R8R9CL",
@@ -278,7 +278,30 @@
     "name": "Mi4man",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QY99U09G2",
+      "dn": "Niko",
+      "dpos": 13,
+      "dth": 18,
+      "s": 1,
+      "p": 95,
+      "o": 62,
+      "n": 0,
+      "dur": 149
+     },
+     {
+      "d": "#G0YJQPQR9",
+      "dn": "Ector",
+      "dpos": 15,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 63,
+      "n": 2,
+      "dur": 128
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -372,7 +395,30 @@
     "name": "Relax",
     "th": 18,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2QRR8GGQJ",
+      "dn": "BALROG",
+      "dpos": 20,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 61,
+      "n": 1,
+      "dur": 96
+     },
+     {
+      "d": "#G2U2PCL88",
+      "dn": "Yuri Orlov",
+      "dpos": 18,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 64,
+      "n": 1,
+      "dur": 120
+     }
+    ],
     "def": {
      "n": 3,
      "s": 3,
@@ -567,7 +613,7 @@
     }
    }
   ],
-  "snap": "2026-12-18T19:26:31Z"
+  "snap": "2026-12-18T19:31:31Z"
  },
  {
   "id": "war_20261214T200620Z_2RJGGUQCL",

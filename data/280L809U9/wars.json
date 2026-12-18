@@ -15,7 +15,7 @@
    "level": 25,
    "stars": 60,
    "pct": 100.0,
-   "attacks": 24
+   "attacks": 26
   },
   "them": {
    "tag": "#2Y992CRG2",
@@ -149,7 +149,30 @@
     "name": "OO REEBOK OO",
     "th": 18,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PRJ2JL9C",
+      "dn": "kszabii",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 19,
+      "o": 45,
+      "n": 0,
+      "dur": 36
+     },
+     {
+      "d": "#8JVRVGYQ",
+      "dn": "Martin0321",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 5,
+      "o": 46,
+      "n": 0,
+      "dur": 6
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -545,7 +568,7 @@
     }
    }
   ],
-  "snap": "2026-12-18T19:26:31Z"
+  "snap": "2026-12-18T19:31:31Z"
  },
  {
   "id": "war_20261214T202520Z_2LY9C9YV0",
