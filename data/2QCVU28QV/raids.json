@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 91512,
-  "raids": 0,
-  "attacks": 19,
-  "districts": 8,
+  "loot": 99112,
+  "raids": 1,
+  "attacks": 21,
+  "districts": 9,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -35,9 +35,9 @@
    {
     "tag": "#2YRLLG9JC",
     "name": "Monkey D. Lorik",
-    "a": 3,
+    "a": 5,
     "lim": 6,
-    "loot": 9314
+    "loot": 16914
    }
   ]
  },
