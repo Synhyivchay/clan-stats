@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 167924,
+  "loot": 174175,
   "raids": 1,
-  "attacks": 38,
-  "districts": 15,
+  "attacks": 40,
+  "districts": 16,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -56,9 +56,9 @@
    {
     "tag": "#GUPG2L9RL",
     "name": "XAOC",
-    "a": 4,
+    "a": 6,
     "lim": 6,
-    "loot": 9816
+    "loot": 16067
    }
   ]
  },
