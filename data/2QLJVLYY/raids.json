@@ -1,5 +1,26 @@
 [
  {
+  "id": "2026-12-18",
+  "state": "ongoing",
+  "start": "2026-12-18T07:00:00Z",
+  "end": "2026-12-21T07:00:00Z",
+  "loot": 9931,
+  "raids": 0,
+  "attacks": 2,
+  "districts": 1,
+  "offReward": 0,
+  "defReward": 0,
+  "members": [
+   {
+    "tag": "#89RL09YL9",
+    "name": "Разрушитель",
+    "a": 2,
+    "lim": 6,
+    "loot": 9931
+   }
+  ]
+ },
+ {
   "id": "2026-12-11",
   "state": "ended",
   "start": "2026-12-11T07:00:00Z",
