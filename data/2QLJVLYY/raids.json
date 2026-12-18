@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 173673,
+  "loot": 176838,
   "raids": 1,
-  "attacks": 41,
+  "attacks": 42,
   "districts": 16,
   "offReward": 0,
   "defReward": 0,
@@ -59,6 +59,13 @@
     "a": 5,
     "lim": 6,
     "loot": 20244
+   },
+   {
+    "tag": "#QG0URUJ0Y",
+    "name": "SAMURAY",
+    "a": 1,
+    "lim": 5,
+    "loot": 3165
    }
   ]
  },
