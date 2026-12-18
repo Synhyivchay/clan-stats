@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 47,
-   "pct": 82.35,
-   "attacks": 21
+   "stars": 50,
+   "pct": 87.35,
+   "attacks": 22
   },
   "them": {
    "tag": "#2G9R8R9CL",
@@ -384,7 +384,19 @@
     "name": "Адик",
     "th": 18,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PLJQGJ0VC",
+      "dn": "Fra_Reggia",
+      "dpos": 14,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 42,
+      "n": 3,
+      "dur": 149
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -510,7 +522,7 @@
     }
    }
   ],
-  "snap": "2026-12-18T15:06:16Z"
+  "snap": "2026-12-18T15:11:16Z"
  },
  {
   "id": "war_20261214T200620Z_2RJGGUQCL",
