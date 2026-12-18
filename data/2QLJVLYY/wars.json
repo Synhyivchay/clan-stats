@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 50,
-   "pct": 87.35,
-   "attacks": 22
+   "stars": 52,
+   "pct": 91.65,
+   "attacks": 23
   },
   "them": {
    "tag": "#2G9R8R9CL",
@@ -443,7 +443,19 @@
     "name": "SAMURAY",
     "th": 16,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y9V0GPL",
+      "dn": "JOE",
+      "dpos": 17,
+      "dth": 18,
+      "s": 2,
+      "p": 86,
+      "o": 43,
+      "n": 2,
+      "dur": 142
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -522,7 +534,7 @@
     }
    }
   ],
-  "snap": "2026-12-18T15:11:16Z"
+  "snap": "2026-12-18T15:16:16Z"
  },
  {
   "id": "war_20261214T200620Z_2RJGGUQCL",
