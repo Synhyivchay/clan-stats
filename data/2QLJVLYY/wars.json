@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 41,
-   "pct": 72.95,
-   "attacks": 17
+   "stars": 43,
+   "pct": 77.05,
+   "attacks": 18
   },
   "them": {
    "tag": "#2G9R8R9CL",
@@ -208,7 +208,19 @@
     "name": "~LuciFer~",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#UUGQUY99",
+      "dn": "THE DARK PLAYER",
+      "dpos": 11,
+      "dth": 19,
+      "s": 2,
+      "p": 82,
+      "o": 29,
+      "n": 2,
+      "dur": 95
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -464,7 +476,7 @@
     }
    }
   ],
-  "snap": "2026-12-18T11:06:00Z"
+  "snap": "2026-12-18T11:11:00Z"
  },
  {
   "id": "war_20261214T200620Z_2RJGGUQCL",
