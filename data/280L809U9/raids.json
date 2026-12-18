@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 188303,
+  "loot": 191053,
   "raids": 1,
-  "attacks": 44,
+  "attacks": 46,
   "districts": 17,
   "offReward": 0,
   "defReward": 0,
@@ -63,9 +63,9 @@
    {
     "tag": "#G8UVG8QU8",
     "name": "Тоҷикистон",
-    "a": 2,
+    "a": 4,
     "lim": 5,
-    "loot": 5850
+    "loot": 8600
    }
   ]
  },
