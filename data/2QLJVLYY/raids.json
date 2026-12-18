@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 192109,
+  "loot": 197659,
   "raids": 1,
-  "attacks": 46,
+  "attacks": 47,
   "districts": 17,
   "offReward": 0,
   "defReward": 0,
@@ -47,6 +47,13 @@
     "loot": 24453
    },
    {
+    "tag": "#QG0URUJ0Y",
+    "name": "SAMURAY",
+    "a": 6,
+    "lim": 6,
+    "loot": 23986
+   },
+   {
     "tag": "#YRQQ80QQ",
     "name": "nurik",
     "a": 6,
@@ -59,13 +66,6 @@
     "a": 5,
     "lim": 6,
     "loot": 20244
-   },
-   {
-    "tag": "#QG0URUJ0Y",
-    "name": "SAMURAY",
-    "a": 5,
-    "lim": 6,
-    "loot": 18436
    }
   ]
  },
