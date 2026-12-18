@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 254318,
+  "loot": 263514,
   "raids": 2,
-  "attacks": 61,
-  "districts": 22,
+  "attacks": 63,
+  "districts": 23,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -54,6 +54,13 @@
     "loot": 24242
    },
    {
+    "tag": "#LC8Y8VP9Y",
+    "name": "тренер боря",
+    "a": 6,
+    "lim": 6,
+    "loot": 23180
+   },
+   {
     "tag": "#2GCLCCURQ",
     "name": "⚡OSIRIS⚡",
     "a": 6,
@@ -80,13 +87,6 @@
     "a": 3,
     "lim": 6,
     "loot": 16003
-   },
-   {
-    "tag": "#LC8Y8VP9Y",
-    "name": "тренер боря",
-    "a": 4,
-    "lim": 6,
-    "loot": 13984
    }
   ]
  },
