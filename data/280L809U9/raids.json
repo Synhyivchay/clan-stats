@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 372295,
+  "loot": 379542,
   "raids": 4,
-  "attacks": 90,
-  "districts": 30,
+  "attacks": 92,
+  "districts": 32,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -103,6 +103,13 @@
     "loot": 19860
    },
    {
+    "tag": "#8Q9YGCJYC",
+    "name": "Артур",
+    "a": 4,
+    "lim": 6,
+    "loot": 16987
+   },
+   {
     "tag": "#G8UVG8QU8",
     "name": "Тоҷикистон",
     "a": 6,
@@ -115,13 +122,6 @@
     "a": 6,
     "lim": 6,
     "loot": 16067
-   },
-   {
-    "tag": "#8Q9YGCJYC",
-    "name": "Артур",
-    "a": 2,
-    "lim": 5,
-    "loot": 9740
    }
   ]
  },
