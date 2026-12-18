@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 292174,
+  "loot": 297124,
   "raids": 3,
-  "attacks": 64,
-  "districts": 25,
+  "attacks": 65,
+  "districts": 26,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -89,18 +89,18 @@
     "loot": 19208
    },
    {
+    "tag": "#2RJ9YL8Y0",
+    "name": "ThomasCzika",
+    "a": 2,
+    "lim": 6,
+    "loot": 8510
+   },
+   {
     "tag": "#G2LR2QVLQ",
     "name": "Terciero36",
     "a": 1,
     "lim": 5,
     "loot": 4810
-   },
-   {
-    "tag": "#2RJ9YL8Y0",
-    "name": "ThomasCzika",
-    "a": 1,
-    "lim": 5,
-    "loot": 3560
    }
   ]
  },
