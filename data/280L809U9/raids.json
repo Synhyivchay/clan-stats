@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 314335,
+  "loot": 321730,
   "raids": 3,
-  "attacks": 76,
+  "attacks": 78,
   "districts": 28,
   "offReward": 0,
   "defReward": 0,
@@ -105,9 +105,9 @@
    {
     "tag": "#GJUVC8J2Q",
     "name": "serry",
-    "a": 1,
+    "a": 3,
     "lim": 6,
-    "loot": 5692
+    "loot": 13087
    }
   ]
  },
