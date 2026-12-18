@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 42069,
+  "loot": 71197,
   "raids": 0,
-  "attacks": 8,
-  "districts": 4,
+  "attacks": 14,
+  "districts": 6,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#LRR9VR0CY",
+    "name": "Begbus",
+    "a": 6,
+    "lim": 6,
+    "loot": 32773
+   },
    {
     "tag": "#GVYYYUG29",
     "name": "kin",
@@ -19,18 +26,11 @@
     "loot": 31119
    },
    {
-    "tag": "#LRR9VR0CY",
-    "name": "Begbus",
-    "a": 2,
-    "lim": 6,
-    "loot": 10950
-   },
-   {
     "tag": "#2GCLCCURQ",
     "name": "⚡OSIRIS⚡",
-    "a": 0,
+    "a": 2,
     "lim": 5,
-    "loot": 0
+    "loot": 7305
    }
   ]
  },

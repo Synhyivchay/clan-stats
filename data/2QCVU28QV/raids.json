@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 18442,
+  "loot": 47517,
   "raids": 0,
-  "attacks": 3,
+  "attacks": 7,
   "districts": 1,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#22L9YGQ2U",
+    "name": "slory",
+    "a": 4,
+    "lim": 5,
+    "loot": 29075
+   },
    {
     "tag": "#LG8YC2Y92",
     "name": "Kingdingeling",
