@@ -22,9 +22,9 @@
    "name": "Delta kommandó",
    "badge": "https://api-assets.clashofclans.com/badges/200/vvBqxGtus-QAMatASUeRXodMKGPMHSIcWf5iP-wJMRE.png",
    "level": 29,
-   "stars": 6,
-   "pct": 10.0,
-   "attacks": 2
+   "stars": 10,
+   "pct": 16.25,
+   "attacks": 4
   },
   "members": [
    {
@@ -58,9 +58,9 @@
     "pos": 3,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 69
     }
    },
    {
@@ -153,9 +153,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 56
     }
    },
    {
@@ -396,7 +396,7 @@
     }
    }
   ],
-  "snap": "2026-12-18T06:11:00Z"
+  "snap": "2026-12-18T06:16:00Z"
  },
  {
   "id": "war_20261214T202520Z_2LY9C9YV0",
