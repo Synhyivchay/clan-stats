@@ -14,8 +14,8 @@
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
    "stars": 54,
-   "pct": 96.55,
-   "attacks": 25
+   "pct": 97.6,
+   "attacks": 26
   },
   "them": {
    "tag": "#2G9R8R9CL",
@@ -512,6 +512,17 @@
       "o": 26,
       "n": 1,
       "dur": 119
+     },
+     {
+      "d": "#2QRR8GGQJ",
+      "dn": "BALROG",
+      "dpos": 20,
+      "dth": 16,
+      "s": 2,
+      "p": 89,
+      "o": 57,
+      "n": 0,
+      "dur": 144
      }
     ],
     "def": {
@@ -556,7 +567,7 @@
     }
    }
   ],
-  "snap": "2026-12-18T18:36:31Z"
+  "snap": "2026-12-18T18:46:31Z"
  },
  {
   "id": "war_20261214T200620Z_2RJGGUQCL",
