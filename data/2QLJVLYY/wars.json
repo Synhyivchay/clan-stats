@@ -13,18 +13,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 43,
-   "pct": 77.05,
-   "attacks": 18
+   "stars": 45,
+   "pct": 81.2,
+   "attacks": 19
   },
   "them": {
    "tag": "#2G9R8R9CL",
    "name": "White Devils",
    "badge": "https://api-assets.clashofclans.com/badges/200/uhTit0WkUgXYmPifJnWy6DJhlPoUyEpmiIaizn_WplY.png",
    "level": 24,
-   "stars": 25,
-   "pct": 46.95,
-   "attacks": 11
+   "stars": 28,
+   "pct": 51.95,
+   "attacks": 12
   },
   "members": [
    {
@@ -219,6 +219,17 @@
       "o": 29,
       "n": 2,
       "dur": 95
+     },
+     {
+      "d": "#QY99U09G2",
+      "dn": "Niko",
+      "dpos": 13,
+      "dth": 18,
+      "s": 2,
+      "p": 83,
+      "o": 30,
+      "n": 2,
+      "dur": 117
      }
     ],
     "def": {
@@ -399,9 +410,9 @@
     "pos": 17,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -476,7 +487,7 @@
     }
    }
   ],
-  "snap": "2026-12-18T11:11:00Z"
+  "snap": "2026-12-18T11:16:00Z"
  },
  {
   "id": "war_20261214T200620Z_2RJGGUQCL",
