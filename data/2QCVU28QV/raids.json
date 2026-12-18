@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 168761,
+  "loot": 173936,
   "raids": 1,
-  "attacks": 35,
+  "attacks": 37,
   "districts": 14,
   "offReward": 0,
   "defReward": 0,
@@ -52,6 +52,13 @@
     "a": 6,
     "lim": 6,
     "loot": 20729
+   },
+   {
+    "tag": "#YVUPY9UJJ",
+    "name": "Gzuzvonnazareth",
+    "a": 2,
+    "lim": 5,
+    "loot": 5175
    },
    {
     "tag": "#G2LR2QVLQ",
