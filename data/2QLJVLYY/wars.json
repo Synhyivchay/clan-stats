@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 18,
-   "pct": 30.0,
-   "attacks": 6
+   "stars": 22,
+   "pct": 37.75,
+   "attacks": 8
   },
   "them": {
    "tag": "#2GU8G8UGR",
@@ -197,6 +197,17 @@
       "o": 15,
       "n": 3,
       "dur": 115
+     },
+     {
+      "d": "#YPVPQY0Q",
+      "dn": "Anders Jr",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 18,
+      "n": 3,
+      "dur": 113
      }
     ],
     "def": {
@@ -270,7 +281,19 @@
     "name": "MR.KING",
     "th": 18,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YL2RRQVG",
+      "dn": "Ahmed86",
+      "dpos": 7,
+      "dth": 19,
+      "s": 1,
+      "p": 55,
+      "o": 19,
+      "n": 1,
+      "dur": 118
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -338,7 +361,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T21:38:00Z"
+  "snap": "2026-12-19T21:43:00Z"
  },
  {
   "id": "war_20261216T211650Z_2G9R8R9CL",
