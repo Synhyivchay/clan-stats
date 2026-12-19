@@ -22,9 +22,9 @@
    "name": "Swe-Aces Mini",
    "badge": "https://api-assets.clashofclans.com/badges/200/jmEJzeB9rH9Gu7rWJBNGsZzqsrRYEbfEFGFjYjzVKPY.png",
    "level": 19,
-   "stars": 19,
-   "pct": 34.5,
-   "attacks": 8
+   "stars": 21,
+   "pct": 37.9,
+   "attacks": 9
   },
   "members": [
    {
@@ -214,9 +214,9 @@
     "pos": 16,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 68
     }
    },
    {
@@ -280,7 +280,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T20:37:45Z"
+  "snap": "2026-12-19T20:42:45Z"
  },
  {
   "id": "war_20261216T211650Z_2G9R8R9CL",
