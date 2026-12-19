@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 6,
+   "pct": 10.0,
+   "attacks": 2
   },
   "them": {
    "tag": "#U00VCYVJ",
@@ -140,7 +140,30 @@
     "name": "ed_sans_123",
     "th": 17,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y8QGL298G",
+      "dn": "ONCE",
+      "dpos": 10,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 1,
+      "n": 3,
+      "dur": 125
+     },
+     {
+      "d": "#YYCR9LC89",
+      "dn": "SHALTING-SAKIB",
+      "dpos": 8,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 2,
+      "n": 3,
+      "dur": 110
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -268,7 +291,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T21:08:00Z"
+  "snap": "2026-12-19T21:13:00Z"
  },
  {
   "id": "war_20261216T214500Z_2Y992CRG2",
