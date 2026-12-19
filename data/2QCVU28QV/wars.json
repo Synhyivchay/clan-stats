@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 75,
    "pct": 100.0,
-   "attacks": 40
+   "attacks": 44
   },
   "them": {
    "tag": "#CU8YQYCG",
@@ -394,7 +394,30 @@
     "name": "RudiV3",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8JYGJUPJ",
+      "dn": "Jester345",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 7,
+      "o": 72,
+      "n": 0,
+      "dur": 7
+     },
+     {
+      "d": "#208QGCCC2",
+      "dn": "Bitter End",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 14,
+      "o": 73,
+      "n": 0,
+      "dur": 5
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -628,7 +651,30 @@
     "name": "RudiV4",
     "th": 19,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8JYGJUPJ",
+      "dn": "Jester345",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 9,
+      "o": 74,
+      "n": 0,
+      "dur": 12
+     },
+     {
+      "d": "#208QGCCC2",
+      "dn": "Bitter End",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 14,
+      "o": 75,
+      "n": 0,
+      "dur": 8
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -788,7 +834,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T23:03:00Z"
+  "snap": "2026-12-19T23:08:00Z"
  },
  {
   "id": "war_20261215T214350Z_U0CUGJR",
