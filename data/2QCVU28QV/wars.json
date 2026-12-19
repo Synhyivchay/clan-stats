@@ -22,9 +22,9 @@
    "name": "Ninja Killers",
    "badge": "https://api-assets.clashofclans.com/badges/200/-JrqRl3_iwp88VkdMdBPQ1ix7c2XZMSqJQ4T_hIVAOE.png",
    "level": 33,
-   "stars": 27,
-   "pct": 38.32,
-   "attacks": 13
+   "stars": 29,
+   "pct": 40.32,
+   "attacks": 14
   },
   "members": [
    {
@@ -434,9 +434,9 @@
     "pos": 19,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 50
     }
    },
    {
@@ -581,7 +581,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T13:02:30Z"
+  "snap": "2026-12-19T13:07:30Z"
  },
  {
   "id": "war_20261215T214350Z_U0CUGJR",
