@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 557632,
+  "loot": 560812,
   "raids": 6,
-  "attacks": 140,
+  "attacks": 141,
   "districts": 50,
   "offReward": 0,
   "defReward": 0,
@@ -138,6 +138,13 @@
     "loot": 19860
    },
    {
+    "tag": "#GUPY0JL0C",
+    "name": "салфетка",
+    "a": 6,
+    "lim": 6,
+    "loot": 18413
+   },
+   {
     "tag": "#2P0JQ09CY",
     "name": "grootich",
     "a": 6,
@@ -157,13 +164,6 @@
     "a": 6,
     "lim": 6,
     "loot": 16067
-   },
-   {
-    "tag": "#GUPY0JL0C",
-    "name": "салфетка",
-    "a": 5,
-    "lim": 6,
-    "loot": 15233
    },
    {
     "tag": "#GGG809VPU",
