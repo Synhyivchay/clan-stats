@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 17,
-   "pct": 23.76,
-   "attacks": 6
+   "stars": 20,
+   "pct": 27.76,
+   "attacks": 7
   },
   "them": {
    "tag": "#CU8YQYCG",
    "name": "Ninja Killers",
    "badge": "https://api-assets.clashofclans.com/badges/200/-JrqRl3_iwp88VkdMdBPQ1ix7c2XZMSqJQ4T_hIVAOE.png",
    "level": 33,
-   "stars": 22,
-   "pct": 31.56,
-   "attacks": 10
+   "stars": 25,
+   "pct": 35.56,
+   "attacks": 11
   },
   "members": [
    {
@@ -188,9 +188,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -270,7 +270,19 @@
     "name": "Luka Tate",
     "th": 19,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#RLLP2QGU",
+      "dn": "luke",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 17,
+      "n": 3,
+      "dur": 177
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -397,7 +409,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T07:37:16Z"
+  "snap": "2026-12-19T07:42:16Z"
  },
  {
   "id": "war_20261215T214350Z_U0CUGJR",
