@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 396013,
+  "loot": 404093,
   "raids": 4,
-  "attacks": 97,
+  "attacks": 100,
   "districts": 35,
   "offReward": 0,
   "defReward": 0,
@@ -129,6 +129,13 @@
     "a": 2,
     "lim": 6,
     "loot": 9023
+   },
+   {
+    "tag": "#QG29GRYJR",
+    "name": "JEKA",
+    "a": 3,
+    "lim": 5,
+    "loot": 8080
    },
    {
     "tag": "#2P0JQ09CY",
