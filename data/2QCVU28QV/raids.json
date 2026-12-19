@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 433784,
+  "loot": 437249,
   "raids": 5,
-  "attacks": 95,
+  "attacks": 96,
   "districts": 39,
   "offReward": 0,
   "defReward": 0,
@@ -129,6 +129,13 @@
     "a": 1,
     "lim": 5,
     "loot": 4810
+   },
+   {
+    "tag": "#9CJ9U0LL",
+    "name": "Evil Kruemel",
+    "a": 1,
+    "lim": 5,
+    "loot": 3465
    }
   ]
  },
