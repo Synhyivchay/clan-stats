@@ -22,9 +22,9 @@
    "name": "MUNSHI STARS",
    "badge": "https://api-assets.clashofclans.com/badges/200/ghAYWH1KXSboAoCXgwgnjqmXan3vIY_nN0CoK9ZhfEQ.png",
    "level": 26,
-   "stars": 4,
-   "pct": 7.55,
-   "attacks": 2
+   "stars": 5,
+   "pct": 11.8,
+   "attacks": 3
   },
   "members": [
    {
@@ -34,9 +34,9 @@
     "pos": 1,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 85
     }
    },
    {
@@ -326,7 +326,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T23:33:00Z"
+  "snap": "2026-12-19T23:38:00Z"
  },
  {
   "id": "war_20261216T214500Z_2Y992CRG2",
