@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 41,
-   "pct": 58.28,
-   "attacks": 15
+   "stars": 44,
+   "pct": 62.28,
+   "attacks": 16
   },
   "them": {
    "tag": "#CU8YQYCG",
@@ -43,6 +43,17 @@
       "o": 26,
       "n": 2,
       "dur": 168
+     },
+     {
+      "d": "#Q9LR99RP",
+      "dn": "golfer-581",
+      "dpos": 14,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 27,
+      "n": 3,
+      "dur": 119
      }
     ],
     "def": {
@@ -501,7 +512,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T10:22:30Z"
+  "snap": "2026-12-19T10:27:30Z"
  },
  {
   "id": "war_20261215T214350Z_U0CUGJR",
