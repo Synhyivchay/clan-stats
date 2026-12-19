@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 434373,
+  "loot": 437568,
   "raids": 5,
-  "attacks": 95,
+  "attacks": 96,
   "districts": 38,
   "offReward": 0,
   "defReward": 0,
@@ -129,6 +129,13 @@
     "a": 3,
     "lim": 6,
     "loot": 12302
+   },
+   {
+    "tag": "#YRYYYGY90",
+    "name": "naik",
+    "a": 1,
+    "lim": 5,
+    "loot": 3195
    },
    {
     "tag": "#9P28CV0L0",
