@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 53,
-   "pct": 74.28,
-   "attacks": 19
+   "stars": 56,
+   "pct": 78.28,
+   "attacks": 20
   },
   "them": {
    "tag": "#CU8YQYCG",
@@ -538,6 +538,17 @@
       "o": 30,
       "n": 3,
       "dur": 120
+     },
+     {
+      "d": "#GCRRVYLGP",
+      "dn": "R.L.P",
+      "dpos": 24,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 31,
+      "n": 3,
+      "dur": 157
      }
     ],
     "def": {
@@ -547,7 +558,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T11:17:30Z"
+  "snap": "2026-12-19T11:22:30Z"
  },
  {
   "id": "war_20261215T214350Z_U0CUGJR",
