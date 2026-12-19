@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 349058,
+  "loot": 364789,
   "raids": 4,
-  "attacks": 78,
-  "districts": 31,
+  "attacks": 81,
+  "districts": 33,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -89,6 +89,13 @@
     "loot": 21688
    },
    {
+    "tag": "#9GV90LCR8",
+    "name": "■◇LEGENDARNIY◇■",
+    "a": 4,
+    "lim": 6,
+    "loot": 21641
+   },
+   {
     "tag": "#YR908CCLC",
     "name": "sridhar",
     "a": 5,
@@ -108,13 +115,6 @@
     "a": 2,
     "lim": 6,
     "loot": 11714
-   },
-   {
-    "tag": "#9GV90LCR8",
-    "name": "■◇LEGENDARNIY◇■",
-    "a": 1,
-    "lim": 5,
-    "loot": 5910
    },
    {
     "tag": "#9P28CV0L0",
