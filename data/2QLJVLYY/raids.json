@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 410513,
+  "loot": 416802,
   "raids": 5,
-  "attacks": 90,
-  "districts": 36,
+  "attacks": 91,
+  "districts": 37,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -89,6 +89,13 @@
     "loot": 23986
    },
    {
+    "tag": "#QU0QU0Q80",
+    "name": "Dream®",
+    "a": 4,
+    "lim": 6,
+    "loot": 23533
+   },
+   {
     "tag": "#YRQQ80QQ",
     "name": "nurik",
     "a": 6,
@@ -108,13 +115,6 @@
     "a": 5,
     "lim": 6,
     "loot": 20244
-   },
-   {
-    "tag": "#QU0QU0Q80",
-    "name": "Dream®",
-    "a": 3,
-    "lim": 6,
-    "loot": 17244
    },
    {
     "tag": "#QUULVGRYQ",

@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 59,
-   "pct": 82.28,
-   "attacks": 21
+   "stars": 61,
+   "pct": 86.24,
+   "attacks": 22
   },
   "them": {
    "tag": "#CU8YQYCG",
@@ -408,6 +408,17 @@
       "o": 33,
       "n": 3,
       "dur": 154
+     },
+     {
+      "d": "#PYR9GUVU",
+      "dn": "Ozzie7784",
+      "dpos": 15,
+      "dth": 19,
+      "s": 2,
+      "p": 99,
+      "o": 34,
+      "n": 2,
+      "dur": 180
      }
     ],
     "def": {
@@ -570,7 +581,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T12:12:30Z"
+  "snap": "2026-12-19T12:17:30Z"
  },
  {
   "id": "war_20261215T214350Z_U0CUGJR",
