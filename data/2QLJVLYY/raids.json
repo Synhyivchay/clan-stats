@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 398991,
-  "raids": 4,
-  "attacks": 87,
-  "districts": 35,
+  "loot": 404983,
+  "raids": 5,
+  "attacks": 89,
+  "districts": 36,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -26,11 +26,25 @@
     "loot": 32041
    },
    {
+    "tag": "#YRVR292UG",
+    "name": "Адик",
+    "a": 6,
+    "lim": 6,
+    "loot": 31834
+   },
+   {
     "tag": "#LQGGPPC92",
     "name": "~LuciFer~",
     "a": 6,
     "lim": 6,
     "loot": 31460
+   },
+   {
+    "tag": "#9GV90LCR8",
+    "name": "■◇LEGENDARNIY◇■",
+    "a": 6,
+    "lim": 6,
+    "loot": 30001
    },
    {
     "tag": "#89RL09YL9",
@@ -40,25 +54,11 @@
     "loot": 29868
    },
    {
-    "tag": "#YRVR292UG",
-    "name": "Адик",
-    "a": 5,
-    "lim": 6,
-    "loot": 29022
-   },
-   {
     "tag": "#PUCPRP9YV",
     "name": "малько",
     "a": 6,
     "lim": 6,
     "loot": 27102
-   },
-   {
-    "tag": "#9GV90LCR8",
-    "name": "■◇LEGENDARNIY◇■",
-    "a": 5,
-    "lim": 6,
-    "loot": 26821
    },
    {
     "tag": "#Q0P9G2GQ8",
