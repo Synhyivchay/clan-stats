@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 44,
-   "pct": 62.28,
-   "attacks": 16
+   "stars": 47,
+   "pct": 66.28,
+   "attacks": 17
   },
   "them": {
    "tag": "#CU8YQYCG",
@@ -267,7 +267,19 @@
     "name": "Louis™️187",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2RULR8G2",
+      "dn": "Mr. Amadio",
+      "dpos": 17,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 28,
+      "n": 3,
+      "dur": 128
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -512,7 +524,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T10:57:30Z"
+  "snap": "2026-12-19T11:02:30Z"
  },
  {
   "id": "war_20261215T214350Z_U0CUGJR",
