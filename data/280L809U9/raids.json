@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 441288,
+  "loot": 452028,
   "raids": 5,
-  "attacks": 107,
+  "attacks": 109,
   "districts": 37,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#GJ8PJY2PJ",
+    "name": "RECORD",
+    "a": 6,
+    "lim": 6,
+    "loot": 34812
+   },
    {
     "tag": "#LRR9VR0CY",
     "name": "Begbus",
@@ -66,13 +73,6 @@
     "a": 5,
     "lim": 6,
     "loot": 24203
-   },
-   {
-    "tag": "#GJ8PJY2PJ",
-    "name": "RECORD",
-    "a": 4,
-    "lim": 6,
-    "loot": 24072
    },
    {
     "tag": "#LQUJ90PRU",
