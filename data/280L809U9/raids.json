@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 427273,
+  "loot": 441288,
   "raids": 5,
-  "attacks": 105,
+  "attacks": 107,
   "districts": 37,
   "offReward": 0,
   "defReward": 0,
@@ -66,6 +66,13 @@
     "a": 5,
     "lim": 6,
     "loot": 24203
+   },
+   {
+    "tag": "#GJ8PJY2PJ",
+    "name": "RECORD",
+    "a": 4,
+    "lim": 6,
+    "loot": 24072
    },
    {
     "tag": "#LQUJ90PRU",
@@ -129,13 +136,6 @@
     "a": 6,
     "lim": 6,
     "loot": 16067
-   },
-   {
-    "tag": "#GJ8PJY2PJ",
-    "name": "RECORD",
-    "a": 2,
-    "lim": 6,
-    "loot": 10057
    },
    {
     "tag": "#Y9YQV8CUR",

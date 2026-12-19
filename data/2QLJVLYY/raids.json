@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 251293,
+  "loot": 263595,
   "raids": 3,
-  "attacks": 58,
-  "districts": 23,
+  "attacks": 61,
+  "districts": 24,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -82,18 +82,18 @@
     "loot": 20244
    },
    {
+    "tag": "#QUULVGRYQ",
+    "name": "MR.KING",
+    "a": 3,
+    "lim": 6,
+    "loot": 12302
+   },
+   {
     "tag": "#9P28CV0L0",
     "name": "0777",
     "a": 1,
     "lim": 6,
     "loot": 1605
-   },
-   {
-    "tag": "#QUULVGRYQ",
-    "name": "MR.KING",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
