@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 597828,
+  "loot": 600538,
   "raids": 6,
-  "attacks": 150,
+  "attacks": 151,
   "districts": 53,
   "offReward": 0,
   "defReward": 0,
@@ -110,6 +110,13 @@
     "loot": 23180
    },
    {
+    "tag": "#G298UUQQL",
+    "name": "Қыран) •_•",
+    "a": 6,
+    "lim": 6,
+    "loot": 22570
+   },
+   {
     "tag": "#8Q9YGCJYC",
     "name": "Артур",
     "a": 6,
@@ -136,13 +143,6 @@
     "a": 6,
     "lim": 6,
     "loot": 21203
-   },
-   {
-    "tag": "#G298UUQQL",
-    "name": "Қыран) •_•",
-    "a": 5,
-    "lim": 6,
-    "loot": 19860
    },
    {
     "tag": "#GUPY0JL0C",
