@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 518781,
+  "loot": 521396,
   "raids": 6,
-  "attacks": 129,
+  "attacks": 130,
   "districts": 46,
   "offReward": 0,
   "defReward": 0,
@@ -171,6 +171,13 @@
     "a": 2,
     "lim": 6,
     "loot": 8418
+   },
+   {
+    "tag": "#GLCVPCCQ2",
+    "name": "Ragnar",
+    "a": 1,
+    "lim": 5,
+    "loot": 2615
    }
   ]
  },

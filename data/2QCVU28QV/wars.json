@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 61,
-   "pct": 86.24,
-   "attacks": 22
+   "stars": 64,
+   "pct": 90.24,
+   "attacks": 23
   },
   "them": {
    "tag": "#CU8YQYCG",
@@ -326,7 +326,19 @@
     "name": "Gzuzvonnazareth",
     "th": 19,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#UCGCGY0Q",
+      "dn": "DELTA",
+      "dpos": 16,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 37,
+      "n": 3,
+      "dur": 134
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -581,7 +593,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T13:27:30Z"
+  "snap": "2026-12-19T13:32:30Z"
  },
  {
   "id": "war_20261215T214350Z_U0CUGJR",
