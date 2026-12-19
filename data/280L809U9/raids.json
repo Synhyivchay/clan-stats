@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 521396,
+  "loot": 534393,
   "raids": 6,
-  "attacks": 130,
-  "districts": 46,
+  "attacks": 133,
+  "districts": 47,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -152,6 +152,13 @@
     "loot": 16067
    },
    {
+    "tag": "#GLCVPCCQ2",
+    "name": "Ragnar",
+    "a": 4,
+    "lim": 6,
+    "loot": 15612
+   },
+   {
     "tag": "#GGG809VPU",
     "name": "Ратмир",
     "a": 6,
@@ -171,13 +178,6 @@
     "a": 2,
     "lim": 6,
     "loot": 8418
-   },
-   {
-    "tag": "#GLCVPCCQ2",
-    "name": "Ragnar",
-    "a": 1,
-    "lim": 5,
-    "loot": 2615
    }
   ]
  },
