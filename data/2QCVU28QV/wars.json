@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 65,
-   "pct": 90.48,
-   "attacks": 24
+   "stars": 68,
+   "pct": 94.48,
+   "attacks": 25
   },
   "them": {
    "tag": "#CU8YQYCG",
@@ -373,7 +373,19 @@
     "name": "Hattrickser",
     "th": 19,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q88P9PP",
+      "dn": "DoggyBelly",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 40,
+      "n": 3,
+      "dur": 104
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -604,7 +616,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T14:27:30Z"
+  "snap": "2026-12-19T14:32:30Z"
  },
  {
   "id": "war_20261215T214350Z_U0CUGJR",
