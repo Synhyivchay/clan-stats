@@ -15,16 +15,16 @@
    "level": 27,
    "stars": 75,
    "pct": 100.0,
-   "attacks": 36
+   "attacks": 37
   },
   "them": {
    "tag": "#CU8YQYCG",
    "name": "Ninja Killers",
    "badge": "https://api-assets.clashofclans.com/badges/200/-JrqRl3_iwp88VkdMdBPQ1ix7c2XZMSqJQ4T_hIVAOE.png",
    "level": 33,
-   "stars": 63,
-   "pct": 87.44,
-   "attacks": 29
+   "stars": 65,
+   "pct": 91.24,
+   "attacks": 30
   },
   "members": [
    {
@@ -67,7 +67,19 @@
     "name": "Rudi",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QPQPR9LR",
+      "dn": "Van Hohenheim",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 91,
+      "o": 66,
+      "n": 0,
+      "dur": 156
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -502,9 +514,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 95
     }
    },
    {
@@ -742,7 +754,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T22:53:00Z"
+  "snap": "2026-12-19T22:58:00Z"
  },
  {
   "id": "war_20261215T214350Z_U0CUGJR",
