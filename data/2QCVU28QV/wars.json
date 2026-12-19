@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 75,
    "pct": 100.0,
-   "attacks": 44
+   "attacks": 45
   },
   "them": {
    "tag": "#CU8YQYCG",
@@ -756,7 +756,19 @@
     "name": "Noah",
     "th": 19,
     "pos": 23,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2RULR8G2",
+      "dn": "Mr. Amadio",
+      "dpos": 17,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 76,
+      "n": 0,
+      "dur": 82
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -834,7 +846,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T23:08:00Z"
+  "snap": "2026-12-19T23:13:00Z"
  },
  {
   "id": "war_20261215T214350Z_U0CUGJR",
