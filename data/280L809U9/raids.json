@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 452028,
+  "loot": 461608,
   "raids": 5,
-  "attacks": 109,
-  "districts": 37,
+  "attacks": 111,
+  "districts": 38,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -136,6 +136,13 @@
     "a": 6,
     "lim": 6,
     "loot": 16067
+   },
+   {
+    "tag": "#LV9VQJ8GP",
+    "name": "Фалирит",
+    "a": 2,
+    "lim": 6,
+    "loot": 9580
    },
    {
     "tag": "#Y9YQV8CUR",
