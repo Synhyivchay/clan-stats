@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 12,
-   "pct": 20.0,
-   "attacks": 4
+   "stars": 18,
+   "pct": 30.0,
+   "attacks": 6
   },
   "them": {
    "tag": "#2GU8G8UGR",
@@ -67,6 +67,17 @@
       "o": 13,
       "n": 3,
       "dur": 134
+     },
+     {
+      "d": "#2P0909RLR",
+      "dn": "Coolerud",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 16,
+      "n": 3,
+      "dur": 157
      }
     ],
     "def": {
@@ -127,6 +138,17 @@
       "o": 14,
       "n": 3,
       "dur": 120
+     },
+     {
+      "d": "#LJ89YCJ9",
+      "dn": "powning emil",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 17,
+      "n": 3,
+      "dur": 133
      }
     ],
     "def": {
@@ -316,7 +338,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T21:33:00Z"
+  "snap": "2026-12-19T21:38:00Z"
  },
  {
   "id": "war_20261216T211650Z_2G9R8R9CL",
