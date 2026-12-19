@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 72,
-   "pct": 98.72,
-   "attacks": 28
+   "stars": 73,
+   "pct": 99.08,
+   "attacks": 29
   },
   "them": {
    "tag": "#CU8YQYCG",
@@ -79,7 +79,19 @@
     "name": "アイドル",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YRUJPRGL",
+      "dn": "Imperat0r",
+      "dpos": 19,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 56,
+      "n": 1,
+      "dur": 140
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -650,7 +662,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T21:18:00Z"
+  "snap": "2026-12-19T21:23:00Z"
  },
  {
   "id": "war_20261215T214350Z_U0CUGJR",
