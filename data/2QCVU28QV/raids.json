@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 405052,
+  "loot": 414887,
   "raids": 5,
-  "attacks": 89,
-  "districts": 36,
+  "attacks": 91,
+  "districts": 37,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -89,6 +89,13 @@
     "loot": 22325
    },
    {
+    "tag": "#LRV88C0RQ",
+    "name": "Bigmac's sohn",
+    "a": 6,
+    "lim": 6,
+    "loot": 22225
+   },
+   {
     "tag": "#LG8YC2Y92",
     "name": "Kingdingeling",
     "a": 4,
@@ -108,13 +115,6 @@
     "a": 6,
     "lim": 6,
     "loot": 20479
-   },
-   {
-    "tag": "#LRV88C0RQ",
-    "name": "Bigmac's sohn",
-    "a": 4,
-    "lim": 6,
-    "loot": 12390
    },
    {
     "tag": "#2RJ9YL8Y0",
