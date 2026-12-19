@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 404983,
+  "loot": 410513,
   "raids": 5,
-  "attacks": 89,
+  "attacks": 90,
   "districts": 36,
   "offReward": 0,
   "defReward": 0,
@@ -110,18 +110,18 @@
     "loot": 20244
    },
    {
+    "tag": "#QU0QU0Q80",
+    "name": "Dream®",
+    "a": 3,
+    "lim": 6,
+    "loot": 17244
+   },
+   {
     "tag": "#QUULVGRYQ",
     "name": "MR.KING",
     "a": 3,
     "lim": 6,
     "loot": 12302
-   },
-   {
-    "tag": "#QU0QU0Q80",
-    "name": "Dream®",
-    "a": 2,
-    "lim": 6,
-    "loot": 11714
    },
    {
     "tag": "#9P28CV0L0",
