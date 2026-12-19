@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 480816,
+  "loot": 486302,
   "raids": 5,
-  "attacks": 115,
-  "districts": 41,
+  "attacks": 118,
+  "districts": 44,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -157,6 +157,13 @@
     "a": 2,
     "lim": 6,
     "loot": 8418
+   },
+   {
+    "tag": "#GGG809VPU",
+    "name": "Ратмир",
+    "a": 3,
+    "lim": 6,
+    "loot": 5486
    },
    {
     "tag": "#2P0JQ09CY",
