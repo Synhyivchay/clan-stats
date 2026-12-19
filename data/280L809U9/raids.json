@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 534393,
+  "loot": 542399,
   "raids": 6,
-  "attacks": 133,
-  "districts": 47,
+  "attacks": 135,
+  "districts": 48,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -89,6 +89,13 @@
     "loot": 23906
    },
    {
+    "tag": "#GLCVPCCQ2",
+    "name": "Ragnar",
+    "a": 6,
+    "lim": 6,
+    "loot": 23618
+   },
+   {
     "tag": "#LC8Y8VP9Y",
     "name": "тренер боря",
     "a": 6,
@@ -150,13 +157,6 @@
     "a": 6,
     "lim": 6,
     "loot": 16067
-   },
-   {
-    "tag": "#GLCVPCCQ2",
-    "name": "Ragnar",
-    "a": 4,
-    "lim": 6,
-    "loot": 15612
    },
    {
     "tag": "#GGG809VPU",

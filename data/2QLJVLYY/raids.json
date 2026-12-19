@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 428568,
+  "loot": 434373,
   "raids": 5,
-  "attacks": 94,
+  "attacks": 95,
   "districts": 38,
   "offReward": 0,
   "defReward": 0,
@@ -117,18 +117,18 @@
     "loot": 20244
    },
    {
+    "tag": "#QUGLJVJP9",
+    "name": "ТЕЛЕПУЗИК",
+    "a": 4,
+    "lim": 6,
+    "loot": 17571
+   },
+   {
     "tag": "#QUULVGRYQ",
     "name": "MR.KING",
     "a": 3,
     "lim": 6,
     "loot": 12302
-   },
-   {
-    "tag": "#QUGLJVJP9",
-    "name": "ТЕЛЕПУЗИК",
-    "a": 3,
-    "lim": 6,
-    "loot": 11766
    },
    {
     "tag": "#9P28CV0L0",
