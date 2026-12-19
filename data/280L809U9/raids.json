@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 493652,
-  "raids": 5,
-  "attacks": 121,
-  "districts": 44,
+  "loot": 505036,
+  "raids": 6,
+  "attacks": 125,
+  "districts": 45,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -145,6 +145,13 @@
     "loot": 16067
    },
    {
+    "tag": "#2P0JQ09CY",
+    "name": "grootich",
+    "a": 5,
+    "lim": 6,
+    "loot": 13844
+   },
+   {
     "tag": "#GGG809VPU",
     "name": "Ратмир",
     "a": 6,
@@ -164,13 +171,6 @@
     "a": 2,
     "lim": 6,
     "loot": 8418
-   },
-   {
-    "tag": "#2P0JQ09CY",
-    "name": "grootich",
-    "a": 1,
-    "lim": 5,
-    "loot": 2460
    }
   ]
  },
