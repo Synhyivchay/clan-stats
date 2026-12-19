@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 9,
-   "pct": 15.0,
-   "attacks": 3
+   "stars": 12,
+   "pct": 20.0,
+   "attacks": 4
   },
   "them": {
    "tag": "#2GU8G8UGR",
@@ -164,7 +164,19 @@
     "name": "Super Men",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GRUQ8JV9",
+      "dn": "Anders",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 15,
+      "n": 3,
+      "dur": 115
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -304,7 +316,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T21:28:00Z"
+  "snap": "2026-12-19T21:33:00Z"
  },
  {
   "id": "war_20261216T211650Z_2G9R8R9CL",
