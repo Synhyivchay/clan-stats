@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 75,
    "pct": 100.0,
-   "attacks": 32
+   "attacks": 34
   },
   "them": {
    "tag": "#CU8YQYCG",
@@ -547,7 +547,30 @@
     "name": "Lennart",
     "th": 19,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QPQPR9LR",
+      "dn": "Van Hohenheim",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 62,
+      "n": 0,
+      "dur": 139
+     },
+     {
+      "d": "#8JYGJUPJ",
+      "dn": "Jester345",
+      "dpos": 2,
+      "dth": 19,
+      "s": 2,
+      "p": 87,
+      "o": 63,
+      "n": 0,
+      "dur": 134
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -696,7 +719,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T22:28:00Z"
+  "snap": "2026-12-19T22:33:00Z"
  },
  {
   "id": "war_20261215T214350Z_U0CUGJR",

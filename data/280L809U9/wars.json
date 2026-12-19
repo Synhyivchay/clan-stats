@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 6,
-   "pct": 10.0,
-   "attacks": 2
+   "stars": 9,
+   "pct": 15.0,
+   "attacks": 3
   },
   "them": {
    "tag": "#U00VCYVJ",
@@ -116,7 +116,19 @@
     "name": "DimagFM",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QC0C80UC9",
+      "dn": "SHALTING-JAHID",
+      "dpos": 7,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 5,
+      "n": 3,
+      "dur": 91
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -291,7 +303,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T22:28:00Z"
+  "snap": "2026-12-19T22:33:00Z"
  },
  {
   "id": "war_20261216T214500Z_2Y992CRG2",
