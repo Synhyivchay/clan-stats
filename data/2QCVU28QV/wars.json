@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 75,
    "pct": 100.0,
-   "attacks": 34
+   "attacks": 35
   },
   "them": {
    "tag": "#CU8YQYCG",
@@ -629,7 +629,19 @@
     "name": "Leon",
     "th": 19,
     "pos": 22,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QPQPR9LR",
+      "dn": "Van Hohenheim",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 86,
+      "o": 64,
+      "n": 0,
+      "dur": 128
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -719,7 +731,7 @@
     }
    }
   ],
-  "snap": "2026-12-19T22:38:00Z"
+  "snap": "2026-12-19T22:43:00Z"
  },
  {
   "id": "war_20261215T214350Z_U0CUGJR",
