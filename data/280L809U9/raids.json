@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 748952,
+  "loot": 752249,
   "raids": 9,
-  "attacks": 181,
-  "districts": 66,
+  "attacks": 182,
+  "districts": 67,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -227,6 +227,13 @@
     "a": 1,
     "lim": 5,
     "loot": 3465
+   },
+   {
+    "tag": "#LGRVJULJJ",
+    "name": "DimagFM",
+    "a": 1,
+    "lim": 6,
+    "loot": 3297
    }
   ]
  },
