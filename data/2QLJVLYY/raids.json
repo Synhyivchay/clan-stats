@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 705472,
-  "raids": 7,
-  "attacks": 158,
-  "districts": 62,
+  "loot": 716045,
+  "raids": 8,
+  "attacks": 160,
+  "districts": 64,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -66,6 +66,13 @@
     "a": 6,
     "lim": 6,
     "loot": 29329
+   },
+   {
+    "tag": "#Q89CLY00Y",
+    "name": "JOVI",
+    "a": 6,
+    "lim": 6,
+    "loot": 28418
    },
    {
     "tag": "#QUGLJVJP9",
@@ -185,13 +192,6 @@
     "a": 6,
     "lim": 6,
     "loot": 19154
-   },
-   {
-    "tag": "#Q89CLY00Y",
-    "name": "JOVI",
-    "a": 4,
-    "lim": 6,
-    "loot": 17845
    },
    {
     "tag": "#GJY0R0JCJ",
