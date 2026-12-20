@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 27,
-   "pct": 49.15,
-   "attacks": 11
+   "stars": 30,
+   "pct": 54.15,
+   "attacks": 12
   },
   "them": {
    "tag": "#U00VCYVJ",
@@ -375,7 +375,19 @@
     "name": "Артур",
     "th": 13,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#R28UJ2YGY",
+      "dn": "Cab's",
+      "dpos": 19,
+      "dth": 13,
+      "s": 3,
+      "p": 100,
+      "o": 16,
+      "n": 3,
+      "dur": 75
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -395,7 +407,7 @@
     }
    }
   ],
-  "snap": "2026-12-20T04:33:13Z"
+  "snap": "2026-12-20T04:38:13Z"
  },
  {
   "id": "war_20261216T214500Z_2Y992CRG2",
