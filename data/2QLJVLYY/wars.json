@@ -15,7 +15,7 @@
    "level": 34,
    "stars": 60,
    "pct": 100.0,
-   "attacks": 33
+   "attacks": 39
   },
   "them": {
    "tag": "#2GU8G8UGR",
@@ -137,7 +137,30 @@
     "name": "000Sergey000",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PUUPRQGY",
+      "dn": "Skuggan",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 7,
+      "o": 73,
+      "n": 0,
+      "dur": 5
+     },
+     {
+      "d": "#LJ89YCJ9",
+      "dn": "powning emil",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 14,
+      "o": 74,
+      "n": 0,
+      "dur": 21
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -149,7 +172,30 @@
     "name": "000Roma000",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PUUPRQGY",
+      "dn": "Skuggan",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 7,
+      "o": 71,
+      "n": 0,
+      "dur": 5
+     },
+     {
+      "d": "#LJ89YCJ9",
+      "dn": "powning emil",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 14,
+      "o": 72,
+      "n": 0,
+      "dur": 13
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -430,7 +476,30 @@
     "name": "Relax",
     "th": 18,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PUUPRQGY",
+      "dn": "Skuggan",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 3,
+      "o": 75,
+      "n": 0,
+      "dur": 5
+     },
+     {
+      "d": "#LJ89YCJ9",
+      "dn": "powning emil",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 5,
+      "o": 76,
+      "n": 0,
+      "dur": 7
+     }
+    ],
     "def": {
      "n": 3,
      "s": 3,
@@ -648,7 +717,7 @@
     }
    }
   ],
-  "snap": "2026-12-20T19:33:21Z"
+  "snap": "2026-12-20T19:38:21Z"
  },
  {
   "id": "war_20261216T211650Z_2G9R8R9CL",
