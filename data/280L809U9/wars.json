@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 43,
-   "pct": 77.4,
-   "attacks": 17
+   "stars": 46,
+   "pct": 82.4,
+   "attacks": 18
   },
   "them": {
    "tag": "#U00VCYVJ",
@@ -115,7 +115,19 @@
     "name": "Partizan",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YQGCLCCLG",
+      "dn": "SHALTING-Sakib",
+      "dpos": 9,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 24,
+      "n": 3,
+      "dur": 76
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -464,7 +476,7 @@
     }
    }
   ],
-  "snap": "2026-12-20T09:56:41Z"
+  "snap": "2026-12-20T10:01:41Z"
  },
  {
   "id": "war_20261216T214500Z_2Y992CRG2",
