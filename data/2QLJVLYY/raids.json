@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 638784,
+  "loot": 649220,
   "raids": 7,
-  "attacks": 142,
-  "districts": 56,
+  "attacks": 145,
+  "districts": 57,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -117,6 +117,13 @@
     "loot": 24929
    },
    {
+    "tag": "#LLUP8P8L0",
+    "name": "sleace",
+    "a": 6,
+    "lim": 6,
+    "loot": 24780
+   },
+   {
     "tag": "#2LCGCPR80",
     "name": "NumTorum",
     "a": 6,
@@ -171,13 +178,6 @@
     "a": 6,
     "lim": 6,
     "loot": 16958
-   },
-   {
-    "tag": "#LLUP8P8L0",
-    "name": "sleace",
-    "a": 3,
-    "lim": 6,
-    "loot": 14344
    },
    {
     "tag": "#YRYYYGY90",
