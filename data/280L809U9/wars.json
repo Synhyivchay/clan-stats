@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 20,
-   "pct": 37.65,
-   "attacks": 8
+   "stars": 27,
+   "pct": 49.15,
+   "attacks": 11
   },
   "them": {
    "tag": "#U00VCYVJ",
@@ -43,6 +43,17 @@
       "o": 12,
       "n": 3,
       "dur": 110
+     },
+     {
+      "d": "#PG29RRJG0",
+      "dn": "SHARIF ROK",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 13,
+      "n": 3,
+      "dur": 77
      }
     ],
     "def": {
@@ -329,7 +340,30 @@
     "name": "XAOC",
     "th": 17,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#R0GPRVQYL",
+      "dn": "Chief `s",
+      "dpos": 18,
+      "dth": 12,
+      "s": 3,
+      "p": 100,
+      "o": 14,
+      "n": 3,
+      "dur": 74
+     },
+     {
+      "d": "#GVRVUGUQ8",
+      "dn": "MD",
+      "dpos": 17,
+      "dth": 15,
+      "s": 3,
+      "p": 100,
+      "o": 15,
+      "n": 1,
+      "dur": 75
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -361,7 +395,7 @@
     }
    }
   ],
-  "snap": "2026-12-20T04:28:13Z"
+  "snap": "2026-12-20T04:33:13Z"
  },
  {
   "id": "war_20261216T214500Z_2Y992CRG2",
