@@ -15,7 +15,7 @@
    "level": 34,
    "stars": 60,
    "pct": 100.0,
-   "attacks": 30
+   "attacks": 32
   },
   "them": {
    "tag": "#2GU8G8UGR",
@@ -536,7 +536,30 @@
     "name": "JOVI",
     "th": 15,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PUUPRQGY",
+      "dn": "Skuggan",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 3,
+      "o": 66,
+      "n": 0,
+      "dur": 13
+     },
+     {
+      "d": "#LJ89YCJ9",
+      "dn": "powning emil",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 7,
+      "o": 67,
+      "n": 0,
+      "dur": 27
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -614,7 +637,7 @@
     }
    }
   ],
-  "snap": "2026-12-20T16:48:21Z"
+  "snap": "2026-12-20T16:53:21Z"
  },
  {
   "id": "war_20261216T211650Z_2G9R8R9CL",
