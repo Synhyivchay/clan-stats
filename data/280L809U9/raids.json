@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 634523,
+  "loot": 640988,
   "raids": 7,
-  "attacks": 158,
-  "districts": 56,
+  "attacks": 160,
+  "districts": 57,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -103,6 +103,13 @@
     "loot": 23906
    },
    {
+    "tag": "#GC0V2V2Y0",
+    "name": "sgrassi",
+    "a": 6,
+    "lim": 6,
+    "loot": 23766
+   },
+   {
     "tag": "#GLCVPCCQ2",
     "name": "Ragnar",
     "a": 6,
@@ -157,13 +164,6 @@
     "a": 6,
     "lim": 6,
     "loot": 18413
-   },
-   {
-    "tag": "#GC0V2V2Y0",
-    "name": "sgrassi",
-    "a": 4,
-    "lim": 6,
-    "loot": 17301
    },
    {
     "tag": "#2P0JQ09CY",
