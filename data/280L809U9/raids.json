@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 720249,
+  "loot": 723714,
   "raids": 9,
-  "attacks": 175,
+  "attacks": 176,
   "districts": 64,
   "offReward": 0,
   "defReward": 0,
@@ -220,6 +220,13 @@
     "a": 2,
     "lim": 6,
     "loot": 8418
+   },
+   {
+    "tag": "#L2V9L2PUR",
+    "name": "veefy",
+    "a": 1,
+    "lim": 5,
+    "loot": 3465
    }
   ]
  },
