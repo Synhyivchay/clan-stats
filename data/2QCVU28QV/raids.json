@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 676330,
+  "loot": 684391,
   "raids": 8,
-  "attacks": 149,
-  "districts": 61,
+  "attacks": 151,
+  "districts": 62,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -189,9 +189,9 @@
    {
     "tag": "#PJP0008CV",
     "name": "AnoNymous",
-    "a": 1,
-    "lim": 5,
-    "loot": 3900
+    "a": 3,
+    "lim": 6,
+    "loot": 11961
    }
   ]
  },
