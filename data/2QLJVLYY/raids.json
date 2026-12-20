@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 677239,
+  "loot": 687627,
   "raids": 7,
-  "attacks": 151,
-  "districts": 59,
+  "attacks": 154,
+  "districts": 60,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -159,6 +159,13 @@
     "loot": 23533
    },
    {
+    "tag": "#QL0J0RY8Q",
+    "name": "Pudge",
+    "a": 6,
+    "lim": 6,
+    "loot": 22316
+   },
+   {
     "tag": "#YRQQ80QQ",
     "name": "nurik",
     "a": 6,
@@ -185,13 +192,6 @@
     "a": 6,
     "lim": 6,
     "loot": 16958
-   },
-   {
-    "tag": "#QL0J0RY8Q",
-    "name": "Pudge",
-    "a": 3,
-    "lim": 6,
-    "loot": 11928
    }
   ]
  },
