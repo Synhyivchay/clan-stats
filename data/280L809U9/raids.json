@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 680341,
+  "loot": 684784,
   "raids": 8,
-  "attacks": 167,
-  "districts": 60,
+  "attacks": 168,
+  "districts": 61,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -31,6 +31,13 @@
     "a": 6,
     "lim": 6,
     "loot": 31119
+   },
+   {
+    "tag": "#Y9YQV8CUR",
+    "name": "GURU RANDHAWA",
+    "a": 6,
+    "lim": 6,
+    "loot": 29790
    },
    {
     "tag": "#QQULV8JLR",
@@ -73,13 +80,6 @@
     "a": 6,
     "lim": 6,
     "loot": 25852
-   },
-   {
-    "tag": "#Y9YQV8CUR",
-    "name": "GURU RANDHAWA",
-    "a": 5,
-    "lim": 6,
-    "loot": 25347
    },
    {
     "tag": "#2Q8JLJGCJ",
