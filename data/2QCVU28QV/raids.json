@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 576381,
+  "loot": 581247,
   "raids": 7,
-  "attacks": 124,
-  "districts": 52,
+  "attacks": 126,
+  "districts": 53,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -157,6 +157,13 @@
     "a": 6,
     "lim": 6,
     "loot": 20479
+   },
+   {
+    "tag": "#9U20UCLV2",
+    "name": "LokiPhil",
+    "a": 2,
+    "lim": 6,
+    "loot": 4866
    }
   ]
  },

@@ -15,7 +15,7 @@
    "level": 25,
    "stars": 56,
    "pct": 94.45,
-   "attacks": 22
+   "attacks": 24
   },
   "them": {
    "tag": "#U00VCYVJ",
@@ -103,7 +103,30 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#99PJGJLJV",
+      "dn": "IM SHAMIM",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 20,
+      "o": 32,
+      "n": 0,
+      "dur": 19
+     },
+     {
+      "d": "#GGQQPPLV0",
+      "dn": "Ruham79",
+      "dpos": 6,
+      "dth": 18,
+      "s": 1,
+      "p": 10,
+      "o": 33,
+      "n": 0,
+      "dur": 10
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -521,7 +544,7 @@
     }
    }
   ],
-  "snap": "2026-12-20T19:53:21Z"
+  "snap": "2026-12-20T19:58:21Z"
  },
  {
   "id": "war_20261216T214500Z_2Y992CRG2",
