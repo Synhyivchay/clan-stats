@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 562553,
+  "loot": 567283,
   "raids": 6,
-  "attacks": 123,
+  "attacks": 124,
   "districts": 50,
   "offReward": 0,
   "defReward": 0,
@@ -152,18 +152,18 @@
     "loot": 19154
    },
    {
+    "tag": "#YCU8JR28U",
+    "name": "SHANARA",
+    "a": 3,
+    "lim": 6,
+    "loot": 12054
+   },
+   {
     "tag": "#YRYYYGY90",
     "name": "naik",
     "a": 3,
     "lim": 6,
     "loot": 11985
-   },
-   {
-    "tag": "#YCU8JR28U",
-    "name": "SHANARA",
-    "a": 2,
-    "lim": 6,
-    "loot": 7324
    }
   ]
  },

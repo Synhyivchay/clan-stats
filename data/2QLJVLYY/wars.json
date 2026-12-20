@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 29,
-   "pct": 52.05,
-   "attacks": 11
+   "stars": 35,
+   "pct": 62.05,
+   "attacks": 13
   },
   "them": {
    "tag": "#2GU8G8UGR",
@@ -245,7 +245,30 @@
     "name": "Разрушитель",
     "th": 18,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#P8G0L99",
+      "dn": "janzeK",
+      "dpos": 13,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 26,
+      "n": 3,
+      "dur": 144
+     },
+     {
+      "d": "#G89VYUGG",
+      "dn": "Anders micro",
+      "dpos": 14,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 27,
+      "n": 3,
+      "dur": 166
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -395,7 +418,7 @@
     }
    }
   ],
-  "snap": "2026-12-20T06:53:13Z"
+  "snap": "2026-12-20T06:58:13Z"
  },
  {
   "id": "war_20261216T211650Z_2G9R8R9CL",
