@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 47,
-   "pct": 84.4,
-   "attacks": 21
+   "stars": 48,
+   "pct": 84.65,
+   "attacks": 22
   },
   "them": {
    "tag": "#2GU8G8UGR",
@@ -78,6 +78,17 @@
       "o": 30,
       "n": 2,
       "dur": 99
+     },
+     {
+      "d": "#9UYY0CJG",
+      "dn": "Bengan",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 55,
+      "n": 1,
+      "dur": 120
      }
     ],
     "def": {
@@ -510,7 +521,7 @@
     }
    }
   ],
-  "snap": "2026-12-20T11:31:41Z"
+  "snap": "2026-12-20T11:41:41Z"
  },
  {
   "id": "war_20261216T211650Z_2G9R8R9CL",
