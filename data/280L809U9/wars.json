@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 15,
-   "pct": 28.2,
-   "attacks": 6
+   "stars": 17,
+   "pct": 32.65,
+   "attacks": 7
   },
   "them": {
    "tag": "#U00VCYVJ",
@@ -269,6 +269,17 @@
       "o": 10,
       "n": 2,
       "dur": 67
+     },
+     {
+      "d": "#G882VUGLQ",
+      "dn": "RJ Riyan",
+      "dpos": 14,
+      "dth": 16,
+      "s": 2,
+      "p": 89,
+      "o": 11,
+      "n": 2,
+      "dur": 80
      }
     ],
     "def": {
@@ -338,7 +349,7 @@
     }
    }
   ],
-  "snap": "2026-12-20T01:23:00Z"
+  "snap": "2026-12-20T01:28:00Z"
  },
  {
   "id": "war_20261216T214500Z_2Y992CRG2",
