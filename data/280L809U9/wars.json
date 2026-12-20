@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 51,
-   "pct": 89.15,
-   "attacks": 20
+   "stars": 54,
+   "pct": 94.15,
+   "attacks": 21
   },
   "them": {
    "tag": "#U00VCYVJ",
@@ -302,7 +302,19 @@
     "name": "Begbus",
     "th": 16,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GRY9Q8UV8",
+      "dn": "sohid",
+      "dpos": 13,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 30,
+      "n": 3,
+      "dur": 95
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -498,7 +510,7 @@
     }
    }
   ],
-  "snap": "2026-12-20T18:33:21Z"
+  "snap": "2026-12-20T18:43:21Z"
  },
  {
   "id": "war_20261216T214500Z_2Y992CRG2",
