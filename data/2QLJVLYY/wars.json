@@ -14,8 +14,8 @@
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
    "stars": 46,
-   "pct": 82.55,
-   "attacks": 19
+   "pct": 84.25,
+   "attacks": 20
   },
   "them": {
    "tag": "#2GU8G8UGR",
@@ -43,6 +43,17 @@
       "o": 47,
       "n": 3,
       "dur": 147
+     },
+     {
+      "d": "#9UYY0CJG",
+      "dn": "Bengan",
+      "dpos": 9,
+      "dth": 19,
+      "s": 2,
+      "p": 95,
+      "o": 49,
+      "n": 0,
+      "dur": 180
      }
     ],
     "def": {
@@ -488,7 +499,7 @@
     }
    }
   ],
-  "snap": "2026-12-20T10:01:41Z"
+  "snap": "2026-12-20T10:06:41Z"
  },
  {
   "id": "war_20261216T211650Z_2G9R8R9CL",
