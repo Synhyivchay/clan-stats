@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 757034,
+  "loot": 762582,
   "raids": 9,
-  "attacks": 183,
-  "districts": 67,
+  "attacks": 184,
+  "districts": 68,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -215,18 +215,18 @@
     "loot": 16067
    },
    {
+    "tag": "#LGRVJULJJ",
+    "name": "DimagFM",
+    "a": 3,
+    "lim": 6,
+    "loot": 13630
+   },
+   {
     "tag": "#GGG809VPU",
     "name": "Ратмир",
     "a": 6,
     "lim": 6,
     "loot": 12836
-   },
-   {
-    "tag": "#LGRVJULJJ",
-    "name": "DimagFM",
-    "a": 2,
-    "lim": 6,
-    "loot": 8082
    },
    {
     "tag": "#L2V9L2PUR",
