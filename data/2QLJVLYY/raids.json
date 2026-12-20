@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 603921,
-  "raids": 6,
-  "attacks": 134,
-  "districts": 53,
+  "loot": 608368,
+  "raids": 7,
+  "attacks": 135,
+  "districts": 54,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -175,9 +175,9 @@
    {
     "tag": "#LJQU0Q0VV",
     "name": "Azek",
-    "a": 1,
-    "lim": 5,
-    "loot": 4410
+    "a": 2,
+    "lim": 6,
+    "loot": 8857
    }
   ]
  },
