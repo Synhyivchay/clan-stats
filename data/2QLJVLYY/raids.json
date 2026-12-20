@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 608368,
+  "loot": 624440,
   "raids": 7,
-  "attacks": 135,
-  "districts": 54,
+  "attacks": 139,
+  "districts": 55,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -110,6 +110,13 @@
     "loot": 25297
    },
    {
+    "tag": "#LJQU0Q0VV",
+    "name": "Azek",
+    "a": 6,
+    "lim": 6,
+    "loot": 24929
+   },
+   {
     "tag": "#2LCGCPR80",
     "name": "NumTorum",
     "a": 6,
@@ -171,13 +178,6 @@
     "a": 3,
     "lim": 6,
     "loot": 11985
-   },
-   {
-    "tag": "#LJQU0Q0VV",
-    "name": "Azek",
-    "a": 2,
-    "lim": 6,
-    "loot": 8857
    }
   ]
  },
