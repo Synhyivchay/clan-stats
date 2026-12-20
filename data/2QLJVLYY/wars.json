@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 51,
-   "pct": 89.65,
-   "attacks": 23
+   "stars": 52,
+   "pct": 90.05,
+   "attacks": 24
   },
   "them": {
    "tag": "#2GU8G8UGR",
@@ -208,7 +208,19 @@
     "name": "SHANARA",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#82VQ22GP",
+      "dn": "Abow",
+      "dpos": 19,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 59,
+      "n": 1,
+      "dur": 64
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -533,7 +545,7 @@
     }
    }
   ],
-  "snap": "2026-12-20T13:36:41Z"
+  "snap": "2026-12-20T14:28:21Z"
  },
  {
   "id": "war_20261216T211650Z_2G9R8R9CL",
