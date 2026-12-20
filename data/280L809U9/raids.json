@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 752249,
+  "loot": 757034,
   "raids": 9,
-  "attacks": 182,
+  "attacks": 183,
   "districts": 67,
   "offReward": 0,
   "defReward": 0,
@@ -222,18 +222,18 @@
     "loot": 12836
    },
    {
+    "tag": "#LGRVJULJJ",
+    "name": "DimagFM",
+    "a": 2,
+    "lim": 6,
+    "loot": 8082
+   },
+   {
     "tag": "#L2V9L2PUR",
     "name": "veefy",
     "a": 1,
     "lim": 5,
     "loot": 3465
-   },
-   {
-    "tag": "#LGRVJULJJ",
-    "name": "DimagFM",
-    "a": 1,
-    "lim": 6,
-    "loot": 3297
    }
   ]
  },

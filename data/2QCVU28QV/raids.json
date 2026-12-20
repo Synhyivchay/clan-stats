@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 601129,
+  "loot": 612256,
   "raids": 8,
-  "attacks": 130,
-  "districts": 54,
+  "attacks": 132,
+  "districts": 55,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -164,6 +164,13 @@
     "a": 6,
     "lim": 6,
     "loot": 20479
+   },
+   {
+    "tag": "#PYYCP9JY",
+    "name": "ExXtrAkkT",
+    "a": 2,
+    "lim": 6,
+    "loot": 11127
    }
   ]
  },
