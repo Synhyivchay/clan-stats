@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 512422,
+  "loot": 518517,
   "raids": 7,
-  "attacks": 112,
+  "attacks": 113,
   "districts": 47,
   "offReward": 0,
   "defReward": 0,
@@ -40,6 +40,13 @@
     "loot": 34448
    },
    {
+    "tag": "#G29QC0G0G",
+    "name": "Riesen_Stinker",
+    "a": 6,
+    "lim": 6,
+    "loot": 32575
+   },
+   {
     "tag": "#YQLLCGP0",
     "name": "Lennart",
     "a": 6,
@@ -59,13 +66,6 @@
     "a": 6,
     "lim": 6,
     "loot": 26781
-   },
-   {
-    "tag": "#G29QC0G0G",
-    "name": "Riesen_Stinker",
-    "a": 5,
-    "lim": 6,
-    "loot": 26480
    },
    {
     "tag": "#9CJ9U0LL",

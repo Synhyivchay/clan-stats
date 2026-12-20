@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 640988,
+  "loot": 652134,
   "raids": 7,
-  "attacks": 160,
-  "districts": 57,
+  "attacks": 162,
+  "districts": 58,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -192,6 +192,13 @@
     "a": 6,
     "lim": 6,
     "loot": 12836
+   },
+   {
+    "tag": "#QPG999QV0",
+    "name": "Dipper Painz",
+    "a": 2,
+    "lim": 6,
+    "loot": 11146
    },
    {
     "tag": "#Y9YQV8CUR",
