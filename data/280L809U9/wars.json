@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 48,
-   "pct": 84.15,
-   "attacks": 19
+   "stars": 51,
+   "pct": 89.15,
+   "attacks": 20
   },
   "them": {
    "tag": "#U00VCYVJ",
@@ -161,6 +161,17 @@
       "o": 18,
       "n": 3,
       "dur": 80
+     },
+     {
+      "d": "#GP9YYRUPU",
+      "dn": "SHARIF ROK.3",
+      "dpos": 12,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 26,
+      "n": 3,
+      "dur": 67
      }
     ],
     "def": {
@@ -487,7 +498,7 @@
     }
    }
   ],
-  "snap": "2026-12-20T12:21:41Z"
+  "snap": "2026-12-20T12:31:41Z"
  },
  {
   "id": "war_20261216T214500Z_2Y992CRG2",
