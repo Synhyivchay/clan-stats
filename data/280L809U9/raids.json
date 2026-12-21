@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 891425,
-  "raids": 10,
-  "attacks": 211,
-  "districts": 80,
+  "loot": 919690,
+  "raids": 11,
+  "attacks": 217,
+  "districts": 81,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -101,6 +101,13 @@
     "a": 6,
     "lim": 6,
     "loot": 27523
+   },
+   {
+    "tag": "#PCUY9YUYU",
+    "name": "OO REEBOK OO",
+    "a": 6,
+    "lim": 6,
+    "loot": 27265
    },
    {
     "tag": "#LVVCQ82L0",
@@ -215,6 +222,13 @@
     "loot": 21203
    },
    {
+    "tag": "#8QUG9QQ8G",
+    "name": "ReTrO",
+    "a": 4,
+    "lim": 6,
+    "loot": 19341
+   },
+   {
     "tag": "#GUPY0JL0C",
     "name": "салфетка",
     "a": 6,
@@ -243,13 +257,6 @@
     "loot": 16067
    },
    {
-    "tag": "#8QUG9QQ8G",
-    "name": "ReTrO",
-    "a": 3,
-    "lim": 6,
-    "loot": 14866
-   },
-   {
     "tag": "#LGRVJULJJ",
     "name": "DimagFM",
     "a": 3,
@@ -262,13 +269,6 @@
     "a": 6,
     "lim": 6,
     "loot": 12836
-   },
-   {
-    "tag": "#PCUY9YUYU",
-    "name": "OO REEBOK OO",
-    "a": 1,
-    "lim": 5,
-    "loot": 3475
    }
   ]
  },
