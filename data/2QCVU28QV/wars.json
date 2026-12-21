@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 35
+   "attacks": 36
   },
   "them": {
    "tag": "#29LQUPP9R",
@@ -279,7 +279,19 @@
     "name": "Bigmac's sohn",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2YRGLU2JJ",
+      "dn": "꧁J̶a̶n̶꧂",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 56,
+      "n": 0,
+      "dur": 131
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -791,7 +803,7 @@
     }
    }
   ],
-  "snap": "2026-12-21T20:07:46Z"
+  "snap": "2026-12-21T20:17:46Z"
  },
  {
   "id": "war_20261218T053238Z_CU8YQYCG",
