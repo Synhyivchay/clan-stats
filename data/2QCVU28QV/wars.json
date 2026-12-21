@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 65,
-   "pct": 73.2,
-   "attacks": 25
+   "stars": 69,
+   "pct": 79.2,
+   "attacks": 27
   },
   "them": {
    "tag": "#29LQUPP9R",
    "name": "CuarentenaBoyz",
    "badge": "https://api-assets.clashofclans.com/badges/200/valsUVqh9nK8GlhMBTI0is7L4QX-RcAU0mmcay0_Ck8.png",
    "level": 34,
-   "stars": 20,
-   "pct": 24.83,
-   "attacks": 8
+   "stars": 27,
+   "pct": 36.5,
+   "attacks": 12
   },
   "members": [
    {
@@ -34,9 +34,9 @@
     "pos": 1,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -44,11 +44,23 @@
     "name": "Riesen_Stinker",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8C2VR0UQY",
+      "dn": "SirJairo",
+      "dpos": 17,
+      "dth": 19,
+      "s": 1,
+      "p": 80,
+      "o": 35,
+      "n": 1,
+      "dur": 151
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 98
     }
    },
    {
@@ -91,6 +103,17 @@
       "o": 30,
       "n": 3,
       "dur": 140
+     },
+     {
+      "d": "#YJR02L9QL",
+      "dn": "cami",
+      "dpos": 15,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 34,
+      "n": 3,
+      "dur": 136
      }
     ],
     "def": {
@@ -247,9 +270,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 72
     }
    },
    {
@@ -553,9 +576,9 @@
     "pos": 26,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 80
     }
    },
    {
@@ -676,7 +699,7 @@
     }
    }
   ],
-  "snap": "2026-12-21T12:44:06Z"
+  "snap": "2026-12-21T15:02:46Z"
  },
  {
   "id": "war_20261218T053238Z_CU8YQYCG",
