@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 61,
-   "pct": 69.4,
-   "attacks": 23
+   "stars": 62,
+   "pct": 69.87,
+   "attacks": 24
   },
   "them": {
    "tag": "#29LQUPP9R",
@@ -104,7 +104,19 @@
     "name": "Marc",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QCLY9P0J",
+      "dn": "LucasDfc",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 32,
+      "n": 1,
+      "dur": 130
+     }
+    ],
     "def": {
      "n": 1,
      "s": 1,
@@ -653,7 +665,7 @@
     }
    }
   ],
-  "snap": "2026-12-21T12:19:06Z"
+  "snap": "2026-12-21T12:29:06Z"
  },
  {
   "id": "war_20261218T053238Z_CU8YQYCG",
