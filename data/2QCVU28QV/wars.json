@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 19,
-   "pct": 22.23,
-   "attacks": 7
+   "stars": 21,
+   "pct": 24.93,
+   "attacks": 8
   },
   "them": {
    "tag": "#29LQUPP9R",
@@ -378,7 +378,19 @@
     "name": "Ampletrex",
     "th": 19,
     "pos": 25,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2Q2CPUP0",
+      "dn": "P4blo G",
+      "dpos": 3,
+      "dth": 19,
+      "s": 2,
+      "p": 81,
+      "o": 8,
+      "n": 2,
+      "dur": 110
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -469,7 +481,7 @@
     }
    }
   ],
-  "snap": "2026-12-21T08:44:06Z"
+  "snap": "2026-12-21T08:49:06Z"
  },
  {
   "id": "war_20261218T053238Z_CU8YQYCG",
