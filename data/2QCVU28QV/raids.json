@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 751964,
+  "loot": 765739,
   "raids": 9,
-  "attacks": 167,
-  "districts": 66,
+  "attacks": 171,
+  "districts": 68,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -194,6 +194,13 @@
     "loot": 20479
    },
    {
+    "tag": "#J9VRQ882",
+    "name": "RudiV2",
+    "a": 6,
+    "lim": 6,
+    "loot": 19925
+   },
+   {
     "tag": "#RLGUULPP",
     "name": "Ampletrex",
     "a": 6,
@@ -206,13 +213,6 @@
     "a": 3,
     "lim": 6,
     "loot": 11961
-   },
-   {
-    "tag": "#J9VRQ882",
-    "name": "RudiV2",
-    "a": 2,
-    "lim": 5,
-    "loot": 6150
    }
   ]
  },
