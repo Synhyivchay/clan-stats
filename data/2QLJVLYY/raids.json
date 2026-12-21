@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 904462,
+  "loot": 919768,
   "raids": 11,
-  "attacks": 198,
-  "districts": 81,
+  "attacks": 201,
+  "districts": 83,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#P0GUJ290P",
+    "name": "алексей3",
+    "a": 6,
+    "lim": 6,
+    "loot": 34823
+   },
    {
     "tag": "#9GYVL8QQJ",
     "name": "PRO 777",
@@ -227,13 +234,6 @@
     "a": 6,
     "lim": 6,
     "loot": 21688
-   },
-   {
-    "tag": "#P0GUJ290P",
-    "name": "алексей3",
-    "a": 3,
-    "lim": 6,
-    "loot": 19517
    },
    {
     "tag": "#Q9JRVCUYY",
