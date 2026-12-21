@@ -22,9 +22,9 @@
    "name": "CuarentenaBoyz",
    "badge": "https://api-assets.clashofclans.com/badges/200/valsUVqh9nK8GlhMBTI0is7L4QX-RcAU0mmcay0_Ck8.png",
    "level": 34,
-   "stars": 14,
-   "pct": 18.17,
-   "attacks": 6
+   "stars": 17,
+   "pct": 21.5,
+   "attacks": 7
   },
   "members": [
    {
@@ -436,9 +436,9 @@
     "pos": 23,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -641,7 +641,7 @@
     }
    }
   ],
-  "snap": "2026-12-21T11:54:06Z"
+  "snap": "2026-12-21T12:04:06Z"
  },
  {
   "id": "war_20261218T053238Z_CU8YQYCG",
