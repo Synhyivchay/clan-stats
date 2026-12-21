@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 765739,
+  "loot": 790949,
   "raids": 9,
-  "attacks": 171,
-  "districts": 68,
+  "attacks": 176,
+  "districts": 71,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -101,6 +101,13 @@
     "a": 6,
     "lim": 6,
     "loot": 25377
+   },
+   {
+    "tag": "#LQQG9L82Q",
+    "name": "RudiV3",
+    "a": 5,
+    "lim": 6,
+    "loot": 25210
    },
    {
     "tag": "#PYYCP9JY",
