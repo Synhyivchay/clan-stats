@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 785905,
-  "raids": 9,
-  "attacks": 175,
-  "districts": 71,
+  "loot": 795181,
+  "raids": 10,
+  "attacks": 177,
+  "districts": 72,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -180,6 +180,13 @@
     "loot": 23533
    },
    {
+    "tag": "#YPR9QR0G8",
+    "name": "hunter",
+    "a": 5,
+    "lim": 6,
+    "loot": 23053
+   },
+   {
     "tag": "#QL0J0RY8Q",
     "name": "Pudge",
     "a": 6,
@@ -213,13 +220,6 @@
     "a": 6,
     "lim": 6,
     "loot": 16958
-   },
-   {
-    "tag": "#YPR9QR0G8",
-    "name": "hunter",
-    "a": 3,
-    "lim": 6,
-    "loot": 13777
    }
   ]
  },
