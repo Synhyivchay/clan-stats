@@ -15,16 +15,16 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 37
+   "attacks": 52
   },
   "them": {
    "tag": "#29LQUPP9R",
    "name": "CuarentenaBoyz",
    "badge": "https://api-assets.clashofclans.com/badges/200/valsUVqh9nK8GlhMBTI0is7L4QX-RcAU0mmcay0_Ck8.png",
    "level": 34,
-   "stars": 43,
-   "pct": 53.1,
-   "attacks": 20
+   "stars": 66,
+   "pct": 76.37,
+   "attacks": 30
   },
   "members": [
    {
@@ -92,9 +92,9 @@
      }
     ],
     "def": {
-     "n": 1,
-     "s": 1,
-     "p": 98
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -102,11 +102,34 @@
     "name": "Rudi",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2YRGLU2JJ",
+      "dn": "꧁J̶a̶n̶꧂",
+      "dpos": 1,
+      "dth": 19,
+      "s": 0,
+      "p": 30,
+      "o": 64,
+      "n": 0,
+      "dur": 50
+     },
+     {
+      "d": "#80GL8JPVQ",
+      "dn": "⚡fernando013⚡",
+      "dpos": 4,
+      "dth": 19,
+      "s": 1,
+      "p": 19,
+      "o": 68,
+      "n": 0,
+      "dur": 42
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -125,12 +148,23 @@
       "o": 55,
       "n": 3,
       "dur": 142
+     },
+     {
+      "d": "#80GL8JPVQ",
+      "dn": "⚡fernando013⚡",
+      "dpos": 4,
+      "dth": 19,
+      "s": 1,
+      "p": 5,
+      "o": 59,
+      "n": 0,
+      "dur": 11
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -208,7 +242,30 @@
     "name": "RudiV2",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2YRGLU2JJ",
+      "dn": "꧁J̶a̶n̶꧂",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 97,
+      "o": 61,
+      "n": 0,
+      "dur": 148
+     },
+     {
+      "d": "#JRP9V208",
+      "dn": "carlos",
+      "dpos": 2,
+      "dth": 19,
+      "s": 2,
+      "p": 88,
+      "o": 62,
+      "n": 0,
+      "dur": 139
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -222,9 +279,9 @@
     "pos": 8,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 79
     }
    },
    {
@@ -304,9 +361,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 89
     }
    },
    {
@@ -339,9 +396,9 @@
      }
     ],
     "def": {
-     "n": 1,
-     "s": 1,
-     "p": 72
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -349,11 +406,34 @@
     "name": "RudiV3",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2YRGLU2JJ",
+      "dn": "꧁J̶a̶n̶꧂",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 32,
+      "o": 69,
+      "n": 0,
+      "dur": 35
+     },
+     {
+      "d": "#80GL8JPVQ",
+      "dn": "⚡fernando013⚡",
+      "dpos": 4,
+      "dth": 19,
+      "s": 1,
+      "p": 6,
+      "o": 70,
+      "n": 0,
+      "dur": 21
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -361,7 +441,30 @@
     "name": "xXDamage",
     "th": 19,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#80GL8JPVQ",
+      "dn": "⚡fernando013⚡",
+      "dpos": 4,
+      "dth": 19,
+      "s": 1,
+      "p": 8,
+      "o": 63,
+      "n": 0,
+      "dur": 6
+     },
+     {
+      "d": "#QCLY9P0J",
+      "dn": "LucasDfc",
+      "dpos": 8,
+      "dth": 19,
+      "s": 1,
+      "p": 8,
+      "o": 65,
+      "n": 0,
+      "dur": 17
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -398,9 +501,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -408,7 +511,30 @@
     "name": "Gzuzvonnazareth",
     "th": 19,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2YRGLU2JJ",
+      "dn": "꧁J̶a̶n̶꧂",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 58,
+      "n": 0,
+      "dur": 125
+     },
+     {
+      "d": "#JRP9V208",
+      "dn": "carlos",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 60,
+      "n": 0,
+      "dur": 120
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -445,9 +571,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -572,7 +698,30 @@
     "name": "Lennart",
     "th": 19,
     "pos": 22,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2YRGLU2JJ",
+      "dn": "꧁J̶a̶n̶꧂",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 85,
+      "o": 77,
+      "n": 0,
+      "dur": 149
+     },
+     {
+      "d": "#JRP9V208",
+      "dn": "carlos",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 78,
+      "n": 0,
+      "dur": 120
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -584,7 +733,30 @@
     "name": "RudiV4",
     "th": 19,
     "pos": 23,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2YRGLU2JJ",
+      "dn": "꧁J̶a̶n̶꧂",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 30,
+      "o": 71,
+      "n": 0,
+      "dur": 40
+     },
+     {
+      "d": "#80GL8JPVQ",
+      "dn": "⚡fernando013⚡",
+      "dpos": 4,
+      "dth": 19,
+      "s": 1,
+      "p": 10,
+      "o": 72,
+      "n": 0,
+      "dur": 19
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -814,7 +986,7 @@
     }
    }
   ],
-  "snap": "2026-12-21T20:32:46Z"
+  "snap": "2026-12-21T22:35:25Z"
  },
  {
   "id": "war_20261218T053238Z_CU8YQYCG",
