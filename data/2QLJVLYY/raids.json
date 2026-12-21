@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 839687,
+  "loot": 851747,
   "raids": 10,
-  "attacks": 185,
-  "districts": 76,
+  "attacks": 188,
+  "districts": 77,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -131,6 +131,13 @@
     "loot": 26937
    },
    {
+    "tag": "#PVCPGJL9R",
+    "name": "000Roma000",
+    "a": 6,
+    "lim": 6,
+    "loot": 26835
+   },
+   {
     "tag": "#YR908CCLC",
     "name": "sridhar",
     "a": 6,
@@ -227,13 +234,6 @@
     "a": 6,
     "lim": 6,
     "loot": 16958
-   },
-   {
-    "tag": "#PVCPGJL9R",
-    "name": "000Roma000",
-    "a": 3,
-    "lim": 6,
-    "loot": 14775
    }
   ]
  },
