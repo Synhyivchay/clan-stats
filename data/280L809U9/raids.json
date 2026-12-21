@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 796723,
+  "loot": 804003,
   "raids": 9,
-  "attacks": 191,
+  "attacks": 193,
   "districts": 71,
   "offReward": 0,
   "defReward": 0,
@@ -236,18 +236,18 @@
     "loot": 12836
    },
    {
+    "tag": "#CUQYLPU",
+    "name": "ФЕРЗЬ",
+    "a": 3,
+    "lim": 5,
+    "loot": 10450
+   },
+   {
     "tag": "#L2V9L2PUR",
     "name": "veefy",
     "a": 1,
     "lim": 5,
     "loot": 3465
-   },
-   {
-    "tag": "#CUQYLPU",
-    "name": "ФЕРЗЬ",
-    "a": 1,
-    "lim": 5,
-    "loot": 3170
    }
   ]
  },
