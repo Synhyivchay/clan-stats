@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 56,
-   "pct": 62.87,
-   "attacks": 21
+   "stars": 58,
+   "pct": 66.07,
+   "attacks": 22
   },
   "them": {
    "tag": "#29LQUPP9R",
    "name": "CuarentenaBoyz",
    "badge": "https://api-assets.clashofclans.com/badges/200/valsUVqh9nK8GlhMBTI0is7L4QX-RcAU0mmcay0_Ck8.png",
    "level": 34,
-   "stars": 9,
-   "pct": 12.23,
-   "attacks": 4
+   "stars": 11,
+   "pct": 14.83,
+   "attacks": 5
   },
   "members": [
    {
@@ -130,9 +130,9 @@
     "pos": 9,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 78
     }
    },
    {
@@ -351,6 +351,17 @@
       "o": 23,
       "n": 3,
       "dur": 131
+     },
+     {
+      "d": "#PC008JVPC",
+      "dn": "UuUriel",
+      "dpos": 18,
+      "dth": 19,
+      "s": 2,
+      "p": 96,
+      "o": 27,
+      "n": 2,
+      "dur": 180
      }
     ],
     "def": {
@@ -630,7 +641,7 @@
     }
    }
   ],
-  "snap": "2026-12-21T11:29:06Z"
+  "snap": "2026-12-21T11:34:06Z"
  },
  {
   "id": "war_20261218T053238Z_CU8YQYCG",
