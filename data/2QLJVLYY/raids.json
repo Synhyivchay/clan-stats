@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 851747,
+  "loot": 855872,
   "raids": 10,
-  "attacks": 188,
+  "attacks": 189,
   "districts": 77,
   "offReward": 0,
   "defReward": 0,
@@ -17,6 +17,13 @@
     "a": 6,
     "lim": 6,
     "loot": 34679
+   },
+   {
+    "tag": "#P2GULCL8G",
+    "name": "000Sergey000",
+    "a": 6,
+    "lim": 6,
+    "loot": 33856
    },
    {
     "tag": "#9J02VCC8J",
@@ -59,13 +66,6 @@
     "a": 6,
     "lim": 6,
     "loot": 29868
-   },
-   {
-    "tag": "#P2GULCL8G",
-    "name": "000Sergey000",
-    "a": 5,
-    "lim": 6,
-    "loot": 29731
    },
    {
     "tag": "#8J09CQQQQ",
