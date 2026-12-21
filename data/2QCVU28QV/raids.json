@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 747144,
+  "loot": 751964,
   "raids": 9,
-  "attacks": 166,
+  "attacks": 167,
   "districts": 66,
   "offReward": 0,
   "defReward": 0,
@@ -210,9 +210,9 @@
    {
     "tag": "#J9VRQ882",
     "name": "RudiV2",
-    "a": 1,
+    "a": 2,
     "lim": 5,
-    "loot": 1330
+    "loot": 6150
    }
   ]
  },
