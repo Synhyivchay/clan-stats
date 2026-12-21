@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 778013,
+  "loot": 785905,
   "raids": 9,
-  "attacks": 173,
-  "districts": 70,
+  "attacks": 175,
+  "districts": 71,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -217,9 +217,9 @@
    {
     "tag": "#YPR9QR0G8",
     "name": "hunter",
-    "a": 1,
-    "lim": 5,
-    "loot": 5885
+    "a": 3,
+    "lim": 6,
+    "loot": 13777
    }
   ]
  },
