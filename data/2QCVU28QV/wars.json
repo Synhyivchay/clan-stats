@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 21,
-   "pct": 24.93,
-   "attacks": 8
+   "stars": 24,
+   "pct": 28.27,
+   "attacks": 9
   },
   "them": {
    "tag": "#29LQUPP9R",
@@ -389,6 +389,17 @@
       "o": 8,
       "n": 2,
       "dur": 110
+     },
+     {
+      "d": "#2Q8P228LL",
+      "dn": "marco",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 9,
+      "n": 3,
+      "dur": 114
      }
     ],
     "def": {
@@ -481,7 +492,7 @@
     }
    }
   ],
-  "snap": "2026-12-21T08:49:06Z"
+  "snap": "2026-12-21T08:54:06Z"
  },
  {
   "id": "war_20261218T053238Z_CU8YQYCG",
