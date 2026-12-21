@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 72,
-   "pct": 82.53,
-   "attacks": 28
+   "stars": 75,
+   "pct": 85.87,
+   "attacks": 29
   },
   "them": {
    "tag": "#29LQUPP9R",
@@ -32,7 +32,19 @@
     "name": "ThomasCzika",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9V898G99V",
+      "dn": "Mns Aldair",
+      "dpos": 21,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 42,
+      "n": 3,
+      "dur": 128
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -710,7 +722,7 @@
     }
    }
   ],
-  "snap": "2026-12-21T16:22:46Z"
+  "snap": "2026-12-21T16:27:46Z"
  },
  {
   "id": "war_20261218T053238Z_CU8YQYCG",
