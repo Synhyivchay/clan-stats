@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 62,
-   "pct": 69.87,
-   "attacks": 24
+   "stars": 65,
+   "pct": 73.2,
+   "attacks": 25
   },
   "them": {
    "tag": "#29LQUPP9R",
@@ -115,6 +115,17 @@
       "o": 32,
       "n": 1,
       "dur": 130
+     },
+     {
+      "d": "#2Q8JQ2CUU",
+      "dn": "MrBeanXD",
+      "dpos": 14,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 33,
+      "n": 3,
+      "dur": 137
      }
     ],
     "def": {
@@ -665,7 +676,7 @@
     }
    }
   ],
-  "snap": "2026-12-21T12:29:06Z"
+  "snap": "2026-12-21T12:34:06Z"
  },
  {
   "id": "war_20261218T053238Z_CU8YQYCG",
