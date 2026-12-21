@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 17,
-   "pct": 19.37,
-   "attacks": 6
+   "stars": 19,
+   "pct": 22.23,
+   "attacks": 7
   },
   "them": {
    "tag": "#29LQUPP9R",
@@ -140,7 +140,19 @@
     "name": "slory",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QCLY9P0J",
+      "dn": "LucasDfc",
+      "dpos": 8,
+      "dth": 19,
+      "s": 2,
+      "p": 86,
+      "o": 7,
+      "n": 2,
+      "dur": 137
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -457,7 +469,7 @@
     }
    }
   ],
-  "snap": "2026-12-21T08:39:06Z"
+  "snap": "2026-12-21T08:44:06Z"
  },
  {
   "id": "war_20261218T053238Z_CU8YQYCG",
