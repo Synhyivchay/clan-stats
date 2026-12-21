@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-18T07:00:00Z",
   "end": "2026-12-21T07:00:00Z",
-  "loot": 886959,
-  "raids": 10,
-  "attacks": 194,
-  "districts": 80,
+  "loot": 900392,
+  "raids": 11,
+  "attacks": 197,
+  "districts": 81,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -152,6 +152,13 @@
     "loot": 25297
    },
    {
+    "tag": "#YVP0G0V2G",
+    "name": "Relax",
+    "a": 5,
+    "lim": 6,
+    "loot": 25003
+   },
+   {
     "tag": "#LJQU0Q0VV",
     "name": "Azek",
     "a": 6,
@@ -241,13 +248,6 @@
     "a": 6,
     "lim": 6,
     "loot": 16958
-   },
-   {
-    "tag": "#YVP0G0V2G",
-    "name": "Relax",
-    "a": 2,
-    "lim": 6,
-    "loot": 11570
    }
   ]
  },
