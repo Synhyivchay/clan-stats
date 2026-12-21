@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 3,
-   "pct": 3.33,
-   "attacks": 1
+   "stars": 6,
+   "pct": 6.67,
+   "attacks": 2
   },
   "them": {
    "tag": "#29LQUPP9R",
@@ -211,6 +211,17 @@
       "o": 1,
       "n": 3,
       "dur": 145
+     },
+     {
+      "d": "#80GL8JPVQ",
+      "dn": "⚡fernando013⚡",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 2,
+      "n": 3,
+      "dur": 133
      }
     ],
     "def": {
@@ -400,7 +411,7 @@
     }
    }
   ],
-  "snap": "2026-12-21T07:19:06Z"
+  "snap": "2026-12-21T07:29:06Z"
  },
  {
   "id": "war_20261218T053238Z_CU8YQYCG",
