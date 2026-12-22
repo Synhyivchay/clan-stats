@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 25,
-   "pct": 43.0,
-   "attacks": 9
+   "stars": 27,
+   "pct": 46.4,
+   "attacks": 10
   },
   "them": {
    "tag": "#9R09Y0V9",
@@ -68,7 +68,19 @@
     "name": "Partizan",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2J90U9Q2V",
+      "dn": "LORD SIVA",
+      "dpos": 4,
+      "dth": 18,
+      "s": 2,
+      "p": 68,
+      "o": 20,
+      "n": 2,
+      "dur": 102
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -373,7 +385,7 @@
     }
    }
   ],
-  "snap": "2026-12-22T22:45:17Z"
+  "snap": "2026-12-22T22:55:17Z"
  },
  {
   "id": "war_20261218T211421Z_U00VCYVJ",
