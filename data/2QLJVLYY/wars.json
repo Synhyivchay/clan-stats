@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 34,
-   "pct": 58.3,
-   "attacks": 12
+   "stars": 39,
+   "pct": 68.25,
+   "attacks": 14
   },
   "them": {
    "tag": "#GUP0UQU9",
@@ -127,7 +127,19 @@
     "name": "NumTorum",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G89V2C00J",
+      "dn": "Diyorbek",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 24,
+      "n": 3,
+      "dur": 126
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -210,7 +222,19 @@
     "name": "sleace",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y0UQ08VCC",
+      "dn": "ShaxzodBek",
+      "dpos": 6,
+      "dth": 19,
+      "s": 2,
+      "p": 99,
+      "o": 25,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -406,7 +430,7 @@
     }
    }
   ],
-  "snap": "2026-12-22T21:30:17Z"
+  "snap": "2026-12-22T21:35:17Z"
  },
  {
   "id": "war_20261218T210041Z_2GU8G8UGR",
