@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 54
+   "attacks": 56
   },
   "them": {
    "tag": "#29LQUPP9R",
@@ -581,7 +581,30 @@
     "name": "Killer 2000",
     "th": 19,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2Q2CPUP0",
+      "dn": "P4blo G",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 16,
+      "o": 92,
+      "n": 0,
+      "dur": 22
+     },
+     {
+      "d": "#80GL8JPVQ",
+      "dn": "⚡fernando013⚡",
+      "dpos": 4,
+      "dth": 19,
+      "s": 1,
+      "p": 2,
+      "o": 93,
+      "n": 0,
+      "dur": 10
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -1009,7 +1032,7 @@
     }
    }
   ],
-  "snap": "2026-12-22T01:10:25Z"
+  "snap": "2026-12-22T01:15:25Z"
  },
  {
   "id": "war_20261218T053238Z_CU8YQYCG",
