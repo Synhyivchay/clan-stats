@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 22,
-   "pct": 38.3,
-   "attacks": 8
+   "stars": 25,
+   "pct": 43.3,
+   "attacks": 9
   },
   "them": {
    "tag": "#GUP0UQU9",
@@ -56,7 +56,19 @@
     "name": "■◇LEGENDARNIY◇■",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YGRL9JYGC",
+      "dn": "KARÒL#",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 20,
+      "n": 3,
+      "dur": 143
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -360,7 +372,7 @@
     }
    }
   ],
-  "snap": "2026-12-22T21:10:17Z"
+  "snap": "2026-12-22T21:20:17Z"
  },
  {
   "id": "war_20261218T210041Z_2GU8G8UGR",
