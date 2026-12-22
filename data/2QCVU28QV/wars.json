@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 56
+   "attacks": 57
   },
   "them": {
    "tag": "#29LQUPP9R",
@@ -289,7 +289,19 @@
     "name": "Kingdingeling",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2YRGLU2JJ",
+      "dn": "꧁J̶a̶n̶꧂",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 94,
+      "n": 0,
+      "dur": 114
+     }
+    ],
     "def": {
      "n": 3,
      "s": 3,
@@ -1032,7 +1044,7 @@
     }
    }
   ],
-  "snap": "2026-12-22T02:00:25Z"
+  "snap": "2026-12-22T02:10:25Z"
  },
  {
   "id": "war_20261218T053238Z_CU8YQYCG",
