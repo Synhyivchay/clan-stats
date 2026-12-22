@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 21,
-   "pct": 35.0,
-   "attacks": 7
+   "stars": 23,
+   "pct": 39.15,
+   "attacks": 8
   },
   "them": {
    "tag": "#9R09Y0V9",
@@ -199,7 +199,19 @@
     "name": "grootich",
     "th": 16,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PUUUVPY9Q",
+      "dn": "Akash",
+      "dpos": 16,
+      "dth": 16,
+      "s": 2,
+      "p": 83,
+      "o": 18,
+      "n": 2,
+      "dur": 104
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -350,7 +362,7 @@
     }
    }
   ],
-  "snap": "2026-12-22T20:55:17Z"
+  "snap": "2026-12-22T21:00:17Z"
  },
  {
   "id": "war_20261218T211421Z_U00VCYVJ",
