@@ -13,18 +13,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 7,
-   "pct": 13.3,
-   "attacks": 3
+   "stars": 22,
+   "pct": 38.3,
+   "attacks": 8
   },
   "them": {
    "tag": "#GUP0UQU9",
    "name": "Uzbekiston N1",
    "badge": "https://api-assets.clashofclans.com/badges/200/mwRf1RN6aK-r2li5voawbzETN37usSDqT7Mwr72cXGg.png",
    "level": 26,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 19,
+   "pct": 33.25,
+   "attacks": 8
   },
   "members": [
    {
@@ -166,9 +166,9 @@
     "pos": 12,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -187,12 +187,23 @@
       "o": 3,
       "n": 3,
       "dur": 162
+     },
+     {
+      "d": "#GRC8LVQ0R",
+      "dn": "DRAKON",
+      "dpos": 14,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 12,
+      "n": 3,
+      "dur": 135
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -214,9 +225,9 @@
     "pos": 15,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 79
     }
    },
    {
@@ -249,9 +260,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 86
     }
    },
    {
@@ -259,11 +270,34 @@
     "name": "PRO 777",
     "th": 16,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PRP80CY2L",
+      "dn": "воин",
+      "dpos": 16,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 4,
+      "n": 3,
+      "dur": 97
+     },
+     {
+      "d": "#GJP02RPR2",
+      "dn": "SARDOR717",
+      "dpos": 15,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 5,
+      "n": 3,
+      "dur": 96
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -271,11 +305,34 @@
     "name": "SAMURAY",
     "th": 16,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LRPJPPCQJ",
+      "dn": "Vov4iK_1701",
+      "dpos": 18,
+      "dth": 13,
+      "s": 3,
+      "p": 100,
+      "o": 6,
+      "n": 3,
+      "dur": 133
+     },
+     {
+      "d": "#GJGLCQJV9",
+      "dn": "SUPER DRAKON 2",
+      "dpos": 17,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 7,
+      "n": 3,
+      "dur": 145
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -285,9 +342,9 @@
     "pos": 19,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -303,7 +360,7 @@
     }
    }
   ],
-  "snap": "2026-12-22T17:04:01Z"
+  "snap": "2026-12-22T19:15:17Z"
  },
  {
   "id": "war_20261218T210041Z_2GU8G8UGR",
