@@ -13,18 +13,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 47,
-   "pct": 86.0,
-   "attacks": 22
+   "stars": 48,
+   "pct": 86.25,
+   "attacks": 23
   },
   "them": {
    "tag": "#9R09Y0V9",
    "name": "Sattur Guys",
    "badge": "https://api-assets.clashofclans.com/badges/200/1RZNrYzCsFCjmkL2Lr5BuGNhdh681BpTpL62QhocCdg.png",
    "level": 31,
-   "stars": 37,
-   "pct": 67.3,
-   "attacks": 15
+   "stars": 42,
+   "pct": 75.65,
+   "attacks": 17
   },
   "members": [
    {
@@ -43,6 +43,17 @@
       "o": 25,
       "n": 3,
       "dur": 82
+     },
+     {
+      "d": "#2J90U9Q2V",
+      "dn": "LORD SIVA",
+      "dpos": 4,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 40,
+      "n": 1,
+      "dur": 116
      }
     ],
     "def": {
@@ -165,9 +176,9 @@
     "pos": 7,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 67
     }
    },
    {
@@ -294,9 +305,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -523,7 +534,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T15:09:46Z"
+  "snap": "2026-12-23T15:14:46Z"
  },
  {
   "id": "war_20261218T211421Z_U00VCYVJ",
