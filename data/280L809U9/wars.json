@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 54,
-   "pct": 93.65,
-   "attacks": 26
+   "stars": 55,
+   "pct": 94.8,
+   "attacks": 27
   },
   "them": {
    "tag": "#9R09Y0V9",
@@ -196,6 +196,17 @@
       "o": 47,
       "n": 1,
       "dur": 95
+     },
+     {
+      "d": "#GQ0PY0GQ",
+      "dn": "killermani",
+      "dpos": 17,
+      "dth": 15,
+      "s": 3,
+      "p": 100,
+      "o": 48,
+      "n": 1,
+      "dur": 90
      }
     ],
     "def": {
@@ -569,7 +580,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T16:29:46Z"
+  "snap": "2026-12-23T16:34:46Z"
  },
  {
   "id": "war_20261218T211421Z_U00VCYVJ",
