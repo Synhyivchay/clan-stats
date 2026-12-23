@@ -15,7 +15,7 @@
    "level": 34,
    "stars": 59,
    "pct": 99.95,
-   "attacks": 28
+   "attacks": 30
   },
   "them": {
    "tag": "#GUP0UQU9",
@@ -314,7 +314,30 @@
     "name": "Mi4man",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y0UQ08VCC",
+      "dn": "ShaxzodBek",
+      "dpos": 6,
+      "dth": 19,
+      "s": 2,
+      "p": 85,
+      "o": 54,
+      "n": 0,
+      "dur": 180
+     },
+     {
+      "d": "#PGGJ2CRGQ",
+      "dn": "Ismog'il",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 55,
+      "n": 0,
+      "dur": 132
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -591,7 +614,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T16:04:46Z"
+  "snap": "2026-12-23T16:14:46Z"
  },
  {
   "id": "war_20261218T210041Z_2GU8G8UGR",
