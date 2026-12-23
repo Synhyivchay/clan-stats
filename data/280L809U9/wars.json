@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 37,
-   "pct": 67.1,
-   "attacks": 17
+   "stars": 39,
+   "pct": 70.3,
+   "attacks": 18
   },
   "them": {
    "tag": "#9R09Y0V9",
@@ -211,7 +211,19 @@
     "name": "салфетка",
     "th": 17,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#99Y9U2YU0",
+      "dn": "Vijay",
+      "dpos": 12,
+      "dth": 17,
+      "s": 2,
+      "p": 64,
+      "o": 28,
+      "n": 2,
+      "dur": 114
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -465,7 +477,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T05:55:32Z"
+  "snap": "2026-12-23T06:00:32Z"
  },
  {
   "id": "war_20261218T211421Z_U00VCYVJ",
