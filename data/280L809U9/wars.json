@@ -13,18 +13,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 53,
-   "pct": 93.25,
-   "attacks": 25
+   "stars": 54,
+   "pct": 93.65,
+   "attacks": 26
   },
   "them": {
    "tag": "#9R09Y0V9",
    "name": "Sattur Guys",
    "badge": "https://api-assets.clashofclans.com/badges/200/1RZNrYzCsFCjmkL2Lr5BuGNhdh681BpTpL62QhocCdg.png",
    "level": 31,
-   "stars": 47,
-   "pct": 85.6,
-   "attacks": 20
+   "stars": 49,
+   "pct": 86.4,
+   "attacks": 21
   },
   "members": [
    {
@@ -81,9 +81,9 @@
     "pos": 3,
     "attacks": [],
     "def": {
-     "n": 2,
-     "s": 1,
-     "p": 84
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -185,7 +185,19 @@
     "name": "Boston",
     "th": 18,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YPG9L8L89",
+      "dn": "karthick",
+      "dpos": 19,
+      "dth": 14,
+      "s": 3,
+      "p": 100,
+      "o": 47,
+      "n": 1,
+      "dur": 95
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -557,7 +569,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T16:24:46Z"
+  "snap": "2026-12-23T16:29:46Z"
  },
  {
   "id": "war_20261218T211421Z_U00VCYVJ",
