@@ -13,18 +13,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 55,
-   "pct": 94.8,
-   "attacks": 27
+   "stars": 56,
+   "pct": 95.4,
+   "attacks": 28
   },
   "them": {
    "tag": "#9R09Y0V9",
    "name": "Sattur Guys",
    "badge": "https://api-assets.clashofclans.com/badges/200/1RZNrYzCsFCjmkL2Lr5BuGNhdh681BpTpL62QhocCdg.png",
    "level": 31,
-   "stars": 49,
-   "pct": 86.4,
-   "attacks": 21
+   "stars": 55,
+   "pct": 96.4,
+   "attacks": 23
   },
   "members": [
    {
@@ -79,7 +79,19 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2UVCGQUJP",
+      "dn": "SeeniKannan",
+      "dpos": 15,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 50,
+      "n": 1,
+      "dur": 86
+     }
+    ],
     "def": {
      "n": 3,
      "s": 3,
@@ -105,9 +117,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -175,9 +187,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -580,7 +592,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T16:34:46Z"
+  "snap": "2026-12-23T16:39:46Z"
  },
  {
   "id": "war_20261218T211421Z_U00VCYVJ",
