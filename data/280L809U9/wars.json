@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 51,
-   "pct": 91.25,
-   "attacks": 24
+   "stars": 53,
+   "pct": 93.25,
+   "attacks": 25
   },
   "them": {
    "tag": "#9R09Y0V9",
@@ -244,7 +244,19 @@
     "name": "Тоҷикистон",
     "th": 17,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LRGV9YQPU",
+      "dn": "kesavank7",
+      "dpos": 14,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 44,
+      "n": 2,
+      "dur": 140
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -545,7 +557,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T15:59:46Z"
+  "snap": "2026-12-23T16:04:46Z"
  },
  {
   "id": "war_20261218T211421Z_U00VCYVJ",

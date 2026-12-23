@@ -15,7 +15,7 @@
    "level": 34,
    "stars": 59,
    "pct": 99.95,
-   "attacks": 24
+   "attacks": 28
   },
   "them": {
    "tag": "#GUP0UQU9",
@@ -137,7 +137,19 @@
     "name": "000Sergey000",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PGGJ2CRGQ",
+      "dn": "Ismog'il",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 12,
+      "o": 52,
+      "n": 0,
+      "dur": 12
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -149,7 +161,19 @@
     "name": "000Roma000",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PGGJ2CRGQ",
+      "dn": "Ismog'il",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 12,
+      "o": 53,
+      "n": 0,
+      "dur": 11
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -384,7 +408,30 @@
     "name": "Relax",
     "th": 18,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y0UQ08VCC",
+      "dn": "ShaxzodBek",
+      "dpos": 6,
+      "dth": 19,
+      "s": 1,
+      "p": 23,
+      "o": 50,
+      "n": 0,
+      "dur": 25
+     },
+     {
+      "d": "#PGGJ2CRGQ",
+      "dn": "Ismog'il",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 7,
+      "o": 51,
+      "n": 0,
+      "dur": 10
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -544,7 +591,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T15:59:46Z"
+  "snap": "2026-12-23T16:04:46Z"
  },
  {
   "id": "war_20261218T210041Z_2GU8G8UGR",
