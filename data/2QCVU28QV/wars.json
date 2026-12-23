@@ -15,16 +15,16 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 39
+   "attacks": 41
   },
   "them": {
    "tag": "#28J29JQ8",
    "name": "MALAYSIA",
    "badge": "https://api-assets.clashofclans.com/badges/200/nu7sOBzCuvTb-cIxaxjxcFIhHxQMpykHfJtoRg-3bPs.png",
    "level": 38,
-   "stars": 83,
-   "pct": 95.77,
-   "attacks": 38
+   "stars": 85,
+   "pct": 96.8,
+   "attacks": 40
   },
   "members": [
    {
@@ -597,9 +597,9 @@
      }
     ],
     "def": {
-     "n": 2,
-     "s": 2,
-     "p": 83
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -644,9 +644,9 @@
      }
     ],
     "def": {
-     "n": 2,
-     "s": 2,
-     "p": 86
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -829,7 +829,30 @@
     "name": "Monkey D. Lorik",
     "th": 19,
     "pos": 30,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2P8QJ9L0G",
+      "dn": "namron",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 98,
+      "o": 80,
+      "n": 0,
+      "dur": 161
+     },
+     {
+      "d": "#PQUC0CU2",
+      "dn": "T-Rex",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 81,
+      "n": 0,
+      "dur": 172
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -837,7 +860,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T19:09:46Z"
+  "snap": "2026-12-23T19:55:51Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
