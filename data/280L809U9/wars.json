@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 28,
-   "pct": 47.25,
-   "attacks": 12
+   "stars": 30,
+   "pct": 51.65,
+   "attacks": 13
   },
   "them": {
    "tag": "#9R09Y0V9",
@@ -293,7 +293,19 @@
     "name": "JEKA",
     "th": 16,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2UVCGQUJP",
+      "dn": "SeeniKannan",
+      "dpos": 15,
+      "dth": 16,
+      "s": 2,
+      "p": 88,
+      "o": 23,
+      "n": 2,
+      "dur": 102
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -407,7 +419,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T04:35:32Z"
+  "snap": "2026-12-23T04:45:32Z"
  },
  {
   "id": "war_20261218T211421Z_U00VCYVJ",
