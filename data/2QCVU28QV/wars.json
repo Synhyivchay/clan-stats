@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 35,
-   "pct": 39.9,
-   "attacks": 12
+   "stars": 37,
+   "pct": 42.6,
+   "attacks": 13
   },
   "them": {
    "tag": "#28J29JQ8",
    "name": "MALAYSIA",
    "badge": "https://api-assets.clashofclans.com/badges/200/nu7sOBzCuvTb-cIxaxjxcFIhHxQMpykHfJtoRg-3bPs.png",
    "level": 38,
-   "stars": 54,
-   "pct": 65.83,
-   "attacks": 21
+   "stars": 57,
+   "pct": 69.17,
+   "attacks": 22
   },
   "members": [
    {
@@ -200,9 +200,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -234,7 +234,19 @@
     "name": "Louis™️187",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8CYJPVGC",
+      "dn": "Flower Abbey",
+      "dpos": 12,
+      "dth": 19,
+      "s": 2,
+      "p": 81,
+      "o": 34,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -527,7 +539,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T10:00:46Z"
+  "snap": "2026-12-23T10:05:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
