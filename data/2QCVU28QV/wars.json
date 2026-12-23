@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 49,
-   "pct": 55.93,
-   "attacks": 17
+   "stars": 52,
+   "pct": 59.27,
+   "attacks": 18
   },
   "them": {
    "tag": "#28J29JQ8",
    "name": "MALAYSIA",
    "badge": "https://api-assets.clashofclans.com/badges/200/nu7sOBzCuvTb-cIxaxjxcFIhHxQMpykHfJtoRg-3bPs.png",
    "level": 38,
-   "stars": 61,
-   "pct": 74.1,
-   "attacks": 24
+   "stars": 67,
+   "pct": 80.77,
+   "attacks": 26
   },
   "members": [
    {
@@ -32,7 +32,19 @@
     "name": "kevin",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QQRRCUQ8",
+      "dn": "ken wong",
+      "dpos": 15,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 42,
+      "n": 3,
+      "dur": 129
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -165,9 +177,9 @@
     "pos": 9,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -448,9 +460,9 @@
     "pos": 23,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -584,7 +596,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T11:40:46Z"
+  "snap": "2026-12-23T11:50:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
