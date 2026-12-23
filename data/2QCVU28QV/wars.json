@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 12,
-   "pct": 13.33,
-   "attacks": 4
+   "stars": 15,
+   "pct": 16.67,
+   "attacks": 5
   },
   "them": {
    "tag": "#28J29JQ8",
@@ -163,6 +163,17 @@
       "o": 19,
       "n": 3,
       "dur": 167
+     },
+     {
+      "d": "#9R0PGVLG",
+      "dn": "AdrieChee",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 22,
+      "n": 3,
+      "dur": 107
      }
     ],
     "def": {
@@ -435,7 +446,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T07:45:46Z"
+  "snap": "2026-12-23T07:55:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
