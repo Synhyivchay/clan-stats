@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 40,
-   "pct": 45.93,
-   "attacks": 14
+   "stars": 43,
+   "pct": 49.27,
+   "attacks": 15
   },
   "them": {
    "tag": "#28J29JQ8",
@@ -316,6 +316,17 @@
       "o": 32,
       "n": 3,
       "dur": 109
+     },
+     {
+      "d": "#VLUY98JJ",
+      "dn": "玉兔摘星",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 37,
+      "n": 3,
+      "dur": 86
      }
     ],
     "def": {
@@ -550,7 +561,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T10:20:46Z"
+  "snap": "2026-12-23T10:25:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
