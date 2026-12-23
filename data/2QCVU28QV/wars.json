@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 26,
-   "pct": 29.9,
-   "attacks": 9
+   "stars": 29,
+   "pct": 33.23,
+   "attacks": 10
   },
   "them": {
    "tag": "#28J29JQ8",
@@ -401,7 +401,19 @@
     "name": "受理freestyle",
     "th": 19,
     "pos": 25,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#V9R8V9R",
+      "dn": "rexatron",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 30,
+      "n": 3,
+      "dur": 155
+     }
+    ],
     "def": {
      "n": 1,
      "s": 1,
@@ -492,7 +504,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T09:05:46Z"
+  "snap": "2026-12-23T09:15:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",

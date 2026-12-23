@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 49,
-   "pct": 84.2,
-   "attacks": 19
+   "stars": 50,
+   "pct": 84.95,
+   "attacks": 20
   },
   "them": {
    "tag": "#GUP0UQU9",
@@ -55,6 +55,17 @@
       "o": 30,
       "n": 1,
       "dur": 132
+     },
+     {
+      "d": "#PGGJ2CRGQ",
+      "dn": "Ismog'il",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 35,
+      "n": 1,
+      "dur": 124
      }
     ],
     "def": {
@@ -487,7 +498,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T09:05:46Z"
+  "snap": "2026-12-23T09:15:46Z"
  },
  {
   "id": "war_20261218T210041Z_2GU8G8UGR",
