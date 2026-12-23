@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 80,
-   "pct": 89.97,
-   "attacks": 29
+   "stars": 83,
+   "pct": 93.3,
+   "attacks": 30
   },
   "them": {
    "tag": "#28J29JQ8",
@@ -197,6 +197,17 @@
       "o": 61,
       "n": 3,
       "dur": 93
+     },
+     {
+      "d": "#22GQJV9GL",
+      "dn": "ITACHI",
+      "dpos": 28,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 63,
+      "n": 3,
+      "dur": 107
      }
     ],
     "def": {
@@ -724,7 +735,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T15:39:46Z"
+  "snap": "2026-12-23T15:44:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
