@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 3,
-   "pct": 3.33,
-   "attacks": 1
+   "stars": 6,
+   "pct": 6.67,
+   "attacks": 2
   },
   "them": {
    "tag": "#28J29JQ8",
@@ -152,7 +152,19 @@
     "name": "slory",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PQUC0CU2",
+      "dn": "T-Rex",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 19,
+      "n": 3,
+      "dur": 167
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -400,7 +412,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T07:20:46Z"
+  "snap": "2026-12-23T07:30:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
