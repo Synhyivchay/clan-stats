@@ -22,9 +22,9 @@
    "name": "MALAYSIA",
    "badge": "https://api-assets.clashofclans.com/badges/200/nu7sOBzCuvTb-cIxaxjxcFIhHxQMpykHfJtoRg-3bPs.png",
    "level": 38,
-   "stars": 21,
-   "pct": 23.33,
-   "attacks": 7
+   "stars": 23,
+   "pct": 26.1,
+   "attacks": 8
   },
   "members": [
    {
@@ -94,9 +94,9 @@
     "pos": 6,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 83
     }
    },
    {
@@ -400,7 +400,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T05:00:32Z"
+  "snap": "2026-12-23T05:10:32Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
