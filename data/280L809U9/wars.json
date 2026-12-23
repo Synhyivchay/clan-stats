@@ -14,8 +14,8 @@
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
    "stars": 44,
-   "pct": 79.65,
-   "attacks": 20
+   "pct": 81.0,
+   "attacks": 21
   },
   "them": {
    "tag": "#9R09Y0V9",
@@ -104,7 +104,19 @@
     "name": "ㅤㅤㅤㅤ",
     "th": 18,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2J90U9Q2V",
+      "dn": "LORD SIVA",
+      "dpos": 4,
+      "dth": 18,
+      "s": 2,
+      "p": 95,
+      "o": 31,
+      "n": 0,
+      "dur": 108
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -499,7 +511,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T11:50:46Z"
+  "snap": "2026-12-23T11:55:46Z"
  },
  {
   "id": "war_20261218T211421Z_U00VCYVJ",
