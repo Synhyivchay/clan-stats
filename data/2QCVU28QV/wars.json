@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 87,
-   "pct": 96.67,
-   "attacks": 32
+   "stars": 90,
+   "pct": 100.0,
+   "attacks": 33
   },
   "them": {
    "tag": "#28J29JQ8",
@@ -373,6 +373,17 @@
       "o": 46,
       "n": 3,
       "dur": 124
+     },
+     {
+      "d": "#GP2RJ9P8C",
+      "dn": "ALI BIN ANBIA",
+      "dpos": 30,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 66,
+      "n": 3,
+      "dur": 118
      }
     ],
     "def": {
@@ -757,7 +768,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T16:19:46Z"
+  "snap": "2026-12-23T16:24:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",

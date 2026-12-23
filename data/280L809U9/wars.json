@@ -22,9 +22,9 @@
    "name": "Sattur Guys",
    "badge": "https://api-assets.clashofclans.com/badges/200/1RZNrYzCsFCjmkL2Lr5BuGNhdh681BpTpL62QhocCdg.png",
    "level": 31,
-   "stars": 45,
-   "pct": 80.75,
-   "attacks": 19
+   "stars": 47,
+   "pct": 85.6,
+   "attacks": 20
   },
   "members": [
    {
@@ -57,9 +57,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 97
     }
    },
    {
@@ -557,7 +557,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T16:19:46Z"
+  "snap": "2026-12-23T16:24:46Z"
  },
  {
   "id": "war_20261218T211421Z_U00VCYVJ",
