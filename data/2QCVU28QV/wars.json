@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 75,
-   "pct": 83.33,
-   "attacks": 27
+   "stars": 77,
+   "pct": 86.63,
+   "attacks": 28
   },
   "them": {
    "tag": "#28J29JQ8",
    "name": "MALAYSIA",
    "badge": "https://api-assets.clashofclans.com/badges/200/nu7sOBzCuvTb-cIxaxjxcFIhHxQMpykHfJtoRg-3bPs.png",
    "level": 38,
-   "stars": 79,
-   "pct": 94.03,
-   "attacks": 31
+   "stars": 81,
+   "pct": 94.13,
+   "attacks": 32
   },
   "members": [
    {
@@ -503,6 +503,17 @@
       "o": 58,
       "n": 3,
       "dur": 146
+     },
+     {
+      "d": "#Y20V9JR08",
+      "dn": "DJJ",
+      "dpos": 26,
+      "dth": 19,
+      "s": 2,
+      "p": 99,
+      "o": 59,
+      "n": 2,
+      "dur": 180
      }
     ],
     "def": {
@@ -588,9 +599,9 @@
      }
     ],
     "def": {
-     "n": 1,
-     "s": 1,
-     "p": 97
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -701,7 +712,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T14:54:46Z"
+  "snap": "2026-12-23T14:59:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
