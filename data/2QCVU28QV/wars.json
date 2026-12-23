@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 18,
-   "pct": 20.0,
-   "attacks": 6
+   "stars": 21,
+   "pct": 23.33,
+   "attacks": 7
   },
   "them": {
    "tag": "#28J29JQ8",
    "name": "MALAYSIA",
    "badge": "https://api-assets.clashofclans.com/badges/200/nu7sOBzCuvTb-cIxaxjxcFIhHxQMpykHfJtoRg-3bPs.png",
    "level": 38,
-   "stars": 48,
-   "pct": 59.17,
-   "attacks": 19
+   "stars": 51,
+   "pct": 62.5,
+   "attacks": 20
   },
   "members": [
    {
@@ -103,6 +103,17 @@
       "o": 25,
       "n": 3,
       "dur": 158
+     },
+     {
+      "d": "#8Q2RQCLJ",
+      "dn": "Hunns",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 26,
+      "n": 3,
+      "dur": 103
      }
     ],
     "def": {
@@ -440,9 +451,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -458,7 +469,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T08:35:46Z"
+  "snap": "2026-12-23T08:40:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
