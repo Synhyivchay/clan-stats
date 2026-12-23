@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 35
+   "attacks": 37
   },
   "them": {
    "tag": "#28J29JQ8",
@@ -338,7 +338,30 @@
     "name": "xXDamage",
     "th": 19,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y00JRUPG",
+      "dn": "kc™",
+      "dpos": 6,
+      "dth": 19,
+      "s": 1,
+      "p": 15,
+      "o": 74,
+      "n": 0,
+      "dur": 23
+     },
+     {
+      "d": "#8CYJPVGC",
+      "dn": "Flower Abbey",
+      "dpos": 12,
+      "dth": 19,
+      "s": 1,
+      "p": 2,
+      "o": 75,
+      "n": 0,
+      "dur": 10
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -791,7 +814,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T18:24:46Z"
+  "snap": "2026-12-23T18:29:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
