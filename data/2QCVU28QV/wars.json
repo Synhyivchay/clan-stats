@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 72,
-   "pct": 80.0,
-   "attacks": 26
+   "stars": 75,
+   "pct": 83.33,
+   "attacks": 27
   },
   "them": {
    "tag": "#28J29JQ8",
@@ -492,7 +492,19 @@
     "name": "Ｍ Λ Ｘ",
     "th": 19,
     "pos": 22,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PGC88JJRV",
+      "dn": "ASIF Bara",
+      "dpos": 25,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 58,
+      "n": 3,
+      "dur": 146
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -689,7 +701,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T14:49:46Z"
+  "snap": "2026-12-23T14:54:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
