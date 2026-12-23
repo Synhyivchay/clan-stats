@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 66,
-   "pct": 73.33,
-   "attacks": 24
+   "stars": 72,
+   "pct": 80.0,
+   "attacks": 26
   },
   "them": {
    "tag": "#28J29JQ8",
@@ -598,7 +598,19 @@
     "name": "David",
     "th": 19,
     "pos": 27,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2U0P2VCU",
+      "dn": "°°KING KRYPTO ™",
+      "dpos": 24,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 57,
+      "n": 3,
+      "dur": 126
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -610,7 +622,19 @@
     "name": "Noah",
     "th": 19,
     "pos": 28,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#RP2YGGG8",
+      "dn": "Superultimate™",
+      "dpos": 20,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 56,
+      "n": 3,
+      "dur": 125
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -665,7 +689,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T14:29:46Z"
+  "snap": "2026-12-23T14:39:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
