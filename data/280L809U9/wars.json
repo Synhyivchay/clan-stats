@@ -13,18 +13,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 57,
-   "pct": 97.2,
-   "attacks": 29
+   "stars": 59,
+   "pct": 99.35,
+   "attacks": 30
   },
   "them": {
    "tag": "#9R09Y0V9",
    "name": "Sattur Guys",
    "badge": "https://api-assets.clashofclans.com/badges/200/1RZNrYzCsFCjmkL2Lr5BuGNhdh681BpTpL62QhocCdg.png",
    "level": 31,
-   "stars": 56,
-   "pct": 96.45,
-   "attacks": 24
+   "stars": 57,
+   "pct": 96.85,
+   "attacks": 25
   },
   "members": [
    {
@@ -67,7 +67,19 @@
     "name": "OO REEBOK OO",
     "th": 18,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QPPJGRRUQ",
+      "dn": ".....OBITO.....",
+      "dpos": 11,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 55,
+      "n": 2,
+      "dur": 83
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -280,9 +292,9 @@
      }
     ],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 92
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -603,7 +615,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T16:44:46Z"
+  "snap": "2026-12-23T16:49:46Z"
  },
  {
   "id": "war_20261218T211421Z_U00VCYVJ",
