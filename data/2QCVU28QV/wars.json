@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 21,
-   "pct": 23.33,
-   "attacks": 7
+   "stars": 24,
+   "pct": 26.67,
+   "attacks": 8
   },
   "them": {
    "tag": "#28J29JQ8",
@@ -294,7 +294,19 @@
     "name": "Hattrickser",
     "th": 19,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LRYL80CJ",
+      "dn": "alfie",
+      "dpos": 17,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 28,
+      "n": 3,
+      "dur": 89
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -469,7 +481,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T08:40:46Z"
+  "snap": "2026-12-23T08:50:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
