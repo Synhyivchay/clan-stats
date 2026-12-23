@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 43,
-   "pct": 49.27,
-   "attacks": 15
+   "stars": 46,
+   "pct": 52.6,
+   "attacks": 16
   },
   "them": {
    "tag": "#28J29JQ8",
@@ -375,7 +375,19 @@
     "name": "hazhir ro",
     "th": 19,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y2V2Y2U8V",
+      "dn": "ktown",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 38,
+      "n": 3,
+      "dur": 126
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -561,7 +573,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T10:55:46Z"
+  "snap": "2026-12-23T11:05:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
