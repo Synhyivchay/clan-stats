@@ -13,18 +13,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 44,
-   "pct": 81.0,
-   "attacks": 21
+   "stars": 47,
+   "pct": 86.0,
+   "attacks": 22
   },
   "them": {
    "tag": "#9R09Y0V9",
    "name": "Sattur Guys",
    "badge": "https://api-assets.clashofclans.com/badges/200/1RZNrYzCsFCjmkL2Lr5BuGNhdh681BpTpL62QhocCdg.png",
    "level": 31,
-   "stars": 23,
-   "pct": 42.35,
-   "attacks": 10
+   "stars": 28,
+   "pct": 52.3,
+   "attacks": 12
   },
   "members": [
    {
@@ -376,9 +376,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 99
     }
    },
    {
@@ -411,9 +411,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -503,7 +503,19 @@
     "name": "Champ",
     "th": 12,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YUVRULLQ9",
+      "dn": "selva",
+      "dpos": 20,
+      "dth": 12,
+      "s": 3,
+      "p": 100,
+      "o": 34,
+      "n": 3,
+      "dur": 109
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -511,7 +523,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T12:00:46Z"
+  "snap": "2026-12-23T13:39:46Z"
  },
  {
   "id": "war_20261218T211421Z_U00VCYVJ",
