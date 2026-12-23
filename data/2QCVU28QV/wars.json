@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 59,
-   "pct": 66.03,
-   "attacks": 21
+   "stars": 66,
+   "pct": 73.33,
+   "attacks": 24
   },
   "them": {
    "tag": "#28J29JQ8",
    "name": "MALAYSIA",
    "badge": "https://api-assets.clashofclans.com/badges/200/nu7sOBzCuvTb-cIxaxjxcFIhHxQMpykHfJtoRg-3bPs.png",
    "level": 38,
-   "stars": 75,
-   "pct": 90.67,
-   "attacks": 29
+   "stars": 79,
+   "pct": 94.03,
+   "attacks": 31
   },
   "members": [
    {
@@ -233,11 +233,34 @@
     "name": "Evil Kruemel",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8CYJPVGC",
+      "dn": "Flower Abbey",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 51,
+      "n": 1,
+      "dur": 138
+     },
+     {
+      "d": "#V8CLV8L0",
+      "dn": "☔︎R⃠4 I⃠N⃠☔︎",
+      "dpos": 21,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 54,
+      "n": 3,
+      "dur": 144
+     }
+    ],
     "def": {
-     "n": 1,
-     "s": 1,
-     "p": 84
+     "n": 2,
+     "s": 2,
+     "p": 85
     }
    },
    {
@@ -306,9 +329,9 @@
     "pos": 15,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -504,6 +527,17 @@
       "o": 50,
       "n": 1,
       "dur": 147
+     },
+     {
+      "d": "#YYV2QL9J",
+      "dn": "sam chng",
+      "dpos": 16,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 52,
+      "n": 3,
+      "dur": 127
      }
     ],
     "def": {
@@ -631,7 +665,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T13:44:46Z"
+  "snap": "2026-12-23T13:49:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",

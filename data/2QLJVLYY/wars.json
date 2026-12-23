@@ -22,9 +22,9 @@
    "name": "Uzbekiston N1",
    "badge": "https://api-assets.clashofclans.com/badges/200/mwRf1RN6aK-r2li5voawbzETN37usSDqT7Mwr72cXGg.png",
    "level": 26,
-   "stars": 55,
-   "pct": 93.25,
-   "attacks": 24
+   "stars": 56,
+   "pct": 93.95,
+   "attacks": 25
   },
   "members": [
    {
@@ -515,13 +515,13 @@
     "pos": 20,
     "attacks": [],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 86
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    }
   ],
-  "snap": "2026-12-23T13:44:46Z"
+  "snap": "2026-12-23T13:49:46Z"
  },
  {
   "id": "war_20261218T210041Z_2GU8G8UGR",
