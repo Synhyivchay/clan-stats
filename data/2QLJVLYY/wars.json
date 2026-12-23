@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 42,
-   "pct": 73.25,
-   "attacks": 16
+   "stars": 45,
+   "pct": 78.25,
+   "attacks": 17
   },
   "them": {
    "tag": "#GUP0UQU9",
@@ -432,7 +432,19 @@
     "name": "Денис",
     "th": 15,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#R90G2GQC0",
+      "dn": "Picasso",
+      "dpos": 19,
+      "dth": 12,
+      "s": 3,
+      "p": 100,
+      "o": 28,
+      "n": 3,
+      "dur": 93
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -452,7 +464,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T01:35:32Z"
+  "snap": "2026-12-23T01:40:32Z"
  },
  {
   "id": "war_20261218T210041Z_2GU8G8UGR",
