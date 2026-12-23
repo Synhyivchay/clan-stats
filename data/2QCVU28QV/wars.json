@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 77,
-   "pct": 86.63,
-   "attacks": 28
+   "stars": 80,
+   "pct": 89.97,
+   "attacks": 29
   },
   "them": {
    "tag": "#28J29JQ8",
@@ -186,7 +186,19 @@
     "name": "Kingdingeling",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QP0R08QJ",
+      "dn": "grace.lee.",
+      "dpos": 27,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 61,
+      "n": 3,
+      "dur": 93
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -712,7 +724,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T15:24:46Z"
+  "snap": "2026-12-23T15:29:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
