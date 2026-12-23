@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 24,
-   "pct": 26.67,
-   "attacks": 8
+   "stars": 26,
+   "pct": 29.9,
+   "attacks": 9
   },
   "them": {
    "tag": "#28J29JQ8",
@@ -305,6 +305,17 @@
       "o": 28,
       "n": 3,
       "dur": 89
+     },
+     {
+      "d": "#2GQ8J0YQL",
+      "dn": "AshiQ",
+      "dpos": 14,
+      "dth": 19,
+      "s": 2,
+      "p": 97,
+      "o": 29,
+      "n": 2,
+      "dur": 180
      }
     ],
     "def": {
@@ -481,7 +492,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T08:50:46Z"
+  "snap": "2026-12-23T08:55:46Z"
  },
  {
   "id": "war_20261220T044713Z_29LQUPP9R",
