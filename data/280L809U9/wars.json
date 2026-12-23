@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 59,
-   "pct": 99.35,
-   "attacks": 30
+   "stars": 60,
+   "pct": 100.0,
+   "attacks": 31
   },
   "them": {
    "tag": "#9R09Y0V9",
@@ -78,6 +78,17 @@
       "o": 55,
       "n": 2,
       "dur": 83
+     },
+     {
+      "d": "#2G9CGJYPG",
+      "dn": "JackieMay",
+      "dpos": 10,
+      "dth": 17,
+      "s": 3,
+      "p": 100,
+      "o": 56,
+      "n": 1,
+      "dur": 98
      }
     ],
     "def": {
@@ -615,7 +626,7 @@
     }
    }
   ],
-  "snap": "2026-12-23T16:49:46Z"
+  "snap": "2026-12-23T16:54:47Z"
  },
  {
   "id": "war_20261218T211421Z_U00VCYVJ",
