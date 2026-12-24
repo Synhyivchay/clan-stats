@@ -2,7 +2,7 @@
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",
   "type": "war",
-  "state": "preparation",
+  "state": "inWar",
   "prep": "2026-12-23T20:45:44Z",
   "start": "2026-12-24T19:45:44Z",
   "end": "2026-12-25T19:45:44Z",
@@ -258,7 +258,7 @@
    {
     "tag": "#QQULV8JLR",
     "name": "Darkholl",
-    "th": 12,
+    "th": 13,
     "pos": 20,
     "attacks": [],
     "def": {
@@ -268,7 +268,7 @@
     }
    }
   ],
-  "snap": "2026-12-24T19:15:08Z"
+  "snap": "2026-12-24T19:57:11Z"
  },
  {
   "id": "war_20261221T180429Z_9R09Y0V9",
