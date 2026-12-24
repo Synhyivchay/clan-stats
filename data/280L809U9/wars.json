@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 3,
-   "pct": 5.0,
-   "attacks": 1
+   "stars": 6,
+   "pct": 10.0,
+   "attacks": 2
   },
   "them": {
    "tag": "#2RLR2P0R9",
@@ -163,6 +163,17 @@
       "o": 2,
       "n": 3,
       "dur": 129
+     },
+     {
+      "d": "#GPLCVGLVC",
+      "dn": "Yujiro Hanma",
+      "dpos": 10,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 3,
+      "n": 3,
+      "dur": 171
      }
     ],
     "def": {
@@ -280,7 +291,7 @@
     }
    }
   ],
-  "snap": "2026-12-24T20:07:11Z"
+  "snap": "2026-12-24T20:12:11Z"
  },
  {
   "id": "war_20261221T180429Z_9R09Y0V9",
