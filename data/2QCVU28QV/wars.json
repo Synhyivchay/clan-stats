@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 85,
-   "pct": 99.13,
-   "attacks": 33
+   "stars": 86,
+   "pct": 99.17,
+   "attacks": 34
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -91,7 +91,19 @@
     "name": "Marc",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#222VQRYP8",
+      "dn": "둥둥방방아빠",
+      "dpos": 14,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 71,
+      "n": 1,
+      "dur": 130
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -768,7 +780,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T20:27:34Z"
+  "snap": "2026-12-25T20:37:34Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
