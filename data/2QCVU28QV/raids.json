@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 156517,
+  "loot": 170980,
   "raids": 1,
-  "attacks": 40,
-  "districts": 14,
+  "attacks": 43,
+  "districts": 15,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -47,6 +47,13 @@
     "loot": 22594
    },
    {
+    "tag": "#80CLP9QQ0",
+    "name": "hazhir ro",
+    "a": 3,
+    "lim": 6,
+    "loot": 14463
+   },
+   {
     "tag": "#9G0GVR8GQ",
     "name": "アイドル",
     "a": 4,
@@ -73,13 +80,6 @@
     "a": 2,
     "lim": 5,
     "loot": 2820
-   },
-   {
-    "tag": "#80CLP9QQ0",
-    "name": "hazhir ro",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
