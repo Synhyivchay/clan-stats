@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 170980,
+  "loot": 179780,
   "raids": 1,
-  "attacks": 43,
-  "districts": 15,
+  "attacks": 45,
+  "districts": 16,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -24,6 +24,13 @@
     "a": 6,
     "lim": 6,
     "loot": 24634
+   },
+   {
+    "tag": "#80CLP9QQ0",
+    "name": "hazhir ro",
+    "a": 5,
+    "lim": 6,
+    "loot": 23263
    },
    {
     "tag": "#YVUPY9UJJ",
@@ -45,13 +52,6 @@
     "a": 6,
     "lim": 6,
     "loot": 22594
-   },
-   {
-    "tag": "#80CLP9QQ0",
-    "name": "hazhir ro",
-    "a": 3,
-    "lim": 6,
-    "loot": 14463
    },
    {
     "tag": "#9G0GVR8GQ",
