@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 79,
-   "pct": 92.47,
-   "attacks": 31
+   "stars": 85,
+   "pct": 99.13,
+   "attacks": 33
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -702,7 +702,30 @@
     "name": "Noah",
     "th": 19,
     "pos": 29,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L9YJPRCG2",
+      "dn": "SleepyTime",
+      "dpos": 27,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 67,
+      "n": 3,
+      "dur": 150
+     },
+     {
+      "d": "#QC9QJ08VL",
+      "dn": "장프로",
+      "dpos": 28,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 68,
+      "n": 3,
+      "dur": 134
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -745,7 +768,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T18:48:08Z"
+  "snap": "2026-12-25T18:53:08Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",

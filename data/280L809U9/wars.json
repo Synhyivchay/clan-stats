@@ -15,7 +15,7 @@
    "level": 25,
    "stars": 56,
    "pct": 96.75,
-   "attacks": 32
+   "attacks": 34
   },
   "them": {
    "tag": "#2RLR2P0R9",
@@ -149,7 +149,30 @@
     "name": "OO REEBOK OO",
     "th": 18,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GYPGPGPC2",
+      "dn": "Glryz",
+      "dpos": 7,
+      "dth": 18,
+      "s": 2,
+      "p": 88,
+      "o": 65,
+      "n": 0,
+      "dur": 180
+     },
+     {
+      "d": "#QUVLL820G",
+      "dn": "Doğanbey 41",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 15,
+      "o": 66,
+      "n": 0,
+      "dur": 15
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -637,7 +660,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T18:48:08Z"
+  "snap": "2026-12-25T18:53:08Z"
  },
  {
   "id": "war_20261221T180429Z_9R09Y0V9",
