@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 33,
-   "pct": 58.45,
-   "attacks": 15
+   "stars": 34,
+   "pct": 61.4,
+   "attacks": 16
   },
   "them": {
    "tag": "#2RLR2P0R9",
@@ -316,6 +316,17 @@
       "o": 22,
       "n": 1,
       "dur": 151
+     },
+     {
+      "d": "#G2G0Y0U8R",
+      "dn": "KIYMASIZ PİDE \"",
+      "dpos": 9,
+      "dth": 18,
+      "s": 1,
+      "p": 59,
+      "o": 23,
+      "n": 1,
+      "dur": 103
      }
     ],
     "def": {
@@ -443,7 +454,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T08:17:47Z"
+  "snap": "2026-12-25T08:22:47Z"
  },
  {
   "id": "war_20261221T180429Z_9R09Y0V9",
