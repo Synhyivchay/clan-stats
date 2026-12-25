@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 246344,
+  "loot": 250843,
   "raids": 2,
-  "attacks": 54,
-  "districts": 22,
+  "attacks": 55,
+  "districts": 23,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -73,6 +73,13 @@
     "a": 6,
     "lim": 6,
     "loot": 23193
+   },
+   {
+    "tag": "#YCU8JR28U",
+    "name": "SHANARA",
+    "a": 1,
+    "lim": 6,
+    "loot": 4499
    }
   ]
  },
