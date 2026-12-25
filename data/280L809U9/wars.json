@@ -2,7 +2,7 @@
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",
   "type": "war",
-  "state": "inWar",
+  "state": "warEnded",
   "prep": "2026-12-23T20:45:44Z",
   "start": "2026-12-24T19:45:44Z",
   "end": "2026-12-25T19:45:44Z",
@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 56,
-   "pct": 96.75,
-   "attacks": 34
+   "stars": 57,
+   "pct": 96.85,
+   "attacks": 36
   },
   "them": {
    "tag": "#2RLR2P0R9",
@@ -289,7 +289,30 @@
     "name": "DimagFM",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GYPGPGPC2",
+      "dn": "Glryz",
+      "dpos": 7,
+      "dth": 18,
+      "s": 2,
+      "p": 91,
+      "o": 67,
+      "n": 0,
+      "dur": 173
+     },
+     {
+      "d": "#L2PL2VLPU",
+      "dn": "GeceBeyi",
+      "dpos": 6,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 68,
+      "n": 1,
+      "dur": 141
+     }
+    ],
     "def": {
      "n": 3,
      "s": 3,
@@ -660,7 +683,9 @@
     }
    }
   ],
-  "snap": "2026-12-25T19:08:08Z"
+  "snap": "2026-12-25T19:47:34Z",
+  "partial": true,
+  "result": "lose"
  },
  {
   "id": "war_20261221T180429Z_9R09Y0V9",
