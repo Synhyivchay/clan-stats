@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 42,
-   "pct": 60.32,
-   "attacks": 18
+   "stars": 48,
+   "pct": 68.32,
+   "attacks": 20
   },
   "them": {
    "tag": "#QCVQ2VLJ",
@@ -468,7 +468,19 @@
     "name": "JOVI",
     "th": 15,
     "pos": 22,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9R9UYQ2P",
+      "dn": "胜者为王",
+      "dpos": 21,
+      "dth": 15,
+      "s": 3,
+      "p": 100,
+      "o": 23,
+      "n": 3,
+      "dur": 171
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -480,7 +492,19 @@
     "name": "Денис",
     "th": 15,
     "pos": 23,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9JJUG8PPP",
+      "dn": "Rudra",
+      "dpos": 23,
+      "dth": 14,
+      "s": 3,
+      "p": 100,
+      "o": 24,
+      "n": 3,
+      "dur": 126
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -535,7 +559,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T04:07:32Z"
+  "snap": "2026-12-25T04:17:32Z"
  },
  {
   "id": "war_20261221T173949Z_GUP0UQU9",
