@@ -22,9 +22,9 @@
    "name": "MEYDAN",
    "badge": "https://api-assets.clashofclans.com/badges/200/IgfhOP6GBkWV-Moug3wlZ0kpS23RsUhXbEYdf3YYG4k.png",
    "level": 14,
-   "stars": 34,
-   "pct": 63.9,
-   "attacks": 15
+   "stars": 37,
+   "pct": 65.0,
+   "attacks": 17
   },
   "members": [
    {
@@ -81,9 +81,9 @@
     "pos": 3,
     "attacks": [],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 95
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -200,9 +200,9 @@
     "pos": 10,
     "attacks": [],
     "def": {
-     "n": 1,
-     "s": 1,
-     "p": 83
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -523,7 +523,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T14:48:08Z"
+  "snap": "2026-12-25T14:53:08Z"
  },
  {
   "id": "war_20261221T180429Z_9R09Y0V9",
