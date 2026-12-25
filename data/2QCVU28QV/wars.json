@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 74,
-   "pct": 86.03,
-   "attacks": 29
+   "stars": 77,
+   "pct": 89.37,
+   "attacks": 30
   },
   "them": {
    "tag": "#2YVQUCLPP",
    "name": "노터치",
    "badge": "https://api-assets.clashofclans.com/badges/200/PZkPot-lujNnctM-lfgj8tGYpwVZnHnxRktwWBXc_XM.png",
    "level": 29,
-   "stars": 84,
-   "pct": 93.33,
-   "attacks": 33
+   "stars": 87,
+   "pct": 96.67,
+   "attacks": 34
   },
   "members": [
    {
@@ -150,7 +150,19 @@
     "name": "Kingdingeling",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QUU90GCRR",
+      "dn": "영남매-오버홀",
+      "dpos": 26,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 64,
+      "n": 3,
+      "dur": 89
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -657,9 +669,9 @@
     "pos": 27,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -722,7 +734,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T17:13:08Z"
+  "snap": "2026-12-25T17:18:08Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
