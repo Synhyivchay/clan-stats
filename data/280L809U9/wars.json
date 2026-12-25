@@ -14,8 +14,8 @@
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
    "stars": 56,
-   "pct": 96.5,
-   "attacks": 30
+   "pct": 96.75,
+   "attacks": 31
   },
   "them": {
    "tag": "#2RLR2P0R9",
@@ -278,7 +278,19 @@
     "name": "Boston",
     "th": 18,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GYPGPGPC2",
+      "dn": "Glryz",
+      "dpos": 7,
+      "dth": 18,
+      "s": 2,
+      "p": 94,
+      "o": 63,
+      "n": 0,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -614,7 +626,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T18:28:08Z"
+  "snap": "2026-12-25T18:33:08Z"
  },
  {
   "id": "war_20261221T180429Z_9R09Y0V9",
