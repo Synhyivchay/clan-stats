@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 28841,
+  "loot": 35706,
   "raids": 0,
-  "attacks": 6,
+  "attacks": 8,
   "districts": 2,
   "offReward": 0,
   "defReward": 0,
@@ -17,6 +17,13 @@
     "a": 6,
     "lim": 6,
     "loot": 28841
+   },
+   {
+    "tag": "#9090P29L9",
+    "name": "Louis™️187",
+    "a": 2,
+    "lim": 5,
+    "loot": 6865
    }
   ]
  },
