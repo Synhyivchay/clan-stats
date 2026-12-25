@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 29,
-   "pct": 35.0,
-   "attacks": 11
+   "stars": 31,
+   "pct": 38.3,
+   "attacks": 12
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -256,6 +256,17 @@
       "o": 19,
       "n": 3,
       "dur": 135
+     },
+     {
+      "d": "#222VQRYP8",
+      "dn": "둥둥방방아빠",
+      "dpos": 14,
+      "dth": 19,
+      "s": 2,
+      "p": 99,
+      "o": 20,
+      "n": 2,
+      "dur": 180
      }
     ],
     "def": {
@@ -515,7 +526,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T08:57:47Z"
+  "snap": "2026-12-25T09:02:47Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
