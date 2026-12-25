@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 335950,
+  "loot": 342604,
   "raids": 3,
-  "attacks": 73,
-  "districts": 28,
+  "attacks": 74,
+  "districts": 29,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -24,6 +24,13 @@
     "a": 6,
     "lim": 6,
     "loot": 35135
+   },
+   {
+    "tag": "#G298UUQQL",
+    "name": "Қыран) •_•",
+    "a": 6,
+    "lim": 6,
+    "loot": 33783
    },
    {
     "tag": "#GRQC2829L",
@@ -52,13 +59,6 @@
     "a": 6,
     "lim": 6,
     "loot": 28642
-   },
-   {
-    "tag": "#G298UUQQL",
-    "name": "Қыран) •_•",
-    "a": 5,
-    "lim": 6,
-    "loot": 27129
    },
    {
     "tag": "#LC8Y8VP9Y",
