@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 388453,
+  "loot": 394813,
   "raids": 3,
-  "attacks": 85,
+  "attacks": 88,
   "districts": 35,
   "offReward": 0,
   "defReward": 0,
@@ -103,18 +103,18 @@
     "loot": 13798
    },
    {
+    "tag": "#GUPY0JL0C",
+    "name": "салфетка",
+    "a": 6,
+    "lim": 6,
+    "loot": 13545
+   },
+   {
     "tag": "#GGG809VPU",
     "name": "Ратмир",
     "a": 6,
     "lim": 6,
     "loot": 9550
-   },
-   {
-    "tag": "#GUPY0JL0C",
-    "name": "салфетка",
-    "a": 3,
-    "lim": 6,
-    "loot": 7185
    }
   ]
  },
