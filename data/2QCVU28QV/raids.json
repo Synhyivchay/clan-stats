@@ -4,19 +4,19 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 7350,
+  "loot": 20252,
   "raids": 0,
-  "attacks": 2,
-  "districts": 0,
+  "attacks": 4,
+  "districts": 1,
   "offReward": 0,
   "defReward": 0,
   "members": [
    {
     "tag": "#YU99PU9GQ",
     "name": "Luka Tate",
-    "a": 2,
-    "lim": 5,
-    "loot": 7350
+    "a": 4,
+    "lim": 6,
+    "loot": 20252
    }
   ]
  },
