@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 97984,
+  "loot": 102554,
   "raids": 0,
-  "attacks": 24,
+  "attacks": 25,
   "districts": 8,
   "offReward": 0,
   "defReward": 0,
@@ -38,6 +38,13 @@
     "a": 6,
     "lim": 6,
     "loot": 9550
+   },
+   {
+    "tag": "#LC8Y8VP9Y",
+    "name": "тренер боря",
+    "a": 1,
+    "lim": 5,
+    "loot": 4570
    }
   ]
  },
