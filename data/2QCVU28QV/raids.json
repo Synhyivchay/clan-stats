@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 206031,
+  "loot": 223057,
   "raids": 2,
-  "attacks": 52,
-  "districts": 18,
+  "attacks": 55,
+  "districts": 20,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -61,6 +61,13 @@
     "loot": 22594
    },
    {
+    "tag": "#2RJ9YL8Y0",
+    "name": "ThomasCzika",
+    "a": 4,
+    "lim": 6,
+    "loot": 20946
+   },
+   {
     "tag": "#9G0GVR8GQ",
     "name": "アイドル",
     "a": 6,
@@ -73,13 +80,6 @@
     "a": 1,
     "lim": 5,
     "loot": 7270
-   },
-   {
-    "tag": "#2RJ9YL8Y0",
-    "name": "ThomasCzika",
-    "a": 1,
-    "lim": 5,
-    "loot": 3920
    },
    {
     "tag": "#Y82GLVV9U",
