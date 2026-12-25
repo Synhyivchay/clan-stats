@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 86,
-   "pct": 99.17,
-   "attacks": 34
+   "stars": 89,
+   "pct": 99.77,
+   "attacks": 37
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -102,6 +102,17 @@
       "o": 71,
       "n": 1,
       "dur": 130
+     },
+     {
+      "d": "#9YRU8PLG8",
+      "dn": "°Red°Bull°",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 73,
+      "n": 1,
+      "dur": 125
      }
     ],
     "def": {
@@ -702,7 +713,30 @@
     "name": "David",
     "th": 19,
     "pos": 28,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G80YLVCJQ",
+      "dn": "유니콘",
+      "dpos": 6,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 72,
+      "n": 1,
+      "dur": 131
+     },
+     {
+      "d": "#92908UPPL",
+      "dn": "제드",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 74,
+      "n": 1,
+      "dur": 132
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -780,7 +814,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T20:37:34Z"
+  "snap": "2026-12-25T20:42:34Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
