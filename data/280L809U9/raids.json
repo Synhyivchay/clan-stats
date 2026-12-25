@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 322271,
+  "loot": 335950,
   "raids": 3,
-  "attacks": 70,
-  "districts": 27,
+  "attacks": 73,
+  "districts": 28,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -54,6 +54,13 @@
     "loot": 28642
    },
    {
+    "tag": "#G298UUQQL",
+    "name": "Қыран) •_•",
+    "a": 5,
+    "lim": 6,
+    "loot": 27129
+   },
+   {
     "tag": "#LC8Y8VP9Y",
     "name": "тренер боря",
     "a": 6,
@@ -87,13 +94,6 @@
     "a": 4,
     "lim": 6,
     "loot": 13798
-   },
-   {
-    "tag": "#G298UUQQL",
-    "name": "Қыран) •_•",
-    "a": 2,
-    "lim": 5,
-    "loot": 13450
    },
    {
     "tag": "#GGG809VPU",
