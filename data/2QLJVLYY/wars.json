@@ -15,16 +15,16 @@
    "level": 34,
    "stars": 75,
    "pct": 100.0,
-   "attacks": 38
+   "attacks": 40
   },
   "them": {
    "tag": "#QCVQ2VLJ",
    "name": "WAR WORLD",
    "badge": "https://api-assets.clashofclans.com/badges/200/zcFsH05iz2-KHMIUs9nZ8RpqkFJ3gUPGlN2SnUs740Q.png",
    "level": 32,
-   "stars": 53,
-   "pct": 74.64,
-   "attacks": 26
+   "stars": 58,
+   "pct": 79.68,
+   "attacks": 28
   },
   "members": [
    {
@@ -161,7 +161,30 @@
     "name": "000Roma000",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8L8V889G8",
+      "dn": "KHIZAR",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 7,
+      "o": 67,
+      "n": 0,
+      "dur": 4
+     },
+     {
+      "d": "#8CJCJGCVY",
+      "dn": "Ä$H",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 10,
+      "o": 68,
+      "n": 0,
+      "dur": 7
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -198,9 +221,9 @@
      }
     ],
     "def": {
-     "n": 1,
-     "s": 1,
-     "p": 74
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -233,9 +256,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -765,7 +788,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T18:08:08Z"
+  "snap": "2026-12-25T18:13:08Z"
  },
  {
   "id": "war_20261221T173949Z_GUP0UQU9",
