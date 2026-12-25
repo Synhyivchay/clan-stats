@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 61,
-   "pct": 71.63,
-   "attacks": 24
+   "stars": 64,
+   "pct": 74.97,
+   "attacks": 25
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -656,6 +656,17 @@
       "o": 49,
       "n": 3,
       "dur": 128
+     },
+     {
+      "d": "#QYJ2YGYJQ",
+      "dn": "틀니닥닥",
+      "dpos": 29,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 51,
+      "n": 3,
+      "dur": 152
      }
     ],
     "def": {
@@ -665,7 +676,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T12:22:48Z"
+  "snap": "2026-12-25T12:27:47Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
