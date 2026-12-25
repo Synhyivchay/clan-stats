@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 21,
-   "pct": 35.0,
-   "attacks": 7
+   "stars": 25,
+   "pct": 43.85,
+   "attacks": 9
   },
   "them": {
    "tag": "#2RLR2P0R9",
@@ -258,7 +258,19 @@
     "name": "RECORD",
     "th": 17,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#R2JQYP28G",
+      "dn": "Kaura Hanayama",
+      "dpos": 16,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 15,
+      "n": 3,
+      "dur": 99
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -318,7 +330,19 @@
     "name": "Champ",
     "th": 12,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GJ92VVPR9",
+      "dn": "Ömer",
+      "dpos": 19,
+      "dth": 14,
+      "s": 1,
+      "p": 77,
+      "o": 16,
+      "n": 1,
+      "dur": 123
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -350,7 +374,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T06:22:32Z"
+  "snap": "2026-12-25T06:32:32Z"
  },
  {
   "id": "war_20261221T180429Z_9R09Y0V9",
