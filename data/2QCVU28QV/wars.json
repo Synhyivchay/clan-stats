@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 58,
-   "pct": 68.3,
-   "attacks": 23
+   "stars": 61,
+   "pct": 71.63,
+   "attacks": 24
   },
   "them": {
    "tag": "#2YVQUCLPP",
    "name": "노터치",
    "badge": "https://api-assets.clashofclans.com/badges/200/PZkPot-lujNnctM-lfgj8tGYpwVZnHnxRktwWBXc_XM.png",
    "level": 29,
-   "stars": 71,
-   "pct": 82.63,
-   "attacks": 25
+   "stars": 74,
+   "pct": 85.97,
+   "attacks": 26
   },
   "members": [
    {
@@ -540,9 +540,9 @@
     "pos": 24,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -645,7 +645,19 @@
     "name": "Monkey D. Lorik",
     "th": 19,
     "pos": 30,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LG98QV00R",
+      "dn": "위드",
+      "dpos": 30,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 49,
+      "n": 3,
+      "dur": 128
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -653,7 +665,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T12:17:47Z"
+  "snap": "2026-12-25T12:22:48Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",

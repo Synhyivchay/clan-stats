@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 181824,
+  "loot": 202742,
   "raids": 1,
-  "attacks": 40,
-  "districts": 15,
+  "attacks": 44,
+  "districts": 17,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -24,6 +24,13 @@
     "a": 6,
     "lim": 6,
     "loot": 35135
+   },
+   {
+    "tag": "#GRQC2829L",
+    "name": "ed_sans_123",
+    "a": 6,
+    "lim": 6,
+    "loot": 31705
    },
    {
     "tag": "#GLCVPCCQ2",
@@ -47,11 +54,11 @@
     "loot": 24657
    },
    {
-    "tag": "#GRQC2829L",
-    "name": "ed_sans_123",
-    "a": 3,
+    "tag": "#8Q9YGCJYC",
+    "name": "Артур",
+    "a": 2,
     "lim": 6,
-    "loot": 16724
+    "loot": 11337
    },
    {
     "tag": "#GGG809VPU",
@@ -59,13 +66,6 @@
     "a": 6,
     "lim": 6,
     "loot": 9550
-   },
-   {
-    "tag": "#8Q9YGCJYC",
-    "name": "Артур",
-    "a": 1,
-    "lim": 5,
-    "loot": 5400
    }
   ]
  },
