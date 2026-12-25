@@ -15,16 +15,16 @@
    "level": 34,
    "stars": 75,
    "pct": 100.0,
-   "attacks": 40
+   "attacks": 44
   },
   "them": {
    "tag": "#QCVQ2VLJ",
    "name": "WAR WORLD",
    "badge": "https://api-assets.clashofclans.com/badges/200/zcFsH05iz2-KHMIUs9nZ8RpqkFJ3gUPGlN2SnUs740Q.png",
    "level": 32,
-   "stars": 58,
-   "pct": 79.68,
-   "attacks": 28
+   "stars": 66,
+   "pct": 88.0,
+   "attacks": 31
   },
   "members": [
    {
@@ -149,7 +149,30 @@
     "name": "000Sergey000",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8L8V889G8",
+      "dn": "KHIZAR",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 9,
+      "o": 73,
+      "n": 0,
+      "dur": 11
+     },
+     {
+      "d": "#8CJCJGCVY",
+      "dn": "Ä$H",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 16,
+      "o": 74,
+      "n": 0,
+      "dur": 15
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -326,9 +349,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -373,9 +396,9 @@
     "pos": 12,
     "attacks": [],
     "def": {
-     "n": 1,
-     "s": 1,
-     "p": 92
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -478,9 +501,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -488,7 +511,30 @@
     "name": "Relax",
     "th": 18,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8L8V889G8",
+      "dn": "KHIZAR",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 4,
+      "o": 70,
+      "n": 0,
+      "dur": 6
+     },
+     {
+      "d": "#8CJCJGCVY",
+      "dn": "Ä$H",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 9,
+      "o": 71,
+      "n": 0,
+      "dur": 7
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -788,7 +834,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T18:13:08Z"
+  "snap": "2026-12-25T18:18:08Z"
  },
  {
   "id": "war_20261221T173949Z_GUP0UQU9",
