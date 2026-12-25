@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 342604,
+  "loot": 347044,
   "raids": 3,
-  "attacks": 74,
+  "attacks": 75,
   "districts": 29,
   "offReward": 0,
   "defReward": 0,
@@ -61,6 +61,13 @@
     "loot": 28642
    },
    {
+    "tag": "#8Q9YGCJYC",
+    "name": "Артур",
+    "a": 5,
+    "lim": 6,
+    "loot": 26022
+   },
+   {
     "tag": "#LC8Y8VP9Y",
     "name": "тренер боря",
     "a": 6,
@@ -80,13 +87,6 @@
     "a": 6,
     "lim": 6,
     "loot": 22423
-   },
-   {
-    "tag": "#8Q9YGCJYC",
-    "name": "Артур",
-    "a": 4,
-    "lim": 6,
-    "loot": 21582
    },
    {
     "tag": "#G8UVG8QU8",
