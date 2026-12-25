@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 172377,
-  "raids": 1,
-  "attacks": 38,
-  "districts": 16,
+  "loot": 195570,
+  "raids": 2,
+  "attacks": 44,
+  "districts": 18,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -52,6 +52,13 @@
     "a": 6,
     "lim": 6,
     "loot": 23215
+   },
+   {
+    "tag": "#GQ0RPG8L2",
+    "name": "Rimeke",
+    "a": 6,
+    "lim": 6,
+    "loot": 23193
    },
    {
     "tag": "#89RL09YL9",

@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 64,
-   "pct": 74.97,
-   "attacks": 25
+   "stars": 65,
+   "pct": 76.03,
+   "attacks": 26
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -490,7 +490,19 @@
     "name": "LokiPhil",
     "th": 19,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GCC0QLP9V",
+      "dn": "레드",
+      "dpos": 25,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 52,
+      "n": 1,
+      "dur": 129
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -676,7 +688,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T12:27:47Z"
+  "snap": "2026-12-25T12:32:47Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
