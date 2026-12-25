@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 347044,
+  "loot": 352042,
   "raids": 3,
-  "attacks": 75,
-  "districts": 29,
+  "attacks": 76,
+  "districts": 30,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -40,6 +40,13 @@
     "loot": 31705
    },
    {
+    "tag": "#8Q9YGCJYC",
+    "name": "Артур",
+    "a": 6,
+    "lim": 6,
+    "loot": 31020
+   },
+   {
     "tag": "#9LLUUULPG",
     "name": "F.A.N.T.O.M",
     "a": 6,
@@ -59,13 +66,6 @@
     "a": 6,
     "lim": 6,
     "loot": 28642
-   },
-   {
-    "tag": "#8Q9YGCJYC",
-    "name": "Артур",
-    "a": 5,
-    "lim": 6,
-    "loot": 26022
    },
    {
     "tag": "#LC8Y8VP9Y",
