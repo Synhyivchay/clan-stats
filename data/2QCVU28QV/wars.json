@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 41,
-   "pct": 48.33,
-   "attacks": 17
+   "stars": 44,
+   "pct": 51.67,
+   "attacks": 18
   },
   "them": {
    "tag": "#2YVQUCLPP",
    "name": "노터치",
    "badge": "https://api-assets.clashofclans.com/badges/200/PZkPot-lujNnctM-lfgj8tGYpwVZnHnxRktwWBXc_XM.png",
    "level": 29,
-   "stars": 30,
-   "pct": 33.33,
-   "attacks": 10
+   "stars": 36,
+   "pct": 40.0,
+   "attacks": 12
   },
   "members": [
    {
@@ -246,9 +246,9 @@
     "pos": 11,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -258,9 +258,9 @@
     "pos": 12,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -420,6 +420,17 @@
       "o": 27,
       "n": 2,
       "dur": 180
+     },
+     {
+      "d": "#PVV0LRLC",
+      "dn": "페가수스",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 29,
+      "n": 3,
+      "dur": 152
      }
     ],
     "def": {
@@ -584,7 +595,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T09:57:47Z"
+  "snap": "2026-12-25T10:02:48Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
