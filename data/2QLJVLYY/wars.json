@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 34,
-   "pct": 47.12,
-   "attacks": 12
+   "stars": 36,
+   "pct": 52.4,
+   "attacks": 14
   },
   "them": {
    "tag": "#QCVQ2VLJ",
@@ -458,7 +458,30 @@
     "name": "santi14",
     "th": 14,
     "pos": 25,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QGUUCU2JJ",
+      "dn": "Smokie",
+      "dpos": 25,
+      "dth": 14,
+      "s": 1,
+      "p": 57,
+      "o": 17,
+      "n": 1,
+      "dur": 89
+     },
+     {
+      "d": "#8992CQU2U",
+      "dn": "ITKattappa",
+      "dpos": 24,
+      "dth": 14,
+      "s": 1,
+      "p": 75,
+      "o": 18,
+      "n": 1,
+      "dur": 70
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
