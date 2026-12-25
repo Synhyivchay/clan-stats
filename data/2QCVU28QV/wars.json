@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 51
+   "attacks": 52
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -768,7 +768,19 @@
     "name": "EZ⚡Mr Tanic²™⚡",
     "th": 19,
     "pos": 24,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LPYG9LQR",
+      "dn": "LOouumos",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 91,
+      "n": 0,
+      "dur": 136
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -975,7 +987,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T23:22:34Z"
+  "snap": "2026-12-25T23:27:35Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
