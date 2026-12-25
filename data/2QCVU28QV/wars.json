@@ -22,9 +22,9 @@
    "name": "노터치",
    "badge": "https://api-assets.clashofclans.com/badges/200/PZkPot-lujNnctM-lfgj8tGYpwVZnHnxRktwWBXc_XM.png",
    "level": 29,
-   "stars": 64,
-   "pct": 73.2,
-   "attacks": 22
+   "stars": 69,
+   "pct": 79.47,
+   "attacks": 24
   },
   "members": [
    {
@@ -504,9 +504,9 @@
     "pos": 21,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -516,9 +516,9 @@
     "pos": 22,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 88
     }
    },
    {
@@ -653,7 +653,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T11:57:47Z"
+  "snap": "2026-12-25T12:02:47Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
