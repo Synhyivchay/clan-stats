@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 202111,
+  "loot": 206031,
   "raids": 2,
-  "attacks": 51,
+  "attacks": 52,
   "districts": 18,
   "offReward": 0,
   "defReward": 0,
@@ -73,6 +73,13 @@
     "a": 1,
     "lim": 5,
     "loot": 7270
+   },
+   {
+    "tag": "#2RJ9YL8Y0",
+    "name": "ThomasCzika",
+    "a": 1,
+    "lim": 5,
+    "loot": 3920
    },
    {
     "tag": "#Y82GLVV9U",
