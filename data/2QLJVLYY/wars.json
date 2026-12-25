@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 39,
-   "pct": 59.32,
-   "attacks": 16
+   "stars": 41,
+   "pct": 60.2,
+   "attacks": 17
   },
   "them": {
    "tag": "#QCVQ2VLJ",
@@ -362,7 +362,19 @@
     "name": "Адик",
     "th": 18,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PC8UVLGYL",
+      "dn": "Déep Rock india",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 21,
+      "n": 2,
+      "dur": 161
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -512,7 +524,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T02:47:32Z"
+  "snap": "2026-12-25T02:52:32Z"
  },
  {
   "id": "war_20261221T173949Z_GUP0UQU9",
