@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 130610,
+  "loot": 140668,
   "raids": 1,
-  "attacks": 30,
-  "districts": 12,
+  "attacks": 32,
+  "districts": 13,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -17,6 +17,13 @@
     "a": 6,
     "lim": 6,
     "loot": 29997
+   },
+   {
+    "tag": "#2LCGCPR80",
+    "name": "NumTorum",
+    "a": 6,
+    "lim": 6,
+    "loot": 29983
    },
    {
     "tag": "#LQGGPPC92",
@@ -31,13 +38,6 @@
     "a": 6,
     "lim": 6,
     "loot": 24344
-   },
-   {
-    "tag": "#2LCGCPR80",
-    "name": "NumTorum",
-    "a": 4,
-    "lim": 6,
-    "loot": 19925
    },
    {
     "tag": "#8GGC8UY08",

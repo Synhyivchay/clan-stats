@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 33,
-   "pct": 38.47,
-   "attacks": 13
+   "stars": 36,
+   "pct": 41.8,
+   "attacks": 15
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -173,6 +173,17 @@
       "o": 21,
       "n": 2,
       "dur": 129
+     },
+     {
+      "d": "#VVQYGU0J",
+      "dn": "포오",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 23,
+      "n": 1,
+      "dur": 141
      }
     ],
     "def": {
@@ -351,7 +362,19 @@
     "name": "lenny",
     "th": 19,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#VVQYGU0J",
+      "dn": "포오",
+      "dpos": 5,
+      "dth": 19,
+      "s": 2,
+      "p": 70,
+      "o": 22,
+      "n": 2,
+      "dur": 147
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -538,7 +561,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T09:12:47Z"
+  "snap": "2026-12-25T09:17:47Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
