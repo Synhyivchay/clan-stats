@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 226353,
+  "loot": 229862,
   "raids": 2,
-  "attacks": 50,
-  "districts": 20,
+  "attacks": 51,
+  "districts": 21,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -70,9 +70,9 @@
    {
     "tag": "#G98Y99YU0",
     "name": "santi14",
-    "a": 2,
-    "lim": 5,
-    "loot": 7205
+    "a": 3,
+    "lim": 6,
+    "loot": 10714
    }
   ]
  },
