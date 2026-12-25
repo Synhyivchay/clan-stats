@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 54,
-   "pct": 76.32,
-   "attacks": 22
+   "stars": 58,
+   "pct": 80.32,
+   "attacks": 25
   },
   "them": {
    "tag": "#QCVQ2VLJ",
@@ -44,7 +44,19 @@
     "name": "малько",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LLQUVR20L",
+      "dn": "ＴＯＭ",
+      "dpos": 13,
+      "dth": 18,
+      "s": 2,
+      "p": 98,
+      "o": 30,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -539,7 +551,30 @@
     "name": "denchik",
     "th": 14,
     "pos": 24,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QGUUCU2JJ",
+      "dn": "Smokie",
+      "dpos": 25,
+      "dth": 14,
+      "s": 2,
+      "p": 69,
+      "o": 29,
+      "n": 1,
+      "dur": 82
+     },
+     {
+      "d": "#8992CQU2U",
+      "dn": "ITKattappa",
+      "dpos": 24,
+      "dth": 14,
+      "s": 2,
+      "p": 65,
+      "o": 31,
+      "n": 1,
+      "dur": 81
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -582,7 +617,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T06:12:32Z"
+  "snap": "2026-12-25T06:17:32Z"
  },
  {
   "id": "war_20261221T173949Z_GUP0UQU9",
