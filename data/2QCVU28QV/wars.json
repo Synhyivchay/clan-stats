@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 7,
-   "pct": 8.5,
-   "attacks": 3
+   "stars": 10,
+   "pct": 11.83,
+   "attacks": 4
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -92,7 +92,19 @@
     "name": "Luka Tate",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LPYG9LQR",
+      "dn": "LOouumos",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 12,
+      "n": 3,
+      "dur": 170
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -423,7 +435,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T08:07:47Z"
+  "snap": "2026-12-25T08:12:47Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",

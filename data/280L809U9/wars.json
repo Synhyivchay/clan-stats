@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 32,
-   "pct": 57.65,
-   "attacks": 14
+   "stars": 33,
+   "pct": 58.45,
+   "attacks": 15
   },
   "them": {
    "tag": "#2RLR2P0R9",
@@ -305,7 +305,19 @@
     "name": "Mr Bubblu",
     "th": 14,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GJ92VVPR9",
+      "dn": "Ömer",
+      "dpos": 19,
+      "dth": 14,
+      "s": 2,
+      "p": 93,
+      "o": 22,
+      "n": 1,
+      "dur": 151
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -431,7 +443,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T08:07:47Z"
+  "snap": "2026-12-25T08:12:47Z"
  },
  {
   "id": "war_20261221T180429Z_9R09Y0V9",

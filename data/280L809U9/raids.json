@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 60014,
+  "loot": 88434,
   "raids": 0,
-  "attacks": 13,
-  "districts": 4,
+  "attacks": 18,
+  "districts": 7,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#LRR9VR0CY",
+    "name": "Begbus",
+    "a": 6,
+    "lim": 6,
+    "loot": 35135
+   },
    {
     "tag": "#GLCVPCCQ2",
     "name": "Ragnar",
@@ -24,13 +31,6 @@
     "a": 6,
     "lim": 6,
     "loot": 24657
-   },
-   {
-    "tag": "#LRR9VR0CY",
-    "name": "Begbus",
-    "a": 1,
-    "lim": 5,
-    "loot": 6715
    }
   ]
  },
