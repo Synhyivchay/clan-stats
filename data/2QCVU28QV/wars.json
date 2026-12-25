@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 49
+   "attacks": 50
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -839,7 +839,19 @@
     "name": "Leon",
     "th": 19,
     "pos": 27,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LPYG9LQR",
+      "dn": "LOouumos",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 59,
+      "o": 89,
+      "n": 0,
+      "dur": 79
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -952,7 +964,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T22:57:34Z"
+  "snap": "2026-12-25T23:07:34Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
