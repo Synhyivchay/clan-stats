@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 39,
-   "pct": 45.13,
-   "attacks": 16
+   "stars": 41,
+   "pct": 48.33,
+   "attacks": 17
   },
   "them": {
    "tag": "#2YVQUCLPP",
    "name": "노터치",
    "badge": "https://api-assets.clashofclans.com/badges/200/PZkPot-lujNnctM-lfgj8tGYpwVZnHnxRktwWBXc_XM.png",
    "level": 29,
-   "stars": 27,
-   "pct": 30.0,
-   "attacks": 9
+   "stars": 30,
+   "pct": 33.33,
+   "attacks": 10
   },
   "members": [
    {
@@ -222,9 +222,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -409,7 +409,19 @@
     "name": "hazhir ro",
     "th": 19,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G80YLVCJQ",
+      "dn": "유니콘",
+      "dpos": 6,
+      "dth": 19,
+      "s": 2,
+      "p": 96,
+      "o": 27,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -572,7 +584,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T09:52:47Z"
+  "snap": "2026-12-25T09:57:47Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
