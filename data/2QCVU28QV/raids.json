@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 131883,
+  "loot": 141975,
   "raids": 1,
-  "attacks": 34,
-  "districts": 11,
+  "attacks": 36,
+  "districts": 12,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -54,6 +54,13 @@
     "loot": 10928
    },
    {
+    "tag": "#CCLJJJ80",
+    "name": "受理freestyle",
+    "a": 2,
+    "lim": 6,
+    "loot": 10092
+   },
+   {
     "tag": "#LG8YC2Y92",
     "name": "Kingdingeling",
     "a": 1,
@@ -66,13 +73,6 @@
     "a": 2,
     "lim": 5,
     "loot": 2820
-   },
-   {
-    "tag": "#CCLJJJ80",
-    "name": "受理freestyle",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
