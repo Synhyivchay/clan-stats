@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 352042,
+  "loot": 357437,
   "raids": 3,
-  "attacks": 76,
+  "attacks": 77,
   "districts": 30,
   "offReward": 0,
   "defReward": 0,
@@ -101,6 +101,13 @@
     "a": 6,
     "lim": 6,
     "loot": 9550
+   },
+   {
+    "tag": "#QJYVP0JJU",
+    "name": "Partizan",
+    "a": 1,
+    "lim": 5,
+    "loot": 5395
    }
   ]
  },
