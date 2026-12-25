@@ -13,18 +13,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 74,
-   "pct": 98.76,
-   "attacks": 33
+   "stars": 75,
+   "pct": 100.0,
+   "attacks": 34
   },
   "them": {
    "tag": "#QCVQ2VLJ",
    "name": "WAR WORLD",
    "badge": "https://api-assets.clashofclans.com/badges/200/zcFsH05iz2-KHMIUs9nZ8RpqkFJ3gUPGlN2SnUs740Q.png",
    "level": 32,
-   "stars": 21,
-   "pct": 31.32,
-   "attacks": 10
+   "stars": 24,
+   "pct": 35.32,
+   "attacks": 11
   },
   "members": [
    {
@@ -547,6 +547,17 @@
       "o": 43,
       "n": 1,
       "dur": 101
+     },
+     {
+      "d": "#QGUUCU2JJ",
+      "dn": "Smokie",
+      "dpos": 25,
+      "dth": 14,
+      "s": 3,
+      "p": 100,
+      "o": 44,
+      "n": 1,
+      "dur": 131
      }
     ],
     "def": {
@@ -702,13 +713,13 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    }
   ],
-  "snap": "2026-12-25T15:53:08Z"
+  "snap": "2026-12-25T15:58:08Z"
  },
  {
   "id": "war_20261221T173949Z_GUP0UQU9",
