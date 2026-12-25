@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 123944,
+  "loot": 135857,
   "raids": 1,
-  "attacks": 30,
-  "districts": 10,
+  "attacks": 32,
+  "districts": 11,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -40,18 +40,18 @@
     "loot": 24657
    },
    {
+    "tag": "#GJ8R8L2C8",
+    "name": "Pavel",
+    "a": 2,
+    "lim": 6,
+    "loot": 11913
+   },
+   {
     "tag": "#GGG809VPU",
     "name": "Ратмир",
     "a": 6,
     "lim": 6,
     "loot": 9550
-   },
-   {
-    "tag": "#GJ8R8L2C8",
-    "name": "Pavel",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
