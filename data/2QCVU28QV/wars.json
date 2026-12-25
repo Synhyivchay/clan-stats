@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 26,
-   "pct": 31.67,
-   "attacks": 10
+   "stars": 29,
+   "pct": 35.0,
+   "attacks": 11
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -245,7 +245,19 @@
     "name": "Louis™️187",
     "th": 19,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2RPG9YV02",
+      "dn": "존잘진열",
+      "dpos": 15,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 19,
+      "n": 3,
+      "dur": 135
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -503,7 +515,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T08:52:47Z"
+  "snap": "2026-12-25T08:57:47Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
