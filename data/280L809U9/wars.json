@@ -14,8 +14,8 @@
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
    "stars": 56,
-   "pct": 96.15,
-   "attacks": 28
+   "pct": 96.5,
+   "attacks": 30
   },
   "them": {
    "tag": "#2RLR2P0R9",
@@ -161,7 +161,30 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GYPGPGPC2",
+      "dn": "Glryz",
+      "dpos": 7,
+      "dth": 18,
+      "s": 2,
+      "p": 78,
+      "o": 61,
+      "n": 0,
+      "dur": 137
+     },
+     {
+      "d": "#L2PL2VLPU",
+      "dn": "GeceBeyi",
+      "dpos": 6,
+      "dth": 18,
+      "s": 2,
+      "p": 98,
+      "o": 62,
+      "n": 0,
+      "dur": 149
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -591,7 +614,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T18:23:08Z"
+  "snap": "2026-12-25T18:28:08Z"
  },
  {
   "id": "war_20261221T180429Z_9R09Y0V9",
