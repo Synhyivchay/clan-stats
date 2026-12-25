@@ -15,7 +15,7 @@
    "level": 34,
    "stars": 75,
    "pct": 100.0,
-   "attacks": 36
+   "attacks": 37
   },
   "them": {
    "tag": "#QCVQ2VLJ",
@@ -547,7 +547,19 @@
     "name": "PRO 777",
     "th": 16,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#99P8QGPC8",
+      "dn": "Tushar chauhan",
+      "dpos": 15,
+      "dth": 18,
+      "s": 2,
+      "p": 95,
+      "o": 60,
+      "n": 0,
+      "dur": 164
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -742,7 +754,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T17:48:08Z"
+  "snap": "2026-12-25T17:53:08Z"
  },
  {
   "id": "war_20261221T173949Z_GUP0UQU9",
