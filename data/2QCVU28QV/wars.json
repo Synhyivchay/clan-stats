@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 19,
-   "pct": 21.83,
-   "attacks": 7
+   "stars": 22,
+   "pct": 25.17,
+   "attacks": 8
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -413,7 +413,19 @@
     "name": "受理freestyle",
     "th": 19,
     "pos": 26,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#22JPCLGR9",
+      "dn": "=K=",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 16,
+      "n": 3,
+      "dur": 145
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -469,7 +481,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T08:37:48Z"
+  "snap": "2026-12-25T08:42:48Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
