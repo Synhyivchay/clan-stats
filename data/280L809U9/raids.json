@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 94214,
+  "loot": 97984,
   "raids": 0,
-  "attacks": 21,
+  "attacks": 24,
   "districts": 8,
   "offReward": 0,
   "defReward": 0,
@@ -35,9 +35,9 @@
    {
     "tag": "#GGG809VPU",
     "name": "Ратмир",
-    "a": 3,
+    "a": 6,
     "lim": 6,
-    "loot": 5780
+    "loot": 9550
    }
   ]
  },
