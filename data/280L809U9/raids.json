@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 284201,
+  "loot": 295023,
   "raids": 2,
-  "attacks": 62,
-  "districts": 25,
+  "attacks": 64,
+  "districts": 26,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -31,6 +31,13 @@
     "a": 6,
     "lim": 6,
     "loot": 31705
+   },
+   {
+    "tag": "#9LLUUULPG",
+    "name": "F.A.N.T.O.M",
+    "a": 6,
+    "lim": 6,
+    "loot": 29913
    },
    {
     "tag": "#VV02PYVV",
@@ -73,13 +80,6 @@
     "a": 4,
     "lim": 6,
     "loot": 21582
-   },
-   {
-    "tag": "#9LLUUULPG",
-    "name": "F.A.N.T.O.M",
-    "a": 4,
-    "lim": 6,
-    "loot": 19091
    },
    {
     "tag": "#GGG809VPU",
