@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 89,
    "pct": 99.77,
-   "attacks": 37
+   "attacks": 39
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -67,7 +67,30 @@
     "name": "Rudi",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#UCJGVCQL",
+      "dn": "Raze",
+      "dpos": 23,
+      "dth": 19,
+      "s": 2,
+      "p": 71,
+      "o": 75,
+      "n": 0,
+      "dur": 103
+     },
+     {
+      "d": "#LPYG9LQR",
+      "dn": "LOouumos",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 21,
+      "o": 76,
+      "n": 0,
+      "dur": 19
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -814,7 +837,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T20:52:34Z"
+  "snap": "2026-12-25T21:02:34Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
