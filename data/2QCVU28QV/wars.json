@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 89,
-   "pct": 99.77,
-   "attacks": 39
+   "stars": 90,
+   "pct": 100.0,
+   "attacks": 47
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -102,7 +102,30 @@
     "name": "アイドル",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#22JPCLGR9",
+      "dn": "=K=",
+      "dpos": 4,
+      "dth": 19,
+      "s": 1,
+      "p": 4,
+      "o": 81,
+      "n": 0,
+      "dur": 8
+     },
+     {
+      "d": "#VVQYGU0J",
+      "dn": "포오",
+      "dpos": 5,
+      "dth": 19,
+      "s": 1,
+      "p": 6,
+      "o": 82,
+      "n": 0,
+      "dur": 12
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -149,7 +172,30 @@
     "name": "RudiV2",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#UCJGVCQL",
+      "dn": "Raze",
+      "dpos": 23,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 77,
+      "n": 1,
+      "dur": 107
+     },
+     {
+      "d": "#LPYG9LQR",
+      "dn": "LOouumos",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 21,
+      "o": 78,
+      "n": 0,
+      "dur": 19
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -313,7 +359,30 @@
     "name": "RudiV3",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LPYG9LQR",
+      "dn": "LOouumos",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 28,
+      "o": 79,
+      "n": 0,
+      "dur": 20
+     },
+     {
+      "d": "#8JPVGL2L",
+      "dn": "Ancient Dragon",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 33,
+      "o": 80,
+      "n": 0,
+      "dur": 28
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -629,7 +698,30 @@
     "name": "RudiV4",
     "th": 19,
     "pos": 22,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LPYG9LQR",
+      "dn": "LOouumos",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 42,
+      "o": 83,
+      "n": 0,
+      "dur": 25
+     },
+     {
+      "d": "#8JPVGL2L",
+      "dn": "Ancient Dragon",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 26,
+      "o": 84,
+      "n": 0,
+      "dur": 16
+     }
+    ],
     "def": {
      "n": 3,
      "s": 3,
@@ -837,7 +929,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T21:02:34Z"
+  "snap": "2026-12-25T21:07:34Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",

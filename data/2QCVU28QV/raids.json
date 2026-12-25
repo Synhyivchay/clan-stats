@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 200687,
-  "raids": 1,
-  "attacks": 50,
-  "districts": 17,
+  "loot": 202111,
+  "raids": 2,
+  "attacks": 51,
+  "districts": 18,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -63,9 +63,9 @@
    {
     "tag": "#9G0GVR8GQ",
     "name": "アイドル",
-    "a": 5,
+    "a": 6,
     "lim": 6,
-    "loot": 18090
+    "loot": 19514
    },
    {
     "tag": "#LG8YC2Y92",
