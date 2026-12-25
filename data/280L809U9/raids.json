@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 53299,
+  "loot": 60014,
   "raids": 0,
-  "attacks": 12,
+  "attacks": 13,
   "districts": 4,
   "offReward": 0,
   "defReward": 0,
@@ -24,6 +24,13 @@
     "a": 6,
     "lim": 6,
     "loot": 24657
+   },
+   {
+    "tag": "#LRR9VR0CY",
+    "name": "Begbus",
+    "a": 1,
+    "lim": 5,
+    "loot": 6715
    }
   ]
  },

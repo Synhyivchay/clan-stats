@@ -14,8 +14,8 @@
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
    "stars": 32,
-   "pct": 57.0,
-   "attacks": 13
+   "pct": 57.65,
+   "attacks": 14
   },
   "them": {
    "tag": "#2RLR2P0R9",
@@ -234,7 +234,19 @@
     "name": "Begbus",
     "th": 16,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GG0R9JR29",
+      "dn": "Mevlüt.",
+      "dpos": 12,
+      "dth": 17,
+      "s": 1,
+      "p": 76,
+      "o": 21,
+      "n": 0,
+      "dur": 110
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -419,7 +431,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T08:02:47Z"
+  "snap": "2026-12-25T08:07:47Z"
  },
  {
   "id": "war_20261221T180429Z_9R09Y0V9",

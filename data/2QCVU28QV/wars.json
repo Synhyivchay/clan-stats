@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 5,
-   "pct": 6.23,
-   "attacks": 2
+   "stars": 7,
+   "pct": 8.5,
+   "attacks": 3
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -235,6 +235,17 @@
       "o": 10,
       "n": 3,
       "dur": 97
+     },
+     {
+      "d": "#GCC0QLP9V",
+      "dn": "레드",
+      "dpos": 25,
+      "dth": 19,
+      "s": 2,
+      "p": 68,
+      "o": 11,
+      "n": 2,
+      "dur": 89
      }
     ],
     "def": {
@@ -412,7 +423,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T08:02:47Z"
+  "snap": "2026-12-25T08:07:47Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
