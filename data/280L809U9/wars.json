@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 6,
-   "pct": 10.0,
-   "attacks": 2
+   "stars": 9,
+   "pct": 15.0,
+   "attacks": 3
   },
   "them": {
    "tag": "#2RLR2P0R9",
@@ -283,7 +283,19 @@
     "name": "Darkholl",
     "th": 13,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GVP9R8G2R",
+      "dn": "Emre",
+      "dpos": 20,
+      "dth": 11,
+      "s": 3,
+      "p": 100,
+      "o": 10,
+      "n": 3,
+      "dur": 132
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -291,7 +303,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T04:17:32Z"
+  "snap": "2026-12-25T04:22:32Z"
  },
  {
   "id": "war_20261221T180429Z_9R09Y0V9",
