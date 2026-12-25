@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 77741,
+  "loot": 85403,
   "raids": 0,
-  "attacks": 18,
-  "districts": 6,
+  "attacks": 20,
+  "districts": 8,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -28,9 +28,9 @@
    {
     "tag": "#9GV90LCR8",
     "name": "■◇LEGENDARNIY◇■",
-    "a": 3,
+    "a": 4,
     "lim": 6,
-    "loot": 15605
+    "loot": 21407
    },
    {
     "tag": "#PUCPRP9YV",
@@ -38,6 +38,13 @@
     "a": 3,
     "lim": 6,
     "loot": 11870
+   },
+   {
+    "tag": "#8GGC8UY08",
+    "name": "Super Men",
+    "a": 1,
+    "lim": 6,
+    "loot": 1860
    }
   ]
  },
