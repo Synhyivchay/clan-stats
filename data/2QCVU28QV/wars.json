@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 10,
-   "pct": 11.83,
-   "attacks": 4
+   "stars": 16,
+   "pct": 18.5,
+   "attacks": 6
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -103,6 +103,17 @@
       "o": 12,
       "n": 3,
       "dur": 170
+     },
+     {
+      "d": "#8JPVGL2L",
+      "dn": "Ancient Dragon",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 14,
+      "n": 3,
+      "dur": 144
      }
     ],
     "def": {
@@ -151,6 +162,17 @@
       "o": 9,
       "n": 2,
       "dur": 150
+     },
+     {
+      "d": "#2PVLRYGQ9",
+      "dn": "weed",
+      "dpos": 16,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 13,
+      "n": 3,
+      "dur": 120
      }
     ],
     "def": {
@@ -435,7 +457,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T08:12:47Z"
+  "snap": "2026-12-25T08:17:47Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
