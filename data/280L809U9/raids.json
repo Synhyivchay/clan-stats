@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 357437,
+  "loot": 370830,
   "raids": 3,
-  "attacks": 77,
-  "districts": 30,
+  "attacks": 80,
+  "districts": 31,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -89,6 +89,13 @@
     "loot": 22423
    },
    {
+    "tag": "#QJYVP0JJU",
+    "name": "Partizan",
+    "a": 4,
+    "lim": 6,
+    "loot": 18788
+   },
+   {
     "tag": "#G8UVG8QU8",
     "name": "Тоҷикистон",
     "a": 4,
@@ -101,13 +108,6 @@
     "a": 6,
     "lim": 6,
     "loot": 9550
-   },
-   {
-    "tag": "#QJYVP0JJU",
-    "name": "Partizan",
-    "a": 1,
-    "lim": 5,
-    "loot": 5395
    }
   ]
  },
