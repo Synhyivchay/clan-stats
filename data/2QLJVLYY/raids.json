@@ -4,19 +4,19 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 23097,
+  "loot": 36392,
   "raids": 0,
-  "attacks": 6,
-  "districts": 2,
+  "attacks": 9,
+  "districts": 3,
   "offReward": 0,
   "defReward": 0,
   "members": [
    {
     "tag": "#LQGGPPC92",
     "name": "~LuciFer~",
-    "a": 3,
+    "a": 5,
     "lim": 6,
-    "loot": 11557
+    "loot": 21362
    },
    {
     "tag": "#QUGLJVJP9",
@@ -24,6 +24,13 @@
     "a": 3,
     "lim": 6,
     "loot": 11540
+   },
+   {
+    "tag": "#PUCPRP9YV",
+    "name": "малько",
+    "a": 1,
+    "lim": 5,
+    "loot": 3490
    }
   ]
  },
