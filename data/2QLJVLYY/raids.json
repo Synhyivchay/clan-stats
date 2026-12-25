@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 161562,
+  "loot": 172377,
   "raids": 1,
-  "attacks": 36,
-  "districts": 15,
+  "attacks": 38,
+  "districts": 16,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -52,6 +52,13 @@
     "a": 6,
     "lim": 6,
     "loot": 23215
+   },
+   {
+    "tag": "#89RL09YL9",
+    "name": "Разрушитель",
+    "a": 2,
+    "lim": 6,
+    "loot": 10815
    }
   ]
  },
