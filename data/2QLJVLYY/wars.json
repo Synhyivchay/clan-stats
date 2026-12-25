@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 67,
-   "pct": 89.36,
-   "attacks": 29
+   "stars": 73,
+   "pct": 97.36,
+   "attacks": 32
   },
   "them": {
    "tag": "#QCVQ2VLJ",
@@ -173,7 +173,30 @@
     "name": "Pudge",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PRR22Q2CG",
+      "dn": "Hanuman_kind",
+      "dpos": 19,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 41,
+      "n": 3,
+      "dur": 101
+     },
+     {
+      "d": "#9URVYGPGP",
+      "dn": "MR PRATAP",
+      "dpos": 20,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 42,
+      "n": 3,
+      "dur": 101
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -548,6 +571,17 @@
       "o": 23,
       "n": 3,
       "dur": 171
+     },
+     {
+      "d": "#8992CQU2U",
+      "dn": "ITKattappa",
+      "dpos": 24,
+      "dth": 14,
+      "s": 0,
+      "p": 46,
+      "o": 40,
+      "n": 0,
+      "dur": 180
      }
     ],
     "def": {
@@ -662,7 +696,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T12:32:47Z"
+  "snap": "2026-12-25T13:38:08Z"
  },
  {
   "id": "war_20261221T173949Z_GUP0UQU9",

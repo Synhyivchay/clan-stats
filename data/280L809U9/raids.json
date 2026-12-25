@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 202742,
-  "raids": 1,
-  "attacks": 44,
-  "districts": 17,
+  "loot": 284201,
+  "raids": 2,
+  "attacks": 62,
+  "districts": 25,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -33,6 +33,13 @@
     "loot": 31705
    },
    {
+    "tag": "#VV02PYVV",
+    "name": "Patrik",
+    "a": 6,
+    "lim": 6,
+    "loot": 29700
+   },
+   {
     "tag": "#GLCVPCCQ2",
     "name": "Ragnar",
     "a": 6,
@@ -54,11 +61,25 @@
     "loot": 24657
    },
    {
+    "tag": "#2GCLCCURQ",
+    "name": "⚡OSIRIS⚡",
+    "a": 6,
+    "lim": 6,
+    "loot": 22423
+   },
+   {
     "tag": "#8Q9YGCJYC",
     "name": "Артур",
-    "a": 2,
+    "a": 4,
     "lim": 6,
-    "loot": 11337
+    "loot": 21582
+   },
+   {
+    "tag": "#9LLUUULPG",
+    "name": "F.A.N.T.O.M",
+    "a": 4,
+    "lim": 6,
+    "loot": 19091
    },
    {
     "tag": "#GGG809VPU",

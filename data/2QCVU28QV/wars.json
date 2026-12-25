@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 65,
-   "pct": 76.03,
-   "attacks": 26
+   "stars": 74,
+   "pct": 86.03,
+   "attacks": 29
   },
   "them": {
    "tag": "#2YVQUCLPP",
    "name": "노터치",
    "badge": "https://api-assets.clashofclans.com/badges/200/PZkPot-lujNnctM-lfgj8tGYpwVZnHnxRktwWBXc_XM.png",
    "level": 29,
-   "stars": 74,
-   "pct": 85.97,
-   "attacks": 26
+   "stars": 76,
+   "pct": 86.1,
+   "attacks": 28
   },
   "members": [
    {
@@ -443,11 +443,34 @@
     "name": "Hattrickser",
     "th": 19,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#RL8LG2GJ",
+      "dn": "민우아",
+      "dpos": 20,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 53,
+      "n": 3,
+      "dur": 100
+     },
+     {
+      "d": "#Q2YLUJGV",
+      "dn": "영남매 3",
+      "dpos": 21,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 55,
+      "n": 3,
+      "dur": 95
+     }
+    ],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 97
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -480,9 +503,9 @@
      }
     ],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 99
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -501,6 +524,17 @@
       "o": 52,
       "n": 1,
       "dur": 129
+     },
+     {
+      "d": "#PQ8JC8YJ8",
+      "dn": "영남매 2",
+      "dpos": 22,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 54,
+      "n": 3,
+      "dur": 137
      }
     ],
     "def": {
@@ -688,7 +722,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T12:32:47Z"
+  "snap": "2026-12-25T13:38:08Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",

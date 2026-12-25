@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 195570,
+  "loot": 219148,
   "raids": 2,
-  "attacks": 44,
-  "districts": 18,
+  "attacks": 48,
+  "districts": 20,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#89RL09YL9",
+    "name": "Разрушитель",
+    "a": 6,
+    "lim": 6,
+    "loot": 34393
+   },
    {
     "tag": "#9GV90LCR8",
     "name": "■◇LEGENDARNIY◇■",
@@ -59,13 +66,6 @@
     "a": 6,
     "lim": 6,
     "loot": 23193
-   },
-   {
-    "tag": "#89RL09YL9",
-    "name": "Разрушитель",
-    "a": 2,
-    "lim": 6,
-    "loot": 10815
    }
   ]
  },
