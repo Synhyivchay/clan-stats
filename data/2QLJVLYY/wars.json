@@ -22,9 +22,9 @@
    "name": "WAR WORLD",
    "badge": "https://api-assets.clashofclans.com/badges/200/zcFsH05iz2-KHMIUs9nZ8RpqkFJ3gUPGlN2SnUs740Q.png",
    "level": 32,
-   "stars": 36,
-   "pct": 51.32,
-   "attacks": 16
+   "stars": 38,
+   "pct": 51.88,
+   "attacks": 18
   },
   "members": [
    {
@@ -467,9 +467,9 @@
     "pos": 16,
     "attacks": [],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 87
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -549,9 +549,9 @@
     "pos": 19,
     "attacks": [],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 99
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -742,7 +742,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T16:38:08Z"
+  "snap": "2026-12-25T16:43:08Z"
  },
  {
   "id": "war_20261221T173949Z_GUP0UQU9",

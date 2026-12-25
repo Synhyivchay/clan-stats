@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 179780,
+  "loot": 183935,
   "raids": 1,
-  "attacks": 45,
+  "attacks": 46,
   "districts": 16,
   "offReward": 0,
   "defReward": 0,
@@ -19,18 +19,18 @@
     "loot": 28841
    },
    {
+    "tag": "#80CLP9QQ0",
+    "name": "hazhir ro",
+    "a": 6,
+    "lim": 6,
+    "loot": 27418
+   },
+   {
     "tag": "#CCLJJJ80",
     "name": "受理freestyle",
     "a": 6,
     "lim": 6,
     "loot": 24634
-   },
-   {
-    "tag": "#80CLP9QQ0",
-    "name": "hazhir ro",
-    "a": 5,
-    "lim": 6,
-    "loot": 23263
    },
    {
     "tag": "#YVUPY9UJJ",
