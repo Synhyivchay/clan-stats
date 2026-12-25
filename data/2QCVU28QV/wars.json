@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 5,
+   "pct": 6.23,
+   "attacks": 2
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -128,7 +128,19 @@
     "name": "slory",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9YRU8PLG8",
+      "dn": "°Red°Bull°",
+      "dpos": 7,
+      "dth": 19,
+      "s": 2,
+      "p": 87,
+      "o": 9,
+      "n": 2,
+      "dur": 150
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -212,7 +224,19 @@
     "name": "Bassko",
     "th": 19,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PG99CL8YU",
+      "dn": "옥토♡",
+      "dpos": 24,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 10,
+      "n": 3,
+      "dur": 97
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -388,7 +412,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T07:52:48Z"
+  "snap": "2026-12-25T08:02:47Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
