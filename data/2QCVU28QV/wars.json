@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 31,
-   "pct": 38.3,
-   "attacks": 12
+   "stars": 33,
+   "pct": 38.47,
+   "attacks": 13
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -162,7 +162,19 @@
     "name": "Bigmac's sohn",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2GJV9L9LJ",
+      "dn": "Blue Dragon",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 21,
+      "n": 2,
+      "dur": 129
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -526,7 +538,7 @@
     }
    }
   ],
-  "snap": "2026-12-25T09:07:48Z"
+  "snap": "2026-12-25T09:12:47Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
