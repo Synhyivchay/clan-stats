@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 389581,
+  "loot": 399017,
   "raids": 4,
-  "attacks": 93,
-  "districts": 33,
+  "attacks": 96,
+  "districts": 35,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -59,6 +59,13 @@
     "a": 6,
     "lim": 6,
     "loot": 26367
+   },
+   {
+    "tag": "#YQLLCGP0",
+    "name": "Lennart",
+    "a": 6,
+    "lim": 6,
+    "loot": 24946
    },
    {
     "tag": "#CCLJJJ80",
@@ -115,13 +122,6 @@
     "a": 6,
     "lim": 6,
     "loot": 17855
-   },
-   {
-    "tag": "#YQLLCGP0",
-    "name": "Lennart",
-    "a": 3,
-    "lim": 6,
-    "loot": 15510
    },
    {
     "tag": "#Y82GLVV9U",
