@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 55
+   "attacks": 57
   },
   "them": {
    "tag": "#2YVQUCLPP",
@@ -732,7 +732,30 @@
     "name": "Lennart",
     "th": 19,
     "pos": 21,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LPYG9LQR",
+      "dn": "LOouumos",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 84,
+      "o": 95,
+      "n": 0,
+      "dur": 158
+     },
+     {
+      "d": "#8JPVGL2L",
+      "dn": "Ancient Dragon",
+      "dpos": 2,
+      "dth": 19,
+      "s": 2,
+      "p": 73,
+      "o": 96,
+      "n": 0,
+      "dur": 172
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -1021,7 +1044,7 @@
     }
    }
   ],
-  "snap": "2026-12-26T01:07:34Z"
+  "snap": "2026-12-26T01:12:34Z"
  },
  {
   "id": "war_20261222T042346Z_28J29JQ8",
