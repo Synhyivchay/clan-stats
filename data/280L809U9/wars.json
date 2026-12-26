@@ -22,9 +22,9 @@
    "name": "Flywheelers",
    "badge": "https://api-assets.clashofclans.com/badges/200/tk9OxT5m660UMHvh9-_DczUs0CFhaaEPw9VW8mURIX0.png",
    "level": 17,
-   "stars": 24,
-   "pct": 43.1,
-   "attacks": 9
+   "stars": 25,
+   "pct": 43.2,
+   "attacks": 10
   },
   "members": [
    {
@@ -58,9 +58,9 @@
     "pos": 3,
     "attacks": [],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 98
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -373,7 +373,7 @@
     }
    }
   ],
-  "snap": "2026-12-26T22:40:15Z"
+  "snap": "2026-12-26T22:50:15Z"
  },
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",
