@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 593176,
+  "loot": 599927,
   "raids": 7,
-  "attacks": 135,
-  "districts": 52,
+  "attacks": 138,
+  "districts": 53,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -171,6 +171,13 @@
     "a": 6,
     "lim": 6,
     "loot": 9550
+   },
+   {
+    "tag": "#QQULV8JLR",
+    "name": "Darkholl",
+    "a": 3,
+    "lim": 6,
+    "loot": 6751
    },
    {
     "tag": "#2Q8JLJGCJ",
