@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 409223,
+  "loot": 430707,
   "raids": 5,
-  "attacks": 98,
-  "districts": 36,
+  "attacks": 102,
+  "districts": 38,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#LRV88C0RQ",
+    "name": "Bigmac's sohn",
+    "a": 6,
+    "lim": 6,
+    "loot": 31690
+   },
    {
     "tag": "#YU99PU9GQ",
     "name": "Luka Tate",
@@ -122,13 +129,6 @@
     "a": 6,
     "lim": 6,
     "loot": 17855
-   },
-   {
-    "tag": "#LRV88C0RQ",
-    "name": "Bigmac's sohn",
-    "a": 2,
-    "lim": 6,
-    "loot": 10206
    },
    {
     "tag": "#Y82GLVV9U",
