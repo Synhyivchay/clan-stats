@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 396220,
-  "raids": 3,
-  "attacks": 94,
-  "districts": 35,
+  "loot": 403564,
+  "raids": 4,
+  "attacks": 96,
+  "districts": 36,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -117,18 +117,18 @@
     "loot": 16215
    },
    {
+    "tag": "#Q0P9G2GQ8",
+    "name": "CM|WRT",
+    "a": 4,
+    "lim": 6,
+    "loot": 13424
+   },
+   {
     "tag": "#YCU8JR28U",
     "name": "SHANARA",
     "a": 2,
     "lim": 6,
     "loot": 7879
-   },
-   {
-    "tag": "#Q0P9G2GQ8",
-    "name": "CM|WRT",
-    "a": 2,
-    "lim": 5,
-    "loot": 6080
    }
   ]
  },
