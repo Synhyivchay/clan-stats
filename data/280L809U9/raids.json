@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 608557,
+  "loot": 613202,
   "raids": 8,
-  "attacks": 141,
+  "attacks": 142,
   "districts": 54,
   "offReward": 0,
   "defReward": 0,
@@ -182,9 +182,9 @@
    {
     "tag": "#2Q8JLJGCJ",
     "name": "Kaktyc",
-    "a": 1,
+    "a": 2,
     "lim": 6,
-    "loot": 3444
+    "loot": 8089
    }
   ]
  },
