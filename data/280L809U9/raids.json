@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 613202,
+  "loot": 623984,
   "raids": 8,
-  "attacks": 142,
-  "districts": 54,
+  "attacks": 144,
+  "districts": 55,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -152,6 +152,13 @@
     "loot": 19747
    },
    {
+    "tag": "#2Q8JLJGCJ",
+    "name": "Kaktyc",
+    "a": 4,
+    "lim": 6,
+    "loot": 18871
+   },
+   {
     "tag": "#QQULV8JLR",
     "name": "Darkholl",
     "a": 6,
@@ -178,13 +185,6 @@
     "a": 6,
     "lim": 6,
     "loot": 9550
-   },
-   {
-    "tag": "#2Q8JLJGCJ",
-    "name": "Kaktyc",
-    "a": 2,
-    "lim": 6,
-    "loot": 8089
    }
   ]
  },
