@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 408524,
+  "loot": 418939,
   "raids": 4,
-  "attacks": 97,
-  "districts": 36,
+  "attacks": 99,
+  "districts": 37,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -82,6 +82,13 @@
     "loot": 23267
    },
    {
+    "tag": "#YCU8JR28U",
+    "name": "SHANARA",
+    "a": 5,
+    "lim": 6,
+    "loot": 23254
+   },
+   {
     "tag": "#8GGC8UY08",
     "name": "Super Men",
     "a": 6,
@@ -122,13 +129,6 @@
     "a": 4,
     "lim": 6,
     "loot": 13424
-   },
-   {
-    "tag": "#YCU8JR28U",
-    "name": "SHANARA",
-    "a": 3,
-    "lim": 6,
-    "loot": 12839
    }
   ]
  },
