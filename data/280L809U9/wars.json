@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 9,
+   "pct": 15.0,
+   "attacks": 3
   },
   "them": {
    "tag": "#PQVP890Q",
@@ -140,7 +140,30 @@
     "name": "ed_sans_123",
     "th": 17,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q82UQQUVG",
+      "dn": "Shabba",
+      "dpos": 10,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 3,
+      "n": 3,
+      "dur": 80
+     },
+     {
+      "d": "#LQ0GG0LGL",
+      "dn": "Ctheon",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 4,
+      "n": 3,
+      "dur": 98
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -236,7 +259,19 @@
     "name": "XAOC",
     "th": 17,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GLQ92QRVR",
+      "dn": "5616LaSalleLine",
+      "dpos": 18,
+      "dth": 12,
+      "s": 3,
+      "p": 100,
+      "o": 2,
+      "n": 3,
+      "dur": 92
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -268,7 +303,7 @@
     }
    }
   ],
-  "snap": "2026-12-26T19:40:15Z"
+  "snap": "2026-12-26T19:45:15Z"
  },
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",
