@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 549220,
+  "loot": 561204,
   "raids": 6,
-  "attacks": 123,
-  "districts": 48,
+  "attacks": 126,
+  "districts": 49,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -96,6 +96,13 @@
     "loot": 25960
    },
    {
+    "tag": "#LV9VQJ8GP",
+    "name": "Фалирит",
+    "a": 6,
+    "lim": 6,
+    "loot": 25798
+   },
+   {
     "tag": "#GUPG2L9RL",
     "name": "XAOC",
     "a": 6,
@@ -129,13 +136,6 @@
     "a": 6,
     "lim": 6,
     "loot": 19747
-   },
-   {
-    "tag": "#LV9VQJ8GP",
-    "name": "Фалирит",
-    "a": 3,
-    "lim": 6,
-    "loot": 13814
    },
    {
     "tag": "#G8UVG8QU8",
