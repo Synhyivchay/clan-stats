@@ -13,18 +13,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 13,
-   "pct": 21.65,
-   "attacks": 5
+   "stars": 15,
+   "pct": 26.0,
+   "attacks": 6
   },
   "them": {
    "tag": "#PQVP890Q",
    "name": "Flywheelers",
    "badge": "https://api-assets.clashofclans.com/badges/200/tk9OxT5m660UMHvh9-_DczUs0CFhaaEPw9VW8mURIX0.png",
    "level": 17,
-   "stars": 6,
-   "pct": 10.0,
-   "attacks": 2
+   "stars": 9,
+   "pct": 15.0,
+   "attacks": 3
   },
   "members": [
    {
@@ -46,9 +46,9 @@
     "pos": 2,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -68,7 +68,19 @@
     "name": "Partizan",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PYPPJJGPP",
+      "dn": "GabeOwner",
+      "dpos": 4,
+      "dth": 18,
+      "s": 2,
+      "p": 87,
+      "o": 8,
+      "n": 2,
+      "dur": 164
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -326,7 +338,7 @@
     }
    }
   ],
-  "snap": "2026-12-26T20:00:15Z"
+  "snap": "2026-12-26T20:05:15Z"
  },
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",
