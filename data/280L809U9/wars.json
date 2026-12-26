@@ -13,18 +13,18 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 16,
-   "pct": 28.9,
-   "attacks": 7
+   "stars": 19,
+   "pct": 33.9,
+   "attacks": 8
   },
   "them": {
    "tag": "#PQVP890Q",
    "name": "Flywheelers",
    "badge": "https://api-assets.clashofclans.com/badges/200/tk9OxT5m660UMHvh9-_DczUs0CFhaaEPw9VW8mURIX0.png",
    "level": 17,
-   "stars": 9,
-   "pct": 15.0,
-   "attacks": 3
+   "stars": 11,
+   "pct": 19.9,
+   "attacks": 4
   },
   "members": [
    {
@@ -58,9 +58,9 @@
     "pos": 3,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 98
     }
    },
    {
@@ -139,7 +139,19 @@
     "name": "DimagFM",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QJLL8QGY8",
+      "dn": "bobthegreat",
+      "dpos": 7,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 12,
+      "n": 3,
+      "dur": 109
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -349,7 +361,7 @@
     }
    }
   ],
-  "snap": "2026-12-26T20:55:15Z"
+  "snap": "2026-12-26T21:00:15Z"
  },
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",
