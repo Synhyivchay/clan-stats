@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 441804,
+  "loot": 446614,
   "raids": 4,
-  "attacks": 104,
+  "attacks": 105,
   "districts": 39,
   "offReward": 0,
   "defReward": 0,
@@ -124,18 +124,18 @@
     "loot": 18550
    },
    {
+    "tag": "#9P28CV0L0",
+    "name": "0777",
+    "a": 3,
+    "lim": 6,
+    "loot": 16249
+   },
+   {
     "tag": "#GJY0R0JCJ",
     "name": "denchik",
     "a": 6,
     "lim": 6,
     "loot": 16215
-   },
-   {
-    "tag": "#9P28CV0L0",
-    "name": "0777",
-    "a": 2,
-    "lim": 6,
-    "loot": 11439
    }
   ]
  },
