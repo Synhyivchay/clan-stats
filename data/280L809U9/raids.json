@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 434637,
+  "loot": 442302,
   "raids": 5,
-  "attacks": 96,
+  "attacks": 97,
   "districts": 39,
   "offReward": 0,
   "defReward": 0,
@@ -103,6 +103,13 @@
     "loot": 22423
    },
    {
+    "tag": "#Y9YQV8CUR",
+    "name": "GURU RANDHAWA",
+    "a": 3,
+    "lim": 6,
+    "loot": 18166
+   },
+   {
     "tag": "#G8UVG8QU8",
     "name": "Тоҷикистон",
     "a": 4,
@@ -115,13 +122,6 @@
     "a": 6,
     "lim": 6,
     "loot": 13545
-   },
-   {
-    "tag": "#Y9YQV8CUR",
-    "name": "GURU RANDHAWA",
-    "a": 2,
-    "lim": 6,
-    "loot": 10501
    },
    {
     "tag": "#GGG809VPU",
