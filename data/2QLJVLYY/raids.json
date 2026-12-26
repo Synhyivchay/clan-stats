@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 462346,
+  "loot": 484284,
   "raids": 4,
-  "attacks": 108,
-  "districts": 41,
+  "attacks": 113,
+  "districts": 43,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -124,6 +124,13 @@
     "loot": 21085
    },
    {
+    "tag": "#P0GUJ290P",
+    "name": "алексей3",
+    "a": 4,
+    "lim": 6,
+    "loot": 18862
+   },
+   {
     "tag": "#Q0P9G2GQ8",
     "name": "CM|WRT",
     "a": 6,
@@ -138,18 +145,11 @@
     "loot": 16215
    },
    {
-    "tag": "#P0GUJ290P",
-    "name": "алексей3",
-    "a": 2,
-    "lim": 6,
-    "loot": 8705
-   },
-   {
     "tag": "#YRYYYGY90",
     "name": "naik",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
+    "a": 3,
+    "lim": 6,
+    "loot": 11781
    }
   ]
  },
