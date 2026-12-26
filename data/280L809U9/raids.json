@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 501279,
+  "loot": 513174,
   "raids": 6,
-  "attacks": 112,
-  "districts": 45,
+  "attacks": 115,
+  "districts": 46,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -110,6 +110,13 @@
     "loot": 22423
    },
    {
+    "tag": "#L2V9L2PUR",
+    "name": "veefy",
+    "a": 6,
+    "lim": 6,
+    "loot": 20285
+   },
+   {
     "tag": "#PJY8GUQVR",
     "name": "doe",
     "a": 6,
@@ -143,13 +150,6 @@
     "a": 6,
     "lim": 6,
     "loot": 9550
-   },
-   {
-    "tag": "#L2V9L2PUR",
-    "name": "veefy",
-    "a": 3,
-    "lim": 6,
-    "loot": 8390
    },
    {
     "tag": "#2Q8JLJGCJ",
