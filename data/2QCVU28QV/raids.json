@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 260147,
+  "loot": 276817,
   "raids": 3,
-  "attacks": 64,
-  "districts": 23,
+  "attacks": 68,
+  "districts": 25,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -75,6 +75,13 @@
     "loot": 22594
    },
    {
+    "tag": "#8LCP8GR2L",
+    "name": "Leon",
+    "a": 5,
+    "lim": 6,
+    "loot": 19983
+   },
+   {
     "tag": "#9G0GVR8GQ",
     "name": "アイドル",
     "a": 6,
@@ -87,13 +94,6 @@
     "a": 1,
     "lim": 5,
     "loot": 7270
-   },
-   {
-    "tag": "#8LCP8GR2L",
-    "name": "Leon",
-    "a": 1,
-    "lim": 6,
-    "loot": 3313
    },
    {
     "tag": "#Y82GLVV9U",
