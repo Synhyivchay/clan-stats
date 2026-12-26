@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 390140,
+  "loot": 396220,
   "raids": 3,
-  "attacks": 92,
+  "attacks": 94,
   "districts": 35,
   "offReward": 0,
   "defReward": 0,
@@ -126,9 +126,9 @@
    {
     "tag": "#Q0P9G2GQ8",
     "name": "CM|WRT",
-    "a": 0,
+    "a": 2,
     "lim": 5,
-    "loot": 0
+    "loot": 6080
    }
   ]
  },
