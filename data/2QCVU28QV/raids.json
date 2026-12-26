@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 276817,
+  "loot": 280197,
   "raids": 3,
-  "attacks": 68,
+  "attacks": 69,
   "districts": 25,
   "offReward": 0,
   "defReward": 0,
@@ -54,6 +54,13 @@
     "loot": 23528
    },
    {
+    "tag": "#8LCP8GR2L",
+    "name": "Leon",
+    "a": 6,
+    "lim": 6,
+    "loot": 23363
+   },
+   {
     "tag": "#YVUPY9UJJ",
     "name": "Gzuzvonnazareth",
     "a": 6,
@@ -73,13 +80,6 @@
     "a": 6,
     "lim": 6,
     "loot": 22594
-   },
-   {
-    "tag": "#8LCP8GR2L",
-    "name": "Leon",
-    "a": 5,
-    "lim": 6,
-    "loot": 19983
    },
    {
     "tag": "#9G0GVR8GQ",
