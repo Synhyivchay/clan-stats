@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 351097,
+  "loot": 362271,
   "raids": 4,
-  "attacks": 85,
-  "districts": 30,
+  "attacks": 88,
+  "districts": 31,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -112,9 +112,9 @@
    {
     "tag": "#RLGUULPP",
     "name": "Ampletrex",
-    "a": 1,
-    "lim": 5,
-    "loot": 4730
+    "a": 4,
+    "lim": 6,
+    "loot": 15904
    },
    {
     "tag": "#Y82GLVV9U",
