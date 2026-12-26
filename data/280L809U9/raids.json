@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 589569,
+  "loot": 593176,
   "raids": 6,
-  "attacks": 134,
-  "districts": 51,
+  "attacks": 135,
+  "districts": 52,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -110,6 +110,13 @@
     "loot": 24657
    },
    {
+    "tag": "#GRGRRJLR9",
+    "name": "prime",
+    "a": 5,
+    "lim": 6,
+    "loot": 23092
+   },
+   {
     "tag": "#2GCLCCURQ",
     "name": "⚡OSIRIS⚡",
     "a": 6,
@@ -143,13 +150,6 @@
     "a": 6,
     "lim": 6,
     "loot": 19747
-   },
-   {
-    "tag": "#GRGRRJLR9",
-    "name": "prime",
-    "a": 4,
-    "lim": 5,
-    "loot": 19485
    },
    {
     "tag": "#G8UVG8QU8",
