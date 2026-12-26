@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 343865,
+  "loot": 351630,
   "raids": 3,
-  "attacks": 78,
-  "districts": 30,
+  "attacks": 80,
+  "districts": 31,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -68,6 +68,13 @@
     "loot": 24344
    },
    {
+    "tag": "#LPQJQ2RJP",
+    "name": "Denton",
+    "a": 6,
+    "lim": 6,
+    "loot": 23687
+   },
+   {
     "tag": "#YR908CCLC",
     "name": "sridhar",
     "a": 6,
@@ -94,13 +101,6 @@
     "a": 6,
     "lim": 6,
     "loot": 21085
-   },
-   {
-    "tag": "#LPQJQ2RJP",
-    "name": "Denton",
-    "a": 4,
-    "lim": 6,
-    "loot": 15922
    },
    {
     "tag": "#YCU8JR28U",

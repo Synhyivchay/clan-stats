@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 524691,
+  "loot": 535406,
   "raids": 6,
-  "attacks": 118,
+  "attacks": 120,
   "districts": 47,
   "offReward": 0,
   "defReward": 0,
@@ -110,6 +110,13 @@
     "loot": 22423
    },
    {
+    "tag": "#LQUJ90PRU",
+    "name": "Champ",
+    "a": 5,
+    "lim": 6,
+    "loot": 22232
+   },
+   {
     "tag": "#L2V9L2PUR",
     "name": "veefy",
     "a": 6,
@@ -136,13 +143,6 @@
     "a": 6,
     "lim": 6,
     "loot": 13545
-   },
-   {
-    "tag": "#LQUJ90PRU",
-    "name": "Champ",
-    "a": 3,
-    "lim": 6,
-    "loot": 11517
    },
    {
     "tag": "#GRGRRJLR9",
