@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 319714,
+  "loot": 327943,
   "raids": 3,
-  "attacks": 72,
-  "districts": 28,
+  "attacks": 74,
+  "districts": 29,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -68,6 +68,13 @@
     "loot": 24344
    },
    {
+    "tag": "#YR908CCLC",
+    "name": "sridhar",
+    "a": 6,
+    "lim": 6,
+    "loot": 23267
+   },
+   {
     "tag": "#8GGC8UY08",
     "name": "Super Men",
     "a": 6,
@@ -87,13 +94,6 @@
     "a": 6,
     "lim": 6,
     "loot": 21085
-   },
-   {
-    "tag": "#YR908CCLC",
-    "name": "sridhar",
-    "a": 4,
-    "lim": 6,
-    "loot": 15038
    },
    {
     "tag": "#YCU8JR28U",
