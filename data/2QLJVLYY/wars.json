@@ -2,7 +2,7 @@
  {
   "id": "war_20261225T202027Z_29QV2JYCL",
   "type": "war",
-  "state": "preparation",
+  "state": "inWar",
   "prep": "2026-12-25T20:20:27Z",
   "start": "2026-12-26T19:20:27Z",
   "end": "2026-12-27T19:20:27Z",
@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 4,
+   "pct": 9.65,
+   "attacks": 2
   },
   "them": {
    "tag": "#29QV2JYCL",
@@ -164,7 +164,19 @@
     "name": "sleace",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#J88YQ0QV",
+      "dn": "Oblivion",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 2,
+      "n": 3,
+      "dur": 130
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -176,7 +188,19 @@
     "name": "Разрушитель",
     "th": 18,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YV09UJJCG",
+      "dn": "LaLo Salamanca",
+      "dpos": 13,
+      "dth": 18,
+      "s": 1,
+      "p": 93,
+      "o": 1,
+      "n": 1,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -268,7 +292,7 @@
     }
    }
   ],
-  "snap": "2026-12-26T19:15:15Z"
+  "snap": "2026-12-26T19:25:15Z"
  },
  {
   "id": "war_20261223T203114Z_QCVQ2VLJ",
