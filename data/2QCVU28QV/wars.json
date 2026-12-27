@@ -22,9 +22,9 @@
    "name": "#Ausnation",
    "badge": "https://api-assets.clashofclans.com/badges/200/_Bxn5nQxF6xt8CHGbAfF1ZbZE0DVuzH4maJzdEt_H4w.png",
    "level": 30,
-   "stars": 13,
-   "pct": 16.47,
-   "attacks": 5
+   "stars": 16,
+   "pct": 19.8,
+   "attacks": 6
   },
   "members": [
    {
@@ -298,9 +298,9 @@
     "pos": 23,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -388,7 +388,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T06:41:05Z"
+  "snap": "2026-12-27T06:46:05Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
