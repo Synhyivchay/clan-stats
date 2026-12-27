@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 788015,
+  "loot": 796034,
   "raids": 8,
-  "attacks": 180,
-  "districts": 70,
+  "attacks": 182,
+  "districts": 71,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -110,6 +110,13 @@
     "loot": 27196
    },
    {
+    "tag": "#QG0URUJ0Y",
+    "name": "SAMURAY",
+    "a": 6,
+    "lim": 6,
+    "loot": 26938
+   },
+   {
     "tag": "#LQGGPPC92",
     "name": "~LuciFer~",
     "a": 6,
@@ -192,13 +199,6 @@
     "a": 6,
     "lim": 6,
     "loot": 21085
-   },
-   {
-    "tag": "#QG0URUJ0Y",
-    "name": "SAMURAY",
-    "a": 4,
-    "lim": 6,
-    "loot": 18919
    },
    {
     "tag": "#Q0P9G2GQ8",
