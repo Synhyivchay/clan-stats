@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 38,
-   "pct": 67.8,
-   "attacks": 15
+   "stars": 39,
+   "pct": 68.4,
+   "attacks": 16
   },
   "them": {
    "tag": "#PQVP890Q",
@@ -279,6 +279,17 @@
       "o": 13,
       "n": 2,
       "dur": 117
+     },
+     {
+      "d": "#R0Y2CVLLP",
+      "dn": "Hopeless",
+      "dpos": 14,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 34,
+      "n": 1,
+      "dur": 89
      }
     ],
     "def": {
@@ -442,7 +453,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T08:11:05Z"
+  "snap": "2026-12-27T08:16:05Z"
  },
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",
