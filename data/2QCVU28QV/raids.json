@@ -6,7 +6,7 @@
   "end": "2026-12-28T07:00:00Z",
   "loot": 430707,
   "raids": 5,
-  "attacks": 102,
+  "attacks": 103,
   "districts": 38,
   "offReward": 0,
   "defReward": 0,
@@ -136,6 +136,13 @@
     "a": 2,
     "lim": 5,
     "loot": 2820
+   },
+   {
+    "tag": "#G29QC0G0G",
+    "name": "Riesen_Stinker",
+    "a": 1,
+    "lim": 5,
+    "loot": 0
    }
   ]
  },
