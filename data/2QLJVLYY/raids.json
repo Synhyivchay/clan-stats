@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 777884,
+  "loot": 788015,
   "raids": 8,
-  "attacks": 178,
-  "districts": 69,
+  "attacks": 180,
+  "districts": 70,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -194,6 +194,13 @@
     "loot": 21085
    },
    {
+    "tag": "#QG0URUJ0Y",
+    "name": "SAMURAY",
+    "a": 4,
+    "lim": 6,
+    "loot": 18919
+   },
+   {
     "tag": "#Q0P9G2GQ8",
     "name": "CM|WRT",
     "a": 6,
@@ -227,13 +234,6 @@
     "a": 3,
     "lim": 6,
     "loot": 9944
-   },
-   {
-    "tag": "#QG0URUJ0Y",
-    "name": "SAMURAY",
-    "a": 2,
-    "lim": 6,
-    "loot": 8788
    }
   ]
  },
