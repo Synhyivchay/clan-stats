@@ -15,7 +15,7 @@
    "level": 25,
    "stars": 59,
    "pct": 99.45,
-   "attacks": 29
+   "attacks": 30
   },
   "them": {
    "tag": "#PQVP890Q",
@@ -500,7 +500,19 @@
     "name": "Mr Bubblu",
     "th": 14,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y8UUUGP",
+      "dn": "Atheon",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 54,
+      "o": 66,
+      "n": 0,
+      "dur": 73
+     }
+    ],
     "def": {
      "n": 3,
      "s": 3,
@@ -602,7 +614,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T16:26:22Z"
+  "snap": "2026-12-27T16:31:22Z"
  },
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",
