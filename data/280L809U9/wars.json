@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 44,
-   "pct": 78.3,
-   "attacks": 19
+   "stars": 47,
+   "pct": 83.3,
+   "attacks": 20
   },
   "them": {
    "tag": "#PQVP890Q",
@@ -24,7 +24,7 @@
    "level": 17,
    "stars": 50,
    "pct": 87.25,
-   "attacks": 25
+   "attacks": 27
   },
   "members": [
    {
@@ -373,7 +373,19 @@
     "name": "prime",
     "th": 19,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#UJ8RGPGL",
+      "dn": "paminator",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 47,
+      "n": 3,
+      "dur": 101
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -457,7 +469,7 @@
      }
     ],
     "def": {
-     "n": 2,
+     "n": 3,
      "s": 3,
      "p": 100
     }
@@ -481,13 +493,13 @@
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 3,
      "p": 100
     }
    }
   ],
-  "snap": "2026-12-27T14:06:22Z"
+  "snap": "2026-12-27T14:11:22Z"
  },
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",
