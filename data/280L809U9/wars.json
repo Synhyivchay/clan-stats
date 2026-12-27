@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 26,
-   "pct": 47.8,
-   "attacks": 11
+   "stars": 29,
+   "pct": 52.8,
+   "attacks": 12
   },
   "them": {
    "tag": "#PQVP890Q",
@@ -375,6 +375,17 @@
       "o": 6,
       "n": 3,
       "dur": 88
+     },
+     {
+      "d": "#9JQG99CVV",
+      "dn": "2881LaSalleLine",
+      "dpos": 17,
+      "dth": 12,
+      "s": 3,
+      "p": 100,
+      "o": 30,
+      "n": 3,
+      "dur": 91
      }
     ],
     "def": {
@@ -396,7 +407,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T04:55:50Z"
+  "snap": "2026-12-27T05:00:50Z"
  },
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",
