@@ -15,7 +15,7 @@
    "level": 34,
    "stars": 60,
    "pct": 100.0,
-   "attacks": 34
+   "attacks": 35
   },
   "them": {
    "tag": "#29QV2JYCL",
@@ -359,7 +359,19 @@
     "name": "Mi4man",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#J88YQ0QV",
+      "dn": "Oblivion",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 56,
+      "n": 0,
+      "dur": 137
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -659,7 +671,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T15:01:22Z"
+  "snap": "2026-12-27T15:06:22Z"
  },
  {
   "id": "war_20261223T203114Z_QCVQ2VLJ",
