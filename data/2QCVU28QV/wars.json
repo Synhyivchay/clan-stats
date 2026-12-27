@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 3,
+   "pct": 3.33,
+   "attacks": 1
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -248,7 +248,19 @@
     "name": "Bassko",
     "th": 19,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q029C9YR",
+      "dn": "APL33",
+      "dpos": 20,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 7,
+      "n": 3,
+      "dur": 114
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -388,7 +400,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T07:31:05Z"
+  "snap": "2026-12-27T07:36:05Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
