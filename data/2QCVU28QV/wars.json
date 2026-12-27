@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 42
+   "attacks": 48
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -32,7 +32,19 @@
     "name": "Hawky",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q0RPYJ8V",
+      "dn": "Daman ( .Y. )",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 86,
+      "n": 0,
+      "dur": 120
+     }
+    ],
     "def": {
      "n": 3,
      "s": 3,
@@ -91,7 +103,30 @@
     "name": "アイドル",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L0UQV209",
+      "dn": "Tedinosaurs",
+      "dpos": 5,
+      "dth": 19,
+      "s": 1,
+      "p": 17,
+      "o": 88,
+      "n": 0,
+      "dur": 17
+     },
+     {
+      "d": "#YPJLYQG0",
+      "dn": "mainer",
+      "dpos": 6,
+      "dth": 19,
+      "s": 1,
+      "p": 9,
+      "o": 89,
+      "n": 0,
+      "dur": 13
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -173,7 +208,30 @@
     "name": "RudiV2",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2U2PQU0PL",
+      "dn": "Grim Reaper",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 25,
+      "o": 84,
+      "n": 0,
+      "dur": 23
+     },
+     {
+      "d": "#8GPLPJUP",
+      "dn": "hewi8u",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 41,
+      "o": 85,
+      "n": 0,
+      "dur": 25
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -231,6 +289,17 @@
       "o": 81,
       "n": 0,
       "dur": 109
+     },
+     {
+      "d": "#2U2PQU0PL",
+      "dn": "Grim Reaper",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 87,
+      "n": 0,
+      "dur": 86
      }
     ],
     "def": {
@@ -872,7 +941,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T23:06:53Z"
+  "snap": "2026-12-27T23:11:53Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
