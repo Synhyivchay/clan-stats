@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 802836,
+  "loot": 806591,
   "raids": 10,
-  "attacks": 185,
+  "attacks": 186,
   "districts": 72,
   "offReward": 0,
   "defReward": 0,
@@ -194,18 +194,18 @@
     "loot": 20285
    },
    {
+    "tag": "#G0GP90YCL",
+    "name": "Boston",
+    "a": 6,
+    "lim": 6,
+    "loot": 20026
+   },
+   {
     "tag": "#PJY8GUQVR",
     "name": "doe",
     "a": 6,
     "lim": 6,
     "loot": 19747
-   },
-   {
-    "tag": "#G0GP90YCL",
-    "name": "Boston",
-    "a": 5,
-    "lim": 6,
-    "loot": 16271
    },
    {
     "tag": "#QQULV8JLR",

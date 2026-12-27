@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 79,
    "pct": 89.27,
-   "attacks": 30
+   "attacks": 31
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -502,7 +502,19 @@
     "name": "Lennart",
     "th": 19,
     "pos": 21,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2CYGY0L2",
+      "dn": "King-Gazza",
+      "dpos": 21,
+      "dth": 19,
+      "s": 2,
+      "p": 90,
+      "o": 69,
+      "n": 0,
+      "dur": 176
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -733,7 +745,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T17:06:37Z"
+  "snap": "2026-12-27T17:11:37Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
