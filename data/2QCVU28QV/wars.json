@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 89,
-   "pct": 99.5,
-   "attacks": 35
+   "stars": 90,
+   "pct": 100.0,
+   "attacks": 36
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -619,7 +619,19 @@
     "name": "stinker",
     "th": 19,
     "pos": 24,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8CV2P2C9J",
+      "dn": "*real-sarap*",
+      "dpos": 30,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 77,
+      "n": 1,
+      "dur": 92
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -791,7 +803,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T22:41:53Z"
+  "snap": "2026-12-27T22:46:53Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
