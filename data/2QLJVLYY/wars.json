@@ -23,8 +23,8 @@
    "badge": "https://api-assets.clashofclans.com/badges/200/o_EDu63LIDWssCnhXcSYkg3LA7JWJwHR2NqtM-_8O6w.png",
    "level": 19,
    "stars": 46,
-   "pct": 79.3,
-   "attacks": 21
+   "pct": 79.5,
+   "attacks": 22
   },
   "members": [
    {
@@ -279,9 +279,9 @@
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 1,
-     "p": 86
+     "p": 90
     }
    },
    {
@@ -682,7 +682,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T16:11:22Z"
+  "snap": "2026-12-27T16:16:22Z"
  },
  {
   "id": "war_20261223T203114Z_QCVQ2VLJ",

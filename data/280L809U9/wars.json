@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 58,
-   "pct": 98.8,
-   "attacks": 27
+   "stars": 59,
+   "pct": 99.45,
+   "attacks": 29
   },
   "them": {
    "tag": "#PQVP890Q",
@@ -67,7 +67,30 @@
     "name": "SanixX",
     "th": 18,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y8UUUGP",
+      "dn": "Atheon",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 82,
+      "o": 64,
+      "n": 0,
+      "dur": 180
+     },
+     {
+      "d": "#PYPPJJGPP",
+      "dn": "GabeOwner",
+      "dpos": 4,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 65,
+      "n": 1,
+      "dur": 132
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -579,7 +602,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T16:11:22Z"
+  "snap": "2026-12-27T16:16:22Z"
  },
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",
