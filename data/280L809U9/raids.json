@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 658988,
+  "loot": 669918,
   "raids": 8,
-  "attacks": 151,
-  "districts": 58,
+  "attacks": 153,
+  "districts": 59,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -145,6 +145,13 @@
     "loot": 22423
    },
    {
+    "tag": "#CUQYLPU",
+    "name": "ФЕРЗЬ",
+    "a": 4,
+    "lim": 6,
+    "loot": 20720
+   },
+   {
     "tag": "#GVYYYUG29",
     "name": "kin",
     "a": 6,
@@ -178,13 +185,6 @@
     "a": 6,
     "lim": 6,
     "loot": 13545
-   },
-   {
-    "tag": "#CUQYLPU",
-    "name": "ФЕРЗЬ",
-    "a": 2,
-    "lim": 6,
-    "loot": 9790
    },
    {
     "tag": "#GGG809VPU",
