@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 695350,
-  "raids": 8,
-  "attacks": 159,
-  "districts": 62,
+  "loot": 706057,
+  "raids": 9,
+  "attacks": 162,
+  "districts": 63,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -152,6 +152,13 @@
     "loot": 22423
    },
    {
+    "tag": "#QQ90VV9L2",
+    "name": "Aviasales",
+    "a": 6,
+    "lim": 6,
+    "loot": 21563
+   },
+   {
     "tag": "#GVYYYUG29",
     "name": "kin",
     "a": 6,
@@ -185,13 +192,6 @@
     "a": 6,
     "lim": 6,
     "loot": 13545
-   },
-   {
-    "tag": "#QQ90VV9L2",
-    "name": "Aviasales",
-    "a": 3,
-    "lim": 6,
-    "loot": 10856
    },
    {
     "tag": "#GGG809VPU",
