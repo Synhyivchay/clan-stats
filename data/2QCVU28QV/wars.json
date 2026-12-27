@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 9,
-   "pct": 10.0,
-   "attacks": 3
+   "stars": 11,
+   "pct": 13.0,
+   "attacks": 4
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -163,6 +163,17 @@
       "o": 10,
       "n": 3,
       "dur": 119
+     },
+     {
+      "d": "#Q0RPYJ8V",
+      "dn": "Daman ( .Y. )",
+      "dpos": 2,
+      "dth": 19,
+      "s": 2,
+      "p": 90,
+      "o": 11,
+      "n": 2,
+      "dur": 151
      }
     ],
     "def": {
@@ -423,7 +434,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T07:46:05Z"
+  "snap": "2026-12-27T07:51:05Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
