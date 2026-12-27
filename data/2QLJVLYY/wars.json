@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 57,
-   "pct": 98.3,
-   "attacks": 26
+   "stars": 59,
+   "pct": 99.05,
+   "attacks": 28
   },
   "them": {
    "tag": "#29QV2JYCL",
@@ -477,7 +477,30 @@
     "name": "PRO 777",
     "th": 16,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q8LC289Q0",
+      "dn": "Bassam",
+      "dpos": 14,
+      "dth": 18,
+      "s": 1,
+      "p": 64,
+      "o": 40,
+      "n": 0,
+      "dur": 115
+     },
+     {
+      "d": "#LL9GJL9YY",
+      "dn": "neuropterous",
+      "dpos": 19,
+      "dth": 13,
+      "s": 3,
+      "p": 100,
+      "o": 41,
+      "n": 2,
+      "dur": 61
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -567,7 +590,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T12:56:22Z"
+  "snap": "2026-12-27T13:01:22Z"
  },
  {
   "id": "war_20261223T203114Z_QCVQ2VLJ",
