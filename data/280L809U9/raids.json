@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 791039,
-  "raids": 9,
-  "attacks": 182,
-  "districts": 71,
+  "loot": 802836,
+  "raids": 10,
+  "attacks": 185,
+  "districts": 72,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -201,6 +201,13 @@
     "loot": 19747
    },
    {
+    "tag": "#G0GP90YCL",
+    "name": "Boston",
+    "a": 5,
+    "lim": 6,
+    "loot": 16271
+   },
+   {
     "tag": "#QQULV8JLR",
     "name": "Darkholl",
     "a": 6,
@@ -220,13 +227,6 @@
     "a": 6,
     "lim": 6,
     "loot": 9550
-   },
-   {
-    "tag": "#G0GP90YCL",
-    "name": "Boston",
-    "a": 2,
-    "lim": 6,
-    "loot": 4474
    }
   ]
  },
