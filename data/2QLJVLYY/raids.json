@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 763526,
+  "loot": 777884,
   "raids": 8,
-  "attacks": 175,
-  "districts": 68,
+  "attacks": 178,
+  "districts": 69,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -96,6 +96,13 @@
     "loot": 28101
    },
    {
+    "tag": "#PVCPGJL9R",
+    "name": "000Roma000",
+    "a": 6,
+    "lim": 6,
+    "loot": 27455
+   },
+   {
     "tag": "#G98Y99YU0",
     "name": "santi14",
     "a": 6,
@@ -180,13 +187,6 @@
     "loot": 22231
    },
    {
-    "tag": "#PVCPGJL9R",
-    "name": "000Roma000",
-    "a": 5,
-    "lim": 6,
-    "loot": 21885
-   },
-   {
     "tag": "#9J02VCC8J",
     "name": "Денис",
     "a": 6,
@@ -227,6 +227,13 @@
     "a": 3,
     "lim": 6,
     "loot": 9944
+   },
+   {
+    "tag": "#QG0URUJ0Y",
+    "name": "SAMURAY",
+    "a": 2,
+    "lim": 6,
+    "loot": 8788
    }
   ]
  },
