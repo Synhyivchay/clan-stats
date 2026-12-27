@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 649198,
+  "loot": 658988,
   "raids": 8,
-  "attacks": 149,
-  "districts": 57,
+  "attacks": 151,
+  "districts": 58,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -178,6 +178,13 @@
     "a": 6,
     "lim": 6,
     "loot": 13545
+   },
+   {
+    "tag": "#CUQYLPU",
+    "name": "ФЕРЗЬ",
+    "a": 2,
+    "lim": 6,
+    "loot": 9790
    },
    {
     "tag": "#GGG809VPU",

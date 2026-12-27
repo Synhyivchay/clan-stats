@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 21,
-   "pct": 23.33,
-   "attacks": 8
+   "stars": 30,
+   "pct": 33.33,
+   "attacks": 11
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -162,7 +162,30 @@
     "name": "Bigmac's sohn",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L0UQV209",
+      "dn": "Tedinosaurs",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 27,
+      "n": 3,
+      "dur": 158
+     },
+     {
+      "d": "#YPJLYQG0",
+      "dn": "mainer",
+      "dpos": 6,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 28,
+      "n": 3,
+      "dur": 150
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -424,7 +447,19 @@
     "name": "受理freestyle",
     "th": 19,
     "pos": 26,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QP8LQLVC",
+      "dn": "RyanJC",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 29,
+      "n": 3,
+      "dur": 139
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -480,7 +515,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T09:56:05Z"
+  "snap": "2026-12-27T10:01:05Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
