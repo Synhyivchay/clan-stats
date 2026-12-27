@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 53,
-   "pct": 89.05,
-   "attacks": 24
+   "stars": 54,
+   "pct": 93.3,
+   "attacks": 25
   },
   "them": {
    "tag": "#29QV2JYCL",
@@ -536,7 +536,19 @@
     "name": "ТЕЛЕПУЗИК",
     "th": 13,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LL9GJL9YY",
+      "dn": "neuropterous",
+      "dpos": 19,
+      "dth": 13,
+      "s": 1,
+      "p": 85,
+      "o": 36,
+      "n": 1,
+      "dur": 136
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -544,7 +556,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T10:21:05Z"
+  "snap": "2026-12-27T10:31:05Z"
  },
  {
   "id": "war_20261223T203114Z_QCVQ2VLJ",
