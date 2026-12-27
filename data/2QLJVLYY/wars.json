@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 39,
-   "pct": 68.7,
-   "attacks": 17
+   "stars": 41,
+   "pct": 71.85,
+   "attacks": 18
   },
   "them": {
    "tag": "#29QV2JYCL",
@@ -174,7 +174,19 @@
     "name": "~LuciFer~",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#98UYGUQQ",
+      "dn": "meggo",
+      "dpos": 11,
+      "dth": 19,
+      "s": 2,
+      "p": 63,
+      "o": 25,
+      "n": 2,
+      "dur": 97
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -464,7 +476,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T06:51:05Z"
+  "snap": "2026-12-27T06:56:05Z"
  },
  {
   "id": "war_20261223T203114Z_QCVQ2VLJ",
