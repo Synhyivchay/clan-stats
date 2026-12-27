@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 590402,
+  "loot": 601990,
   "raids": 6,
-  "attacks": 137,
-  "districts": 52,
+  "attacks": 140,
+  "districts": 53,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -131,6 +131,13 @@
     "loot": 23193
    },
    {
+    "tag": "#Q9JRVCUYY",
+    "name": "Melata",
+    "a": 6,
+    "lim": 6,
+    "loot": 23030
+   },
+   {
     "tag": "#YPR9QR0G8",
     "name": "hunter",
     "a": 6,
@@ -171,13 +178,6 @@
     "a": 2,
     "lim": 6,
     "loot": 11715
-   },
-   {
-    "tag": "#Q9JRVCUYY",
-    "name": "Melata",
-    "a": 3,
-    "lim": 6,
-    "loot": 11442
    },
    {
     "tag": "#YRVR292UG",
