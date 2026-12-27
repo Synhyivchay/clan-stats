@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 23,
-   "pct": 42.8,
-   "attacks": 10
+   "stars": 26,
+   "pct": 47.8,
+   "attacks": 11
   },
   "them": {
    "tag": "#PQVP890Q",
@@ -233,6 +233,17 @@
       "o": 23,
       "n": 2,
       "dur": 85
+     },
+     {
+      "d": "#LPGRPLQJ8",
+      "dn": "Ivana Humpalot",
+      "dpos": 15,
+      "dth": 13,
+      "s": 3,
+      "p": 100,
+      "o": 24,
+      "n": 3,
+      "dur": 132
      }
     ],
     "def": {
@@ -385,7 +396,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T00:40:50Z"
+  "snap": "2026-12-27T00:45:49Z"
  },
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",
