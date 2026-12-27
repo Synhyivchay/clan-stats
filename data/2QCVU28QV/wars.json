@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 59,
-   "pct": 66.57,
-   "attacks": 22
+   "stars": 63,
+   "pct": 72.5,
+   "attacks": 24
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -491,7 +491,19 @@
     "name": "LokiPhil",
     "th": 19,
     "pos": 22,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2CYGY0L2",
+      "dn": "King-Gazza",
+      "dpos": 21,
+      "dth": 19,
+      "s": 2,
+      "p": 93,
+      "o": 49,
+      "n": 2,
+      "dur": 170
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -633,7 +645,19 @@
     "name": "Monkey D. Lorik",
     "th": 19,
     "pos": 30,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8CV2P2C9J",
+      "dn": "*real-sarap*",
+      "dpos": 30,
+      "dth": 19,
+      "s": 2,
+      "p": 85,
+      "o": 48,
+      "n": 2,
+      "dur": 153
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -641,7 +665,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T11:56:22Z"
+  "snap": "2026-12-27T12:06:22Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
