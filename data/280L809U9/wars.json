@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 53,
-   "pct": 93.25,
-   "attacks": 25
+   "stars": 58,
+   "pct": 98.8,
+   "attacks": 27
   },
   "them": {
    "tag": "#PQVP890Q",
@@ -79,7 +79,30 @@
     "name": "GURU RANDHAWA",
     "th": 18,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LJLJC20R",
+      "dn": "talexander829",
+      "dpos": 5,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 62,
+      "n": 3,
+      "dur": 137
+     },
+     {
+      "d": "#PRP28UJG",
+      "dn": "Tj",
+      "dpos": 12,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 63,
+      "n": 2,
+      "dur": 138
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -556,7 +579,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T16:06:22Z"
+  "snap": "2026-12-27T16:11:22Z"
  },
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",

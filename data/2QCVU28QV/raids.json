@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 480901,
+  "loot": 487964,
   "raids": 5,
-  "attacks": 114,
-  "districts": 41,
+  "attacks": 116,
+  "districts": 42,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -143,6 +143,13 @@
     "a": 2,
     "lim": 5,
     "loot": 11880
+   },
+   {
+    "tag": "#UYLJU2JQ",
+    "name": "samu",
+    "a": 2,
+    "lim": 6,
+    "loot": 7063
    },
    {
     "tag": "#G29QC0G0G",
