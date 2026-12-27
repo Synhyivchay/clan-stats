@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 48,
-   "pct": 83.35,
-   "attacks": 21
+   "stars": 49,
+   "pct": 87.8,
+   "attacks": 23
   },
   "them": {
    "tag": "#PQVP890Q",
@@ -138,7 +138,19 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PRP28UJG",
+      "dn": "Tj",
+      "dpos": 12,
+      "dth": 16,
+      "s": 1,
+      "p": 89,
+      "o": 54,
+      "n": 0,
+      "dur": 128
+     }
+    ],
     "def": {
      "n": 3,
      "s": 3,
@@ -197,7 +209,19 @@
     "name": "Boston",
     "th": 18,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PRP28UJG",
+      "dn": "Tj",
+      "dpos": 12,
+      "dth": 16,
+      "s": 1,
+      "p": 80,
+      "o": 53,
+      "n": 1,
+      "dur": 144
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -510,7 +534,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T14:56:22Z"
+  "snap": "2026-12-27T15:01:22Z"
  },
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",
