@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 37
+   "attacks": 42
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -220,7 +220,19 @@
     "name": "Kingdingeling",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q0RPYJ8V",
+      "dn": "Daman ( .Y. )",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 81,
+      "n": 0,
+      "dur": 109
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -291,7 +303,30 @@
     "name": "RudiV3",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2U2PQU0PL",
+      "dn": "Grim Reaper",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 12,
+      "o": 82,
+      "n": 0,
+      "dur": 21
+     },
+     {
+      "d": "#8GPLPJUP",
+      "dn": "hewi8u",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 25,
+      "o": 83,
+      "n": 0,
+      "dur": 22
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -607,7 +642,30 @@
     "name": "RudiV4",
     "th": 19,
     "pos": 23,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2U2PQU0PL",
+      "dn": "Grim Reaper",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 23,
+      "o": 79,
+      "n": 0,
+      "dur": 22
+     },
+     {
+      "d": "#8GPLPJUP",
+      "dn": "hewi8u",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 47,
+      "o": 80,
+      "n": 0,
+      "dur": 38
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -814,7 +872,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T23:01:53Z"
+  "snap": "2026-12-27T23:06:53Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
