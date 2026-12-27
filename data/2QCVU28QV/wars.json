@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 36,
-   "pct": 40.0,
-   "attacks": 13
+   "stars": 45,
+   "pct": 52.83,
+   "attacks": 17
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -291,6 +291,17 @@
       "o": 31,
       "n": 3,
       "dur": 149
+     },
+     {
+      "d": "#GP90PYUJ",
+      "dn": "BJ",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 32,
+      "n": 3,
+      "dur": 148
      }
     ],
     "def": {
@@ -328,7 +339,19 @@
     "name": "lenny",
     "th": 19,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#20P0J222Y",
+      "dn": "NH-Wolverine",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 33,
+      "n": 3,
+      "dur": 123
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -340,7 +363,30 @@
     "name": "Hattrickser",
     "th": 19,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G02Y8VCC",
+      "dn": "Milkyway Quasar",
+      "dpos": 18,
+      "dth": 19,
+      "s": 1,
+      "p": 88,
+      "o": 34,
+      "n": 1,
+      "dur": 111
+     },
+     {
+      "d": "#2QVULJU8Q",
+      "dn": "Hectictim",
+      "dpos": 13,
+      "dth": 19,
+      "s": 2,
+      "p": 97,
+      "o": 35,
+      "n": 2,
+      "dur": 130
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -538,7 +584,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T10:16:05Z"
+  "snap": "2026-12-27T10:21:05Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
