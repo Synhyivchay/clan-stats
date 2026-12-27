@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 692290,
+  "loot": 695350,
   "raids": 8,
-  "attacks": 158,
+  "attacks": 159,
   "districts": 62,
   "offReward": 0,
   "defReward": 0,
@@ -110,6 +110,13 @@
     "loot": 26316
    },
    {
+    "tag": "#GRGRRJLR9",
+    "name": "prime",
+    "a": 6,
+    "lim": 6,
+    "loot": 26152
+   },
+   {
     "tag": "#LC8Y8VP9Y",
     "name": "тренер боря",
     "a": 6,
@@ -136,13 +143,6 @@
     "a": 6,
     "lim": 6,
     "loot": 24013
-   },
-   {
-    "tag": "#GRGRRJLR9",
-    "name": "prime",
-    "a": 5,
-    "lim": 6,
-    "loot": 23092
    },
    {
     "tag": "#2GCLCCURQ",
