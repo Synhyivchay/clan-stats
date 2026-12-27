@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 30,
-   "pct": 33.33,
-   "attacks": 11
+   "stars": 33,
+   "pct": 36.67,
+   "attacks": 12
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -458,6 +458,17 @@
       "o": 29,
       "n": 3,
       "dur": 139
+     },
+     {
+      "d": "#PR0YL0PV8",
+      "dn": "Harry",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 30,
+      "n": 3,
+      "dur": 140
      }
     ],
     "def": {
@@ -515,7 +526,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T10:01:05Z"
+  "snap": "2026-12-27T10:06:05Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
