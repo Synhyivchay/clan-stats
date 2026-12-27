@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 40,
-   "pct": 68.9,
-   "attacks": 17
+   "stars": 43,
+   "pct": 73.9,
+   "attacks": 18
   },
   "them": {
    "tag": "#PQVP890Q",
@@ -32,7 +32,19 @@
     "name": "Ragnar",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#UYUVCGR8",
+      "dn": "Dru Peacock",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 36,
+      "n": 3,
+      "dur": 113
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -464,7 +476,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T08:41:05Z"
+  "snap": "2026-12-27T08:46:05Z"
  },
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",
