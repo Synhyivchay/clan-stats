@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 51,
-   "pct": 59.5,
-   "attacks": 19
+   "stars": 53,
+   "pct": 59.9,
+   "attacks": 20
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -326,6 +326,17 @@
       "o": 37,
       "n": 3,
       "dur": 143
+     },
+     {
+      "d": "#G02Y8VCC",
+      "dn": "Milkyway Quasar",
+      "dpos": 18,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 43,
+      "n": 2,
+      "dur": 162
      }
     ],
     "def": {
@@ -607,7 +618,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T11:26:22Z"
+  "snap": "2026-12-27T11:31:22Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
