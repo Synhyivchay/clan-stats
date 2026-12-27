@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 615921,
+  "loot": 624221,
   "raids": 7,
-  "attacks": 144,
+  "attacks": 146,
   "districts": 54,
   "offReward": 0,
   "defReward": 0,
@@ -145,6 +145,13 @@
     "loot": 22295
    },
    {
+    "tag": "#YRQQ80QQ",
+    "name": "nurik",
+    "a": 6,
+    "lim": 6,
+    "loot": 22231
+   },
+   {
     "tag": "#9J02VCC8J",
     "name": "Денис",
     "a": 6,
@@ -164,13 +171,6 @@
     "a": 6,
     "lim": 6,
     "loot": 16215
-   },
-   {
-    "tag": "#YRQQ80QQ",
-    "name": "nurik",
-    "a": 4,
-    "lim": 6,
-    "loot": 13931
    },
    {
     "tag": "#YRYYYGY90",
