@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 679315,
+  "loot": 683260,
   "raids": 7,
-  "attacks": 157,
+  "attacks": 158,
   "districts": 60,
   "offReward": 0,
   "defReward": 0,
@@ -103,6 +103,13 @@
     "loot": 25822
    },
    {
+    "tag": "#Q89CLY00Y",
+    "name": "JOVI",
+    "a": 6,
+    "lim": 6,
+    "loot": 25543
+   },
+   {
     "tag": "#QUGLJVJP9",
     "name": "ТЕЛЕПУЗИК",
     "a": 6,
@@ -157,13 +164,6 @@
     "a": 6,
     "lim": 6,
     "loot": 22231
-   },
-   {
-    "tag": "#Q89CLY00Y",
-    "name": "JOVI",
-    "a": 5,
-    "lim": 6,
-    "loot": 21598
    },
    {
     "tag": "#9J02VCC8J",

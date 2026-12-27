@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 63,
-   "pct": 72.5,
-   "attacks": 24
+   "stars": 66,
+   "pct": 75.83,
+   "attacks": 25
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -656,6 +656,17 @@
       "o": 48,
       "n": 2,
       "dur": 153
+     },
+     {
+      "d": "#GJGQUVP0V",
+      "dn": "Tian88",
+      "dpos": 29,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 50,
+      "n": 3,
+      "dur": 110
      }
     ],
     "def": {
@@ -665,7 +676,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T12:06:22Z"
+  "snap": "2026-12-27T12:11:22Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
