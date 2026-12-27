@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 48,
-   "pct": 56.17,
-   "attacks": 18
+   "stars": 51,
+   "pct": 59.5,
+   "attacks": 19
   },
   "them": {
    "tag": "#2YC08VRRP",
    "name": "#Ausnation",
    "badge": "https://api-assets.clashofclans.com/badges/200/_Bxn5nQxF6xt8CHGbAfF1ZbZE0DVuzH4maJzdEt_H4w.png",
    "level": 30,
-   "stars": 51,
-   "pct": 56.67,
-   "attacks": 18
+   "stars": 52,
+   "pct": 59.8,
+   "attacks": 19
   },
   "members": [
    {
@@ -315,11 +315,23 @@
     "name": "Louis™️187",
     "th": 19,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#90YLQYQYV",
+      "dn": "τσαπου καλαματα",
+      "dpos": 15,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 37,
+      "n": 3,
+      "dur": 143
+     }
+    ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 94
     }
    },
    {
@@ -595,7 +607,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T10:31:05Z"
+  "snap": "2026-12-27T10:36:05Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
