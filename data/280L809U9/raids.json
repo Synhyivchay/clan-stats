@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 645114,
+  "loot": 649198,
   "raids": 8,
-  "attacks": 148,
-  "districts": 56,
+  "attacks": 149,
+  "districts": 57,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -96,6 +96,13 @@
     "loot": 28642
    },
    {
+    "tag": "#LQUJ90PRU",
+    "name": "Champ",
+    "a": 6,
+    "lim": 6,
+    "loot": 26316
+   },
+   {
     "tag": "#LC8Y8VP9Y",
     "name": "тренер боря",
     "a": 6,
@@ -136,13 +143,6 @@
     "a": 6,
     "lim": 6,
     "loot": 22423
-   },
-   {
-    "tag": "#LQUJ90PRU",
-    "name": "Champ",
-    "a": 5,
-    "lim": 6,
-    "loot": 22232
    },
    {
     "tag": "#GVYYYUG29",
