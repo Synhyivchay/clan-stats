@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 741641,
+  "loot": 745786,
   "raids": 8,
-  "attacks": 170,
+  "attacks": 171,
   "districts": 66,
   "offReward": 0,
   "defReward": 0,
@@ -220,6 +220,13 @@
     "a": 3,
     "lim": 6,
     "loot": 9944
+   },
+   {
+    "tag": "#PVCPGJL9R",
+    "name": "000Roma000",
+    "a": 1,
+    "lim": 5,
+    "loot": 4145
    }
   ]
  },
