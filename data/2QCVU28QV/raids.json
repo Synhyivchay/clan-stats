@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 476821,
+  "loot": 480901,
   "raids": 5,
-  "attacks": 113,
+  "attacks": 114,
   "districts": 41,
   "offReward": 0,
   "defReward": 0,
@@ -150,6 +150,13 @@
     "a": 3,
     "lim": 5,
     "loot": 6085
+   },
+   {
+    "tag": "#9J0QP2CU8",
+    "name": "xXDamage",
+    "a": 1,
+    "lim": 5,
+    "loot": 4080
    },
    {
     "tag": "#Y82GLVV9U",
