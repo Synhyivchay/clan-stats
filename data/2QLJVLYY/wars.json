@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 45,
-   "pct": 78.7,
-   "attacks": 21
+   "stars": 47,
+   "pct": 79.05,
+   "attacks": 22
   },
   "them": {
    "tag": "#29QV2JYCL",
@@ -113,6 +113,17 @@
       "o": 24,
       "n": 2,
       "dur": 175
+     },
+     {
+      "d": "#YV09UJJCG",
+      "dn": "LaLo Salamanca",
+      "dpos": 13,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 29,
+      "n": 2,
+      "dur": 109
      }
     ],
     "def": {
@@ -510,7 +521,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T07:06:05Z"
+  "snap": "2026-12-27T07:11:05Z"
  },
  {
   "id": "war_20261223T203114Z_QCVQ2VLJ",
