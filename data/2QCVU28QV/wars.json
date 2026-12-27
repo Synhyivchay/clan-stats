@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 66,
-   "pct": 75.83,
-   "attacks": 25
+   "stars": 69,
+   "pct": 79.17,
+   "attacks": 26
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -502,6 +502,17 @@
       "o": 49,
       "n": 2,
       "dur": 170
+     },
+     {
+      "d": "#LR8JQLCP0",
+      "dn": "Leviathan",
+      "dpos": 23,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 51,
+      "n": 3,
+      "dur": 127
      }
     ],
     "def": {
@@ -676,7 +687,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T12:11:22Z"
+  "snap": "2026-12-27T12:16:22Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
