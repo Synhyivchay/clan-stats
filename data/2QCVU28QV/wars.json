@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 17,
-   "pct": 19.67,
-   "attacks": 6
+   "stars": 18,
+   "pct": 20.0,
+   "attacks": 7
   },
   "them": {
    "tag": "#2YC08VRRP",
    "name": "#Ausnation",
    "badge": "https://api-assets.clashofclans.com/badges/200/_Bxn5nQxF6xt8CHGbAfF1ZbZE0DVuzH4maJzdEt_H4w.png",
    "level": 30,
-   "stars": 36,
-   "pct": 40.0,
-   "attacks": 13
+   "stars": 39,
+   "pct": 43.33,
+   "attacks": 14
   },
   "members": [
    {
@@ -115,7 +115,19 @@
     "name": "Luka Tate",
     "th": 19,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q0RPYJ8V",
+      "dn": "Daman ( .Y. )",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 20,
+      "n": 1,
+      "dur": 155
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -284,9 +296,9 @@
     "pos": 18,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -457,7 +469,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T09:21:05Z"
+  "snap": "2026-12-27T09:31:05Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
