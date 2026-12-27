@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 43,
-   "pct": 73.9,
-   "attacks": 18
+   "stars": 44,
+   "pct": 78.3,
+   "attacks": 19
   },
   "them": {
    "tag": "#PQVP890Q",
@@ -43,6 +43,17 @@
       "o": 36,
       "n": 3,
       "dur": 113
+     },
+     {
+      "d": "#Y8UUUGP",
+      "dn": "Atheon",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 88,
+      "o": 37,
+      "n": 1,
+      "dur": 131
      }
     ],
     "def": {
@@ -476,7 +487,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T08:46:05Z"
+  "snap": "2026-12-27T08:51:05Z"
  },
  {
   "id": "war_20261223T204544Z_2RLR2P0R9",

@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 14,
-   "pct": 16.33,
-   "attacks": 5
+   "stars": 17,
+   "pct": 19.67,
+   "attacks": 6
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -91,6 +91,17 @@
       "o": 17,
       "n": 3,
       "dur": 164
+     },
+     {
+      "d": "#PCUUCCUL",
+      "dn": "Yoda",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 18,
+      "n": 3,
+      "dur": 162
      }
     ],
     "def": {
@@ -446,7 +457,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T08:46:05Z"
+  "snap": "2026-12-27T08:51:05Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
