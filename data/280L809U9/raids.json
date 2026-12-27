@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 771436,
+  "loot": 778045,
   "raids": 9,
-  "attacks": 177,
-  "districts": 69,
+  "attacks": 178,
+  "districts": 70,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -194,6 +194,13 @@
     "loot": 19747
    },
    {
+    "tag": "#LCRQ8QCC0",
+    "name": "Mr Bubblu",
+    "a": 4,
+    "lim": 6,
+    "loot": 17014
+   },
+   {
     "tag": "#QQULV8JLR",
     "name": "Darkholl",
     "a": 6,
@@ -206,13 +213,6 @@
     "a": 6,
     "lim": 6,
     "loot": 13545
-   },
-   {
-    "tag": "#LCRQ8QCC0",
-    "name": "Mr Bubblu",
-    "a": 3,
-    "lim": 6,
-    "loot": 10405
    },
    {
     "tag": "#GGG809VPU",

@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 73,
-   "pct": 82.6,
-   "attacks": 28
+   "stars": 76,
+   "pct": 85.93,
+   "attacks": 29
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -667,7 +667,19 @@
     "name": "Noah",
     "th": 19,
     "pos": 29,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8UCJ8RG0",
+      "dn": "satan",
+      "dpos": 22,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 67,
+      "n": 3,
+      "dur": 149
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -710,7 +722,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T16:36:22Z"
+  "snap": "2026-12-27T16:41:22Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
