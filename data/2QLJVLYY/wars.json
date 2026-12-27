@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 37,
-   "pct": 68.35,
-   "attacks": 16
+   "stars": 39,
+   "pct": 68.7,
+   "attacks": 17
   },
   "them": {
    "tag": "#29QV2JYCL",
@@ -102,7 +102,19 @@
     "name": "naik",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#89JQ2GPPJ",
+      "dn": "DC2C",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 24,
+      "n": 2,
+      "dur": 175
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -452,7 +464,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T06:21:05Z"
+  "snap": "2026-12-27T06:26:05Z"
  },
  {
   "id": "war_20261223T203114Z_QCVQ2VLJ",
