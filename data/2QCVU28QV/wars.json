@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 48
+   "attacks": 51
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -43,6 +43,17 @@
       "o": 86,
       "n": 0,
       "dur": 120
+     },
+     {
+      "d": "#2U2PQU0PL",
+      "dn": "Grim Reaper",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 91,
+      "n": 0,
+      "dur": 128
      }
     ],
     "def": {
@@ -91,7 +102,30 @@
     "name": "Rudi",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q0RPYJ8V",
+      "dn": "Daman ( .Y. )",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 90,
+      "n": 0,
+      "dur": 110
+     },
+     {
+      "d": "#2U2PQU0PL",
+      "dn": "Grim Reaper",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 77,
+      "o": 92,
+      "n": 0,
+      "dur": 112
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -941,7 +975,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T23:11:53Z"
+  "snap": "2026-12-27T23:16:53Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
