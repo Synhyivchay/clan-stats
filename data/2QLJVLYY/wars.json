@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 59,
-   "pct": 99.05,
-   "attacks": 28
+   "stars": 60,
+   "pct": 100.0,
+   "attacks": 31
   },
   "them": {
    "tag": "#29QV2JYCL",
@@ -137,7 +137,19 @@
     "name": "000Sergey000",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#J88YQ0QV",
+      "dn": "Oblivion",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 15,
+      "o": 52,
+      "n": 0,
+      "dur": 14
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -395,7 +407,30 @@
     "name": "Relax",
     "th": 18,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Q8LC289Q0",
+      "dn": "Bassam",
+      "dpos": 14,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 50,
+      "n": 1,
+      "dur": 152
+     },
+     {
+      "d": "#J88YQ0QV",
+      "dn": "Oblivion",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 22,
+      "o": 51,
+      "n": 0,
+      "dur": 21
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -590,7 +625,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T14:46:22Z"
+  "snap": "2026-12-27T14:51:22Z"
  },
  {
   "id": "war_20261223T203114Z_QCVQ2VLJ",
