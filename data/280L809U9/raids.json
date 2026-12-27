@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 778045,
+  "loot": 786565,
   "raids": 9,
-  "attacks": 178,
+  "attacks": 180,
   "districts": 70,
   "offReward": 0,
   "defReward": 0,
@@ -138,6 +138,13 @@
     "loot": 25798
    },
    {
+    "tag": "#LCRQ8QCC0",
+    "name": "Mr Bubblu",
+    "a": 6,
+    "lim": 6,
+    "loot": 25534
+   },
+   {
     "tag": "#GUPG2L9RL",
     "name": "XAOC",
     "a": 6,
@@ -192,13 +199,6 @@
     "a": 6,
     "lim": 6,
     "loot": 19747
-   },
-   {
-    "tag": "#LCRQ8QCC0",
-    "name": "Mr Bubblu",
-    "a": 4,
-    "lim": 6,
-    "loot": 17014
    },
    {
     "tag": "#QQULV8JLR",
