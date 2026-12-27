@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 761031,
+  "loot": 771436,
   "raids": 9,
-  "attacks": 174,
-  "districts": 68,
+  "attacks": 177,
+  "districts": 69,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -206,6 +206,13 @@
     "a": 6,
     "lim": 6,
     "loot": 13545
+   },
+   {
+    "tag": "#LCRQ8QCC0",
+    "name": "Mr Bubblu",
+    "a": 3,
+    "lim": 6,
+    "loot": 10405
    },
    {
     "tag": "#GGG809VPU",
