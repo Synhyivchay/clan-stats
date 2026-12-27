@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 69,
-   "pct": 79.17,
-   "attacks": 26
+   "stars": 72,
+   "pct": 82.5,
+   "attacks": 27
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -44,7 +44,19 @@
     "name": "kevin",
     "th": 19,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8Y9PCU0Y9",
+      "dn": "YVXCouchPotato",
+      "dpos": 26,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 62,
+      "n": 3,
+      "dur": 98
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -687,7 +699,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T13:31:22Z"
+  "snap": "2026-12-27T13:41:22Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
