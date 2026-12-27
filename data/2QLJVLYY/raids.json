@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 753121,
+  "loot": 757346,
   "raids": 8,
-  "attacks": 173,
+  "attacks": 174,
   "districts": 67,
   "offReward": 0,
   "defReward": 0,
@@ -201,6 +201,13 @@
     "loot": 16215
    },
    {
+    "tag": "#PVCPGJL9R",
+    "name": "000Roma000",
+    "a": 4,
+    "lim": 6,
+    "loot": 15705
+   },
+   {
     "tag": "#YRYYYGY90",
     "name": "naik",
     "a": 3,
@@ -213,13 +220,6 @@
     "a": 2,
     "lim": 6,
     "loot": 11715
-   },
-   {
-    "tag": "#PVCPGJL9R",
-    "name": "000Roma000",
-    "a": 3,
-    "lim": 6,
-    "loot": 11480
    },
    {
     "tag": "#YRVR292UG",
