@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 728439,
+  "loot": 736552,
   "raids": 8,
-  "attacks": 167,
-  "districts": 64,
+  "attacks": 169,
+  "districts": 65,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -117,6 +117,13 @@
     "loot": 25543
    },
    {
+    "tag": "#P2GULCL8G",
+    "name": "000Sergey000",
+    "a": 5,
+    "lim": 6,
+    "loot": 24566
+   },
+   {
     "tag": "#QUGLJVJP9",
     "name": "ТЕЛЕПУЗИК",
     "a": 6,
@@ -185,13 +192,6 @@
     "a": 6,
     "lim": 6,
     "loot": 18550
-   },
-   {
-    "tag": "#P2GULCL8G",
-    "name": "000Sergey000",
-    "a": 3,
-    "lim": 6,
-    "loot": 16453
    },
    {
     "tag": "#GJY0R0JCJ",
