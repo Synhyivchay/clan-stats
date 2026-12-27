@@ -22,9 +22,9 @@
    "name": "Mega Player",
    "badge": "https://api-assets.clashofclans.com/badges/200/o_EDu63LIDWssCnhXcSYkg3LA7JWJwHR2NqtM-_8O6w.png",
    "level": 19,
-   "stars": 29,
-   "pct": 48.4,
-   "attacks": 11
+   "stars": 30,
+   "pct": 52.7,
+   "attacks": 12
   },
   "members": [
    {
@@ -233,9 +233,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 86
     }
    },
    {
@@ -567,7 +567,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T12:26:22Z"
+  "snap": "2026-12-27T12:31:22Z"
  },
  {
   "id": "war_20261223T203114Z_QCVQ2VLJ",
