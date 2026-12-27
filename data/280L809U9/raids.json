@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 712337,
+  "loot": 744978,
   "raids": 9,
-  "attacks": 163,
-  "districts": 63,
+  "attacks": 170,
+  "districts": 66,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -52,6 +52,13 @@
     "a": 6,
     "lim": 6,
     "loot": 31705
+   },
+   {
+    "tag": "#LCRPUCU2V",
+    "name": "Хранитель",
+    "a": 6,
+    "lim": 6,
+    "loot": 31431
    },
    {
     "tag": "#8Q9YGCJYC",
@@ -201,11 +208,11 @@
     "loot": 9550
    },
    {
-    "tag": "#LCRPUCU2V",
-    "name": "Хранитель",
-    "a": 1,
-    "lim": 5,
-    "loot": 6280
+    "tag": "#YUUQCGL2J",
+    "name": "SanixX",
+    "a": 2,
+    "lim": 6,
+    "loot": 7490
    }
   ]
  },
