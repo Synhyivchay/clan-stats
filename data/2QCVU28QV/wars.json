@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 88,
-   "pct": 99.27,
-   "attacks": 34
+   "stars": 89,
+   "pct": 99.5,
+   "attacks": 35
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -232,7 +232,19 @@
     "name": "@Michi@",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2CYGY0L2",
+      "dn": "King-Gazza",
+      "dpos": 21,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 75,
+      "n": 1,
+      "dur": 109
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -779,7 +791,7 @@
     }
    }
   ],
-  "snap": "2026-12-27T20:31:37Z"
+  "snap": "2026-12-27T20:36:37Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
