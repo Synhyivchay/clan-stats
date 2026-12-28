@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 995509,
-  "raids": 11,
-  "attacks": 231,
-  "districts": 89,
+  "loot": 1005575,
+  "raids": 12,
+  "attacks": 234,
+  "districts": 90,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -222,6 +222,13 @@
     "loot": 21563
    },
    {
+    "tag": "#LGRVJULJJ",
+    "name": "DimagFM",
+    "a": 6,
+    "lim": 6,
+    "loot": 20974
+   },
+   {
     "tag": "#GVYYYUG29",
     "name": "kin",
     "a": 6,
@@ -269,13 +276,6 @@
     "a": 6,
     "lim": 6,
     "loot": 13545
-   },
-   {
-    "tag": "#LGRVJULJJ",
-    "name": "DimagFM",
-    "a": 3,
-    "lim": 6,
-    "loot": 10908
    },
    {
     "tag": "#GGG809VPU",
