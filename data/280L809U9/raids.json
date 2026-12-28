@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 967094,
+  "loot": 971630,
   "raids": 11,
-  "attacks": 225,
-  "districts": 86,
+  "attacks": 226,
+  "districts": 87,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -264,6 +264,13 @@
     "loot": 13545
    },
    {
+    "tag": "#PCUY9YUYU",
+    "name": "OO REEBOK OO",
+    "a": 2,
+    "lim": 6,
+    "loot": 10846
+   },
+   {
     "tag": "#GGG809VPU",
     "name": "Ратмир",
     "a": 6,
@@ -276,13 +283,6 @@
     "a": 2,
     "lim": 6,
     "loot": 7508
-   },
-   {
-    "tag": "#PCUY9YUYU",
-    "name": "OO REEBOK OO",
-    "a": 1,
-    "lim": 5,
-    "loot": 6310
    }
   ]
  },
