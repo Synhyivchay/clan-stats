@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 754075,
+  "loot": 765672,
   "raids": 9,
-  "attacks": 177,
-  "districts": 67,
+  "attacks": 180,
+  "districts": 68,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -117,6 +117,13 @@
     "loot": 25053
    },
    {
+    "tag": "#YL0QYGP0V",
+    "name": "Bassko",
+    "a": 6,
+    "lim": 6,
+    "loot": 24996
+   },
+   {
     "tag": "#YQLLCGP0",
     "name": "Lennart",
     "a": 6,
@@ -206,13 +213,6 @@
     "a": 6,
     "lim": 6,
     "loot": 17855
-   },
-   {
-    "tag": "#YL0QYGP0V",
-    "name": "Bassko",
-    "a": 3,
-    "lim": 6,
-    "loot": 13399
    },
    {
     "tag": "#UYLJU2JQ",

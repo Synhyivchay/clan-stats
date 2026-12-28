@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 963165,
+  "loot": 975228,
   "raids": 10,
-  "attacks": 219,
-  "districts": 84,
+  "attacks": 222,
+  "districts": 86,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -145,6 +145,13 @@
     "loot": 26938
    },
    {
+    "tag": "#QU0QU0Q80",
+    "name": "Dream®",
+    "a": 6,
+    "lim": 6,
+    "loot": 26813
+   },
+   {
     "tag": "#LQGGPPC92",
     "name": "~LuciFer~",
     "a": 6,
@@ -262,13 +269,6 @@
     "a": 6,
     "lim": 6,
     "loot": 16215
-   },
-   {
-    "tag": "#QU0QU0Q80",
-    "name": "Dream®",
-    "a": 3,
-    "lim": 6,
-    "loot": 14750
    }
   ]
  },
