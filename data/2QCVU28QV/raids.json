@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 695829,
+  "loot": 701478,
   "raids": 7,
-  "attacks": 164,
-  "districts": 61,
+  "attacks": 166,
+  "districts": 62,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -213,6 +213,13 @@
     "a": 3,
     "lim": 5,
     "loot": 6085
+   },
+   {
+    "tag": "#20PC0PL2L",
+    "name": "Ｍ Λ Ｘ",
+    "a": 2,
+    "lim": 6,
+    "loot": 5649
    }
   ]
  },
