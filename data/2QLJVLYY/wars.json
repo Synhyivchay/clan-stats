@@ -22,9 +22,9 @@
    "name": "SuvariLer",
    "badge": "https://api-assets.clashofclans.com/badges/200/PZkPot-lujNnctM-lfgj8tGYpwVZnHnxRktwWBXc_XM.png",
    "level": 29,
-   "stars": 0,
-   "pct": 0.0,
-   "attacks": 0
+   "stars": 2,
+   "pct": 4.55,
+   "attacks": 1
   },
   "members": [
    {
@@ -225,9 +225,9 @@
     "pos": 15,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 91
     }
    },
    {
@@ -291,7 +291,7 @@
     }
    }
   ],
-  "snap": "2026-12-28T19:37:26Z"
+  "snap": "2026-12-28T19:47:26Z"
  },
  {
   "id": "war_20261225T202027Z_29QV2JYCL",
