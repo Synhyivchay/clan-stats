@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 918357,
+  "loot": 925782,
   "raids": 10,
-  "attacks": 209,
+  "attacks": 211,
   "districts": 82,
   "offReward": 0,
   "defReward": 0,
@@ -262,6 +262,13 @@
     "a": 2,
     "lim": 6,
     "loot": 11715
+   },
+   {
+    "tag": "#YR9GYYQC2",
+    "name": "Stars",
+    "a": 2,
+    "lim": 5,
+    "loot": 7425
    }
   ]
  },
