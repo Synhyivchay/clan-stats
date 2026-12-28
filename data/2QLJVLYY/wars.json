@@ -13,18 +13,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 8,
-   "pct": 15.95,
-   "attacks": 4
+   "stars": 9,
+   "pct": 20.35,
+   "attacks": 6
   },
   "them": {
    "tag": "#YCJJUCL0",
    "name": "SuvariLer",
    "badge": "https://api-assets.clashofclans.com/badges/200/PZkPot-lujNnctM-lfgj8tGYpwVZnHnxRktwWBXc_XM.png",
    "level": 29,
-   "stars": 33,
-   "pct": 58.85,
-   "attacks": 13
+   "stars": 36,
+   "pct": 63.85,
+   "attacks": 14
   },
   "members": [
    {
@@ -165,9 +165,9 @@
     "pos": 10,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -306,7 +306,30 @@
     "name": "santi14",
     "th": 14,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9VJJVPPJ8",
+      "dn": "ILYA",
+      "dpos": 20,
+      "dth": 15,
+      "s": 0,
+      "p": 44,
+      "o": 18,
+      "n": 0,
+      "dur": 98
+     },
+     {
+      "d": "#LPPRGJQ8Q",
+      "dn": "Devil King",
+      "dpos": 19,
+      "dth": 14,
+      "s": 1,
+      "p": 44,
+      "o": 20,
+      "n": 1,
+      "dur": 76
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -314,7 +337,7 @@
     }
    }
   ],
-  "snap": "2026-12-28T20:17:26Z"
+  "snap": "2026-12-28T20:22:26Z"
  },
  {
   "id": "war_20261225T202027Z_29QV2JYCL",
