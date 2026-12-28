@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 960130,
+  "loot": 963165,
   "raids": 10,
-  "attacks": 218,
+  "attacks": 219,
   "districts": 84,
   "offReward": 0,
   "defReward": 0,
@@ -266,9 +266,9 @@
    {
     "tag": "#QU0QU0Q80",
     "name": "Dream®",
-    "a": 2,
+    "a": 3,
     "lim": 6,
-    "loot": 11715
+    "loot": 14750
    }
   ]
  },

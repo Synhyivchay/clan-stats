@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 740676,
+  "loot": 754075,
   "raids": 9,
-  "attacks": 174,
-  "districts": 65,
+  "attacks": 177,
+  "districts": 67,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -206,6 +206,13 @@
     "a": 6,
     "lim": 6,
     "loot": 17855
+   },
+   {
+    "tag": "#YL0QYGP0V",
+    "name": "Bassko",
+    "a": 3,
+    "lim": 6,
+    "loot": 13399
    },
    {
     "tag": "#UYLJU2JQ",
