@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 940865,
+  "loot": 948870,
   "raids": 10,
-  "attacks": 214,
+  "attacks": 216,
   "districts": 84,
   "offReward": 0,
   "defReward": 0,
@@ -243,6 +243,13 @@
     "loot": 21085
    },
    {
+    "tag": "#YR9GYYQC2",
+    "name": "Stars",
+    "a": 5,
+    "lim": 6,
+    "loot": 19695
+   },
+   {
     "tag": "#Q0P9G2GQ8",
     "name": "CM|WRT",
     "a": 6,
@@ -262,13 +269,6 @@
     "a": 2,
     "lim": 6,
     "loot": 11715
-   },
-   {
-    "tag": "#YR9GYYQC2",
-    "name": "Stars",
-    "a": 3,
-    "lim": 6,
-    "loot": 11690
    }
   ]
  },
