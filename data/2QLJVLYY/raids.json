@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2026-12-25T07:00:00Z",
   "end": "2026-12-28T07:00:00Z",
-  "loot": 892642,
-  "raids": 9,
-  "attacks": 203,
-  "districts": 80,
+  "loot": 906315,
+  "raids": 10,
+  "attacks": 206,
+  "districts": 81,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -124,6 +124,13 @@
     "loot": 27196
    },
    {
+    "tag": "#LLUP8P8L0",
+    "name": "sleace",
+    "a": 6,
+    "lim": 6,
+    "loot": 27074
+   },
+   {
     "tag": "#QG0URUJ0Y",
     "name": "SAMURAY",
     "a": 6,
@@ -234,13 +241,6 @@
     "a": 6,
     "lim": 6,
     "loot": 16215
-   },
-   {
-    "tag": "#LLUP8P8L0",
-    "name": "sleace",
-    "a": 3,
-    "lim": 6,
-    "loot": 13401
    },
    {
     "tag": "#YRYYYGY90",
