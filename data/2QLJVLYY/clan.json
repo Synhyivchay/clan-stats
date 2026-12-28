@@ -16,7 +16,9 @@
  "warLogPublic": true,
  "trackingSince": "2026-10-15T22:46:46Z",
  "contribFetched": "2026-12-27T23:56:53Z",
- "updated": "2026-12-27T23:56:53Z",
- "errors": [],
+ "updated": "2026-12-28T00:01:53Z",
+ "errors": [
+  "ЛВК: 522 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-522/\",\"title\":\"Error 522: Connection timed out\",\"status\":522,\"detail\":\"Cloudflare could (/clans/#2QLJVLYY/currentwar/leaguegroup)"
+ ],
  "show": true
 }
