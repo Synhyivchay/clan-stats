@@ -13,18 +13,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 4,
-   "pct": 9.2,
-   "attacks": 2
+   "stars": 8,
+   "pct": 15.95,
+   "attacks": 4
   },
   "them": {
    "tag": "#YCJJUCL0",
    "name": "SuvariLer",
    "badge": "https://api-assets.clashofclans.com/badges/200/PZkPot-lujNnctM-lfgj8tGYpwVZnHnxRktwWBXc_XM.png",
    "level": 29,
-   "stars": 2,
-   "pct": 4.55,
-   "attacks": 1
+   "stars": 10,
+   "pct": 19.3,
+   "attacks": 4
   },
   "members": [
    {
@@ -34,9 +34,9 @@
     "pos": 1,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -58,9 +58,9 @@
     "pos": 3,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -104,7 +104,30 @@
     "name": "~LuciFer~",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L2JY8GLC",
+      "dn": "rmz",
+      "dpos": 7,
+      "dth": 19,
+      "s": 2,
+      "p": 71,
+      "o": 4,
+      "n": 2,
+      "dur": 146
+     },
+     {
+      "d": "#QVC20CY",
+      "dn": "surucu2",
+      "dpos": 8,
+      "dth": 19,
+      "s": 2,
+      "p": 64,
+      "o": 7,
+      "n": 2,
+      "dur": 107
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -273,9 +296,9 @@
     "pos": 19,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 95
     }
    },
    {
@@ -291,7 +314,7 @@
     }
    }
   ],
-  "snap": "2026-12-28T19:52:26Z"
+  "snap": "2026-12-28T19:57:26Z"
  },
  {
   "id": "war_20261225T202027Z_29QV2JYCL",
