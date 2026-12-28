@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 53
+   "attacks": 54
   },
   "them": {
    "tag": "#2YC08VRRP",
@@ -908,7 +908,19 @@
     "name": "Leon",
     "th": 19,
     "pos": 27,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2U2PQU0PL",
+      "dn": "Grim Reaper",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 92,
+      "o": 102,
+      "n": 0,
+      "dur": 127
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -998,7 +1010,7 @@
     }
    }
   ],
-  "snap": "2026-12-28T04:47:06Z"
+  "snap": "2026-12-28T04:52:06Z"
  },
  {
   "id": "war_20261224T073241Z_2YVQUCLPP",
