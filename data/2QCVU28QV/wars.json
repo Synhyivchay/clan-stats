@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 88,
-   "pct": 99.8,
-   "attacks": 42
+   "stars": 89,
+   "pct": 99.83,
+   "attacks": 43
   },
   "them": {
    "tag": "#YGURGL90",
@@ -606,7 +606,19 @@
     "name": "RudiV4",
     "th": 19,
     "pos": 22,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G8QPRPC0",
+      "dn": "Nick",
+      "dpos": 20,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 78,
+      "n": 1,
+      "dur": 79
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -871,7 +883,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T22:52:07Z"
+  "snap": "2026-12-29T23:02:07Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
