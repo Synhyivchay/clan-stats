@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 59,
-   "pct": 99.3,
-   "attacks": 22
+   "stars": 60,
+   "pct": 100.0,
+   "attacks": 23
   },
   "them": {
    "tag": "#2G9L0UQC",
@@ -78,6 +78,17 @@
       "o": 30,
       "n": 3,
       "dur": 114
+     },
+     {
+      "d": "#QRPCYQL0P",
+      "dn": "sanrobat",
+      "dpos": 13,
+      "dth": 15,
+      "s": 3,
+      "p": 100,
+      "o": 31,
+      "n": 1,
+      "dur": 89
      }
     ],
     "def": {
@@ -522,7 +533,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T14:26:11Z"
+  "snap": "2026-12-29T14:31:11Z"
  },
  {
   "id": "war_20261225T203438Z_PQVP890Q",
