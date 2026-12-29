@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 13,
-   "pct": 15.93,
-   "attacks": 5
+   "stars": 16,
+   "pct": 19.27,
+   "attacks": 6
   },
   "them": {
    "tag": "#YGURGL90",
@@ -103,6 +103,17 @@
       "o": 10,
       "n": 2,
       "dur": 180
+     },
+     {
+      "d": "#GRQ0C0VYG",
+      "dn": "Timmy 2.0",
+      "dpos": 6,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 11,
+      "n": 3,
+      "dur": 142
      }
     ],
     "def": {
@@ -446,7 +457,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T07:32:08Z"
+  "snap": "2026-12-29T07:37:08Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
