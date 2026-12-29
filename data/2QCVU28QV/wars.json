@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 44,
-   "pct": 51.7,
-   "attacks": 19
+   "stars": 45,
+   "pct": 52.37,
+   "attacks": 20
   },
   "them": {
    "tag": "#YGURGL90",
@@ -55,6 +55,17 @@
       "o": 29,
       "n": 3,
       "dur": 159
+     },
+     {
+      "d": "#L2Y20YC2",
+      "dn": "Wouga",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 30,
+      "n": 1,
+      "dur": 150
      }
     ],
     "def": {
@@ -607,7 +618,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T11:21:11Z"
+  "snap": "2026-12-29T11:26:11Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
