@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 83,
-   "pct": 95.43,
-   "attacks": 35
+   "stars": 85,
+   "pct": 98.47,
+   "attacks": 36
   },
   "them": {
    "tag": "#YGURGL90",
@@ -23,8 +23,8 @@
    "badge": "https://api-assets.clashofclans.com/badges/200/6LHqrnTrkURO8mX_mctEkpTRR7Acwm7NBchjCWpX36g.png",
    "level": 35,
    "stars": 84,
-   "pct": 97.73,
-   "attacks": 33
+   "pct": 98.2,
+   "attacks": 34
   },
   "members": [
    {
@@ -316,9 +316,9 @@
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 2,
-     "p": 75
+     "p": 89
     }
    },
    {
@@ -513,7 +513,19 @@
     "name": "LokiPhil",
     "th": 19,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#J998LG2L",
+      "dn": "CooperChayne",
+      "dpos": 25,
+      "dth": 19,
+      "s": 2,
+      "p": 91,
+      "o": 70,
+      "n": 2,
+      "dur": 139
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -791,7 +803,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T20:52:07Z"
+  "snap": "2026-12-29T20:57:07Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
