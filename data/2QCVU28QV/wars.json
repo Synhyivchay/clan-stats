@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 16,
-   "pct": 19.27,
-   "attacks": 6
+   "stars": 19,
+   "pct": 22.6,
+   "attacks": 7
   },
   "them": {
    "tag": "#YGURGL90",
    "name": "I Hawks",
    "badge": "https://api-assets.clashofclans.com/badges/200/6LHqrnTrkURO8mX_mctEkpTRR7Acwm7NBchjCWpX36g.png",
    "level": 35,
-   "stars": 15,
-   "pct": 16.67,
-   "attacks": 5
+   "stars": 16,
+   "pct": 19.23,
+   "attacks": 6
   },
   "members": [
    {
@@ -68,7 +68,19 @@
     "name": "Marc",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#G92J99LJ",
+      "dn": "Samu",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 13,
+      "n": 3,
+      "dur": 129
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -117,9 +129,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 77
     }
    },
    {
@@ -457,7 +469,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T07:42:08Z"
+  "snap": "2026-12-29T07:52:08Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
