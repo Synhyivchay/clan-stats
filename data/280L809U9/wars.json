@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 23,
-   "pct": 38.95,
-   "attacks": 8
+   "stars": 26,
+   "pct": 43.95,
+   "attacks": 9
   },
   "them": {
    "tag": "#2G9L0UQC",
@@ -329,7 +329,19 @@
     "name": "XAOC",
     "th": 17,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GV0JQJLJL",
+      "dn": "HaamiSky",
+      "dpos": 18,
+      "dth": 11,
+      "s": 3,
+      "p": 100,
+      "o": 15,
+      "n": 3,
+      "dur": 67
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -361,7 +373,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T06:22:08Z"
+  "snap": "2026-12-29T06:27:08Z"
  },
  {
   "id": "war_20261225T203438Z_PQVP890Q",
