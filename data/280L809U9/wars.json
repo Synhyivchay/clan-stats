@@ -22,9 +22,9 @@
    "name": "PERSIAN WOLVES",
    "badge": "https://api-assets.clashofclans.com/badges/200/_2fl10KJDtdZOJ4BvqFTWFVZqiIzCq4OrSj2oOKCz4U.png",
    "level": 26,
-   "stars": 35,
-   "pct": 71.15,
-   "attacks": 17
+   "stars": 37,
+   "pct": 74.55,
+   "attacks": 18
   },
   "members": [
    {
@@ -326,9 +326,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 68
     }
    },
    {
@@ -625,7 +625,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T19:02:07Z"
+  "snap": "2026-12-29T19:07:07Z"
  },
  {
   "id": "war_20261225T203438Z_PQVP890Q",
