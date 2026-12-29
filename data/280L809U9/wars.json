@@ -15,16 +15,16 @@
    "level": 25,
    "stars": 60,
    "pct": 100.0,
-   "attacks": 29
+   "attacks": 31
   },
   "them": {
    "tag": "#2G9L0UQC",
    "name": "PERSIAN WOLVES",
    "badge": "https://api-assets.clashofclans.com/badges/200/_2fl10KJDtdZOJ4BvqFTWFVZqiIzCq4OrSj2oOKCz4U.png",
    "level": 26,
-   "stars": 21,
-   "pct": 44.9,
-   "attacks": 10
+   "stars": 29,
+   "pct": 57.4,
+   "attacks": 14
   },
   "members": [
    {
@@ -57,9 +57,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -92,9 +92,9 @@
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 2,
-     "p": 71
+     "p": 99
     }
    },
    {
@@ -102,11 +102,34 @@
     "name": "GURU RANDHAWA",
     "th": 18,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#28QQ0R9QY",
+      "dn": "vahid",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 79,
+      "o": 40,
+      "n": 0,
+      "dur": 157
+     },
+     {
+      "d": "#2CJVJQYGL",
+      "dn": "Farzane",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 41,
+      "n": 0,
+      "dur": 165
+     }
+    ],
     "def": {
-     "n": 1,
-     "s": 1,
-     "p": 78
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -128,9 +151,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -602,7 +625,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T16:26:11Z"
+  "snap": "2026-12-29T18:47:07Z"
  },
  {
   "id": "war_20261225T203438Z_PQVP890Q",

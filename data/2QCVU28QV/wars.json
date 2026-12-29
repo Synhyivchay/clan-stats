@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 56,
-   "pct": 65.6,
-   "attacks": 24
+   "stars": 65,
+   "pct": 75.43,
+   "attacks": 28
   },
   "them": {
    "tag": "#YGURGL90",
    "name": "I Hawks",
    "badge": "https://api-assets.clashofclans.com/badges/200/6LHqrnTrkURO8mX_mctEkpTRR7Acwm7NBchjCWpX36g.png",
    "level": 35,
-   "stars": 56,
-   "pct": 65.9,
-   "attacks": 21
+   "stars": 73,
+   "pct": 84.63,
+   "attacks": 28
   },
   "members": [
    {
@@ -199,9 +199,9 @@
     "pos": 9,
     "attacks": [],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 99
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -293,9 +293,9 @@
     "pos": 13,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 75
     }
    },
    {
@@ -305,9 +305,9 @@
     "pos": 14,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -340,9 +340,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -410,9 +410,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -505,9 +505,9 @@
     "pos": 22,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -540,9 +540,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 86
     }
    },
    {
@@ -562,7 +562,30 @@
     "name": "EZ⚡Mr Tanic²™⚡",
     "th": 19,
     "pos": 25,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PUCRCGV0V",
+      "dn": "Jeff",
+      "dpos": 19,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 46,
+      "n": 3,
+      "dur": 140
+     },
+     {
+      "d": "#G8QPRPC0",
+      "dn": "Nick",
+      "dpos": 20,
+      "dth": 19,
+      "s": 2,
+      "p": 92,
+      "o": 47,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -633,7 +656,30 @@
     "name": "Noah",
     "th": 19,
     "pos": 29,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LPLLJ0CQJ",
+      "dn": "Energy",
+      "dpos": 21,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 49,
+      "n": 3,
+      "dur": 128
+     },
+     {
+      "d": "#LJ2UQR988",
+      "dn": "al3x",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 51,
+      "n": 1,
+      "dur": 116
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -665,7 +711,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T16:26:11Z"
+  "snap": "2026-12-29T18:47:07Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
