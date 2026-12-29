@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 28,
-   "pct": 52.0,
-   "attacks": 14
+   "stars": 31,
+   "pct": 58.1,
+   "attacks": 16
   },
   "them": {
    "tag": "#YCJJUCL0",
@@ -256,7 +256,19 @@
     "name": "sleace",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L2JY8GLC",
+      "dn": "rmz",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 43,
+      "n": 1,
+      "dur": 142
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -315,7 +327,19 @@
     "name": "Адик",
     "th": 18,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8RQ8GUP2R",
+      "dn": "Seko Dayı",
+      "dpos": 5,
+      "dth": 19,
+      "s": 2,
+      "p": 93,
+      "o": 42,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -429,7 +453,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T03:22:08Z"
+  "snap": "2026-12-29T03:32:08Z"
  },
  {
   "id": "war_20261225T202027Z_29QV2JYCL",
