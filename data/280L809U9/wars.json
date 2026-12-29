@@ -15,7 +15,7 @@
    "level": 25,
    "stars": 60,
    "pct": 100.0,
-   "attacks": 23
+   "attacks": 29
   },
   "them": {
    "tag": "#2G9L0UQC",
@@ -138,7 +138,30 @@
     "name": "OO REEBOK OO",
     "th": 18,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2CJVJQYGL",
+      "dn": "Farzane",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 25,
+      "o": 34,
+      "n": 0,
+      "dur": 30
+     },
+     {
+      "d": "#222Y0UGLG",
+      "dn": "pooya",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 6,
+      "o": 35,
+      "n": 0,
+      "dur": 14
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -150,7 +173,30 @@
     "name": "ReTrO",
     "th": 18,
     "pos": 6,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2CJVJQYGL",
+      "dn": "Farzane",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 18,
+      "o": 38,
+      "n": 0,
+      "dur": 21
+     },
+     {
+      "d": "#222Y0UGLG",
+      "dn": "pooya",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 7,
+      "o": 39,
+      "n": 0,
+      "dur": 21
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -232,7 +278,30 @@
     "name": "Boston",
     "th": 18,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2CJVJQYGL",
+      "dn": "Farzane",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 33,
+      "o": 36,
+      "n": 0,
+      "dur": 43
+     },
+     {
+      "d": "#222Y0UGLG",
+      "dn": "pooya",
+      "dpos": 3,
+      "dth": 19,
+      "s": 1,
+      "p": 6,
+      "o": 37,
+      "n": 0,
+      "dur": 12
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -533,7 +602,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T15:46:11Z"
+  "snap": "2026-12-29T15:56:11Z"
  },
  {
   "id": "war_20261225T203438Z_PQVP890Q",

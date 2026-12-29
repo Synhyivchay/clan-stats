@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 53,
-   "pct": 62.27,
-   "attacks": 23
+   "stars": 56,
+   "pct": 65.6,
+   "attacks": 24
   },
   "them": {
    "tag": "#YGURGL90",
@@ -645,7 +645,19 @@
     "name": "Monkey D. Lorik",
     "th": 19,
     "pos": 30,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#UY2YCJ0Q",
+      "dn": "Roaringwillster",
+      "dpos": 30,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 43,
+      "n": 3,
+      "dur": 101
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -653,7 +665,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T15:46:11Z"
+  "snap": "2026-12-29T15:56:11Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
