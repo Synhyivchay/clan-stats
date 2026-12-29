@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 56,
-   "pct": 94.55,
-   "attacks": 28
+   "stars": 59,
+   "pct": 99.55,
+   "attacks": 29
   },
   "them": {
    "tag": "#YCJJUCL0",
@@ -395,7 +395,19 @@
     "name": "Relax",
     "th": 18,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LQLVGUUJV",
+      "dn": "CİWAN ARAS",
+      "dpos": 17,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 63,
+      "n": 3,
+      "dur": 89
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -590,7 +602,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T16:06:11Z"
+  "snap": "2026-12-29T16:11:11Z"
  },
  {
   "id": "war_20261225T202027Z_29QV2JYCL",
