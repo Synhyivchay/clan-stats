@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 42,
-   "pct": 74.0,
-   "attacks": 16
+   "stars": 56,
+   "pct": 94.3,
+   "attacks": 21
   },
   "them": {
    "tag": "#2G9L0UQC",
@@ -326,6 +326,17 @@
       "o": 3,
       "n": 3,
       "dur": 95
+     },
+     {
+      "d": "#QP0CJCPU",
+      "dn": "PAYAM",
+      "dpos": 12,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 27,
+      "n": 2,
+      "dur": 104
      }
     ],
     "def": {
@@ -351,7 +362,30 @@
     "name": "prime",
     "th": 19,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#222Y0UGLG",
+      "dn": "pooya",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 25,
+      "n": 3,
+      "dur": 113
+     },
+     {
+      "d": "#92P9L9C9C",
+      "dn": "sarani.00",
+      "dpos": 6,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 26,
+      "n": 3,
+      "dur": 94
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -410,7 +444,30 @@
     "name": "Pavel",
     "th": 12,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#R8CCV9202",
+      "dn": "HAKAN",
+      "dpos": 19,
+      "dth": 10,
+      "s": 3,
+      "p": 100,
+      "o": 23,
+      "n": 3,
+      "dur": 81
+     },
+     {
+      "d": "#R82LUR98C",
+      "dn": "SAVIOR",
+      "dpos": 16,
+      "dth": 12,
+      "s": 3,
+      "p": 100,
+      "o": 24,
+      "n": 3,
+      "dur": 78
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -453,7 +510,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T07:57:08Z"
+  "snap": "2026-12-29T10:51:11Z"
  },
  {
   "id": "war_20261225T203438Z_PQVP890Q",

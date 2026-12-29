@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 45,
-   "pct": 78.85,
-   "attacks": 23
+   "stars": 49,
+   "pct": 84.2,
+   "attacks": 25
   },
   "them": {
    "tag": "#YCJJUCL0",
@@ -24,7 +24,7 @@
    "level": 29,
    "stars": 60,
    "pct": 100.0,
-   "attacks": 27
+   "attacks": 34
   },
   "members": [
    {
@@ -32,9 +32,32 @@
     "name": "малько",
     "th": 19,
     "pos": 1,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GPG2PJUC",
+      "dn": "Wartex",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 56,
+      "n": 1,
+      "dur": 144
+     },
+     {
+      "d": "#GYPJV9Y9U",
+      "dn": "Hasan63",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 57,
+      "n": 3,
+      "dur": 136
+     }
+    ],
     "def": {
-     "n": 2,
+     "n": 5,
      "s": 3,
      "p": 100
     }
@@ -104,7 +127,7 @@
      }
     ],
     "def": {
-     "n": 1,
+     "n": 3,
      "s": 3,
      "p": 100
     }
@@ -328,7 +351,7 @@
      }
     ],
     "def": {
-     "n": 2,
+     "n": 3,
      "s": 3,
      "p": 100
     }
@@ -340,7 +363,7 @@
     "pos": 14,
     "attacks": [],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 3,
      "p": 100
     }
@@ -533,7 +556,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T07:57:08Z"
+  "snap": "2026-12-29T10:51:11Z"
  },
  {
   "id": "war_20261225T202027Z_29QV2JYCL",

@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 21,
-   "pct": 25.27,
-   "attacks": 8
+   "stars": 41,
+   "pct": 48.37,
+   "attacks": 18
   },
   "them": {
    "tag": "#YGURGL90",
    "name": "I Hawks",
    "badge": "https://api-assets.clashofclans.com/badges/200/6LHqrnTrkURO8mX_mctEkpTRR7Acwm7NBchjCWpX36g.png",
    "level": 35,
-   "stars": 16,
-   "pct": 19.23,
-   "attacks": 6
+   "stars": 25,
+   "pct": 29.5,
+   "attacks": 10
   },
   "members": [
    {
@@ -140,9 +140,9 @@
      }
     ],
     "def": {
-     "n": 1,
-     "s": 1,
-     "p": 77
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -164,9 +164,9 @@
     "pos": 8,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -186,7 +186,30 @@
     "name": "Bigmac's sohn",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GCCC2U29",
+      "dn": "Onkyoto",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 19,
+      "n": 1,
+      "dur": 156
+     },
+     {
+      "d": "#GJ09229GQ",
+      "dn": "Tommy 3.0",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 20,
+      "n": 1,
+      "dur": 151
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -269,7 +292,30 @@
     "name": "Louis™️187",
     "th": 19,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#Y8GR29G2",
+      "dn": "Seth",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 21,
+      "n": 3,
+      "dur": 143
+     },
+     {
+      "d": "#2VY0VR2GU",
+      "dn": "MinecraftPBS11",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 22,
+      "n": 1,
+      "dur": 159
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -328,7 +374,30 @@
     "name": "Hattrickser",
     "th": 19,
     "pos": 18,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#989VLYRL9",
+      "dn": "UtsHo",
+      "dpos": 18,
+      "dth": 19,
+      "s": 2,
+      "p": 82,
+      "o": 15,
+      "n": 2,
+      "dur": 132
+     },
+     {
+      "d": "#2VY0VR2GU",
+      "dn": "MinecraftPBS11",
+      "dpos": 7,
+      "dth": 19,
+      "s": 2,
+      "p": 79,
+      "o": 16,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -354,9 +423,9 @@
     "pos": 20,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 89
     }
    },
    {
@@ -366,9 +435,9 @@
     "pos": 21,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 96
     }
    },
    {
@@ -388,7 +457,30 @@
     "name": "stinker",
     "th": 19,
     "pos": 23,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#YJCULRJL8",
+      "dn": "lil stud",
+      "dpos": 22,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 27,
+      "n": 3,
+      "dur": 116
+     },
+     {
+      "d": "#LGU90RYLR",
+      "dn": "alex",
+      "dpos": 16,
+      "dth": 19,
+      "s": 2,
+      "p": 92,
+      "o": 28,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -424,7 +516,30 @@
     "name": "受理freestyle",
     "th": 19,
     "pos": 26,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9RYU2LGJ0",
+      "dn": "尺工匚卂尺刀口",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 24,
+      "n": 3,
+      "dur": 145
+     },
+     {
+      "d": "#LJ2UQR988",
+      "dn": "al3x",
+      "dpos": 11,
+      "dth": 19,
+      "s": 2,
+      "p": 97,
+      "o": 26,
+      "n": 2,
+      "dur": 180
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -480,7 +595,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T07:57:08Z"
+  "snap": "2026-12-29T10:51:11Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
