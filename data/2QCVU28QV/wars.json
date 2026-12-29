@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 77,
-   "pct": 88.77,
-   "attacks": 32
+   "stars": 83,
+   "pct": 95.43,
+   "attacks": 35
   },
   "them": {
    "tag": "#YGURGL90",
@@ -536,6 +536,17 @@
       "o": 35,
       "n": 2,
       "dur": 180
+     },
+     {
+      "d": "#LGU90RYLR",
+      "dn": "alex",
+      "dpos": 16,
+      "dth": 19,
+      "s": 1,
+      "p": 89,
+      "o": 67,
+      "n": 0,
+      "dur": 145
      }
     ],
     "def": {
@@ -678,7 +689,30 @@
     "name": "Leon",
     "th": 19,
     "pos": 27,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GR2299YQ0",
+      "dn": "Smoovie2",
+      "dpos": 28,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 65,
+      "n": 3,
+      "dur": 128
+     },
+     {
+      "d": "#8RUJQL28",
+      "dn": "gwar",
+      "dpos": 27,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 66,
+      "n": 3,
+      "dur": 124
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -757,7 +791,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T20:37:07Z"
+  "snap": "2026-12-29T20:42:07Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
