@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 5,
-   "pct": 6.3,
-   "attacks": 2
+   "stars": 11,
+   "pct": 12.97,
+   "attacks": 4
   },
   "them": {
    "tag": "#YGURGL90",
@@ -247,7 +247,30 @@
     "name": "Bassko",
     "th": 19,
     "pos": 17,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GQPUQY2GP",
+      "dn": "Tommy 2.0",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 7,
+      "n": 3,
+      "dur": 145
+     },
+     {
+      "d": "#RUP2PG98",
+      "dn": "krayze",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 8,
+      "n": 3,
+      "dur": 135
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -411,7 +434,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T06:52:08Z"
+  "snap": "2026-12-29T06:57:08Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
