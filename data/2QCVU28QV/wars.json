@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 85,
-   "pct": 98.47,
-   "attacks": 36
+   "stars": 86,
+   "pct": 98.77,
+   "attacks": 37
   },
   "them": {
    "tag": "#YGURGL90",
@@ -794,6 +794,17 @@
       "o": 43,
       "n": 3,
       "dur": 101
+     },
+     {
+      "d": "#J998LG2L",
+      "dn": "CooperChayne",
+      "dpos": 25,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 71,
+      "n": 1,
+      "dur": 167
      }
     ],
     "def": {
@@ -803,7 +814,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T21:07:07Z"
+  "snap": "2026-12-29T21:17:07Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
