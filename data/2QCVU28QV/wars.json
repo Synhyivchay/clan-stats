@@ -22,9 +22,9 @@
    "name": "I Hawks",
    "badge": "https://api-assets.clashofclans.com/badges/200/6LHqrnTrkURO8mX_mctEkpTRR7Acwm7NBchjCWpX36g.png",
    "level": 35,
-   "stars": 80,
-   "pct": 94.43,
-   "attacks": 31
+   "stars": 82,
+   "pct": 94.63,
+   "attacks": 32
   },
   "members": [
    {
@@ -468,9 +468,9 @@
      }
     ],
     "def": {
-     "n": 1,
-     "s": 1,
-     "p": 94
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -757,7 +757,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T20:17:07Z"
+  "snap": "2026-12-29T20:27:07Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
