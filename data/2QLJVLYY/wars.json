@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 43,
-   "pct": 76.05,
-   "attacks": 22
+   "stars": 45,
+   "pct": 78.85,
+   "attacks": 23
   },
   "them": {
    "tag": "#YCJJUCL0",
@@ -443,6 +443,17 @@
       "o": 45,
       "n": 2,
       "dur": 120
+     },
+     {
+      "d": "#LPPRGJQ8Q",
+      "dn": "Devil King",
+      "dpos": 19,
+      "dth": 14,
+      "s": 3,
+      "p": 100,
+      "o": 50,
+      "n": 2,
+      "dur": 138
      }
     ],
     "def": {
@@ -522,7 +533,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T07:22:08Z"
+  "snap": "2026-12-29T07:27:08Z"
  },
  {
   "id": "war_20261225T202027Z_29QV2JYCL",
