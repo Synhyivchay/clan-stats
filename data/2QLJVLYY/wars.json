@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 35,
-   "pct": 63.9,
-   "attacks": 18
+   "stars": 39,
+   "pct": 69.25,
+   "attacks": 20
   },
   "them": {
    "tag": "#YCJJUCL0",
@@ -79,7 +79,19 @@
     "name": "naik",
     "th": 19,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8RQ8GUP2R",
+      "dn": "Seko Dayı",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 47,
+      "n": 1,
+      "dur": 129
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -362,7 +374,19 @@
     "name": "MR.KING",
     "th": 18,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#L8YC8GC0V",
+      "dn": "##Aragorn##",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 46,
+      "n": 3,
+      "dur": 161
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -476,7 +500,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T05:42:08Z"
+  "snap": "2026-12-29T05:52:08Z"
  },
  {
   "id": "war_20261225T202027Z_29QV2JYCL",
