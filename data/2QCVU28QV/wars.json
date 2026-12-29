@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 71,
-   "pct": 82.1,
-   "attacks": 30
+   "stars": 74,
+   "pct": 85.43,
+   "attacks": 31
   },
   "them": {
    "tag": "#YGURGL90",
@@ -478,7 +478,19 @@
     "name": "lenny",
     "th": 19,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LGGR0QCVJ",
+      "dn": "Mikey",
+      "dpos": 29,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 62,
+      "n": 3,
+      "dur": 91
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -734,7 +746,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T19:37:07Z"
+  "snap": "2026-12-29T19:42:07Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
