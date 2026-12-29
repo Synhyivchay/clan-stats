@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 87,
-   "pct": 98.97,
-   "attacks": 40
+   "stars": 88,
+   "pct": 99.57,
+   "attacks": 41
   },
   "them": {
    "tag": "#YGURGL90",
@@ -653,7 +653,19 @@
     "name": "AnoNymous",
     "th": 19,
     "pos": 24,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#989VLYRL9",
+      "dn": "UtsHo",
+      "dpos": 18,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 75,
+      "n": 1,
+      "dur": 139
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -848,7 +860,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T22:07:07Z"
+  "snap": "2026-12-29T22:17:07Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
