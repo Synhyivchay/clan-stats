@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 52,
-   "pct": 89.2,
-   "attacks": 26
+   "stars": 53,
+   "pct": 89.55,
+   "attacks": 27
   },
   "them": {
    "tag": "#YCJJUCL0",
@@ -137,7 +137,19 @@
     "name": "Pudge",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PPVPCGLRV",
+      "dn": "Zeki",
+      "dpos": 13,
+      "dth": 18,
+      "s": 2,
+      "p": 91,
+      "o": 61,
+      "n": 1,
+      "dur": 125
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -567,7 +579,7 @@
     }
    }
   ],
-  "snap": "2026-12-29T15:16:11Z"
+  "snap": "2026-12-29T15:21:11Z"
  },
  {
   "id": "war_20261225T202027Z_29QV2JYCL",
