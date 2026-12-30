@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 50
+   "attacks": 53
   },
   "them": {
    "tag": "#YGURGL90",
@@ -243,7 +243,30 @@
     "name": "Killer 2000",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GRQ0C0VYG",
+      "dn": "Timmy 2.0",
+      "dpos": 6,
+      "dth": 19,
+      "s": 1,
+      "p": 2,
+      "o": 91,
+      "n": 0,
+      "dur": 8
+     },
+     {
+      "d": "#8PQCJY82V",
+      "dn": "Timbae",
+      "dpos": 13,
+      "dth": 19,
+      "s": 1,
+      "p": 6,
+      "o": 92,
+      "n": 0,
+      "dur": 14
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -885,7 +908,19 @@
     "name": "؞۩׀ＰＲ０Ｔ０ＴＹＰＥ׀۩؞",
     "th": 19,
     "pos": 28,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LGU2P98YR",
+      "dn": "SwiftyMini",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 81,
+      "o": 93,
+      "n": 0,
+      "dur": 144
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -963,7 +998,7 @@
     }
    }
   ],
-  "snap": "2026-12-30T00:22:07Z"
+  "snap": "2026-12-30T00:33:34Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
