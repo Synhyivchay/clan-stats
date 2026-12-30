@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 90,
    "pct": 100.0,
-   "attacks": 56
+   "attacks": 57
   },
   "them": {
    "tag": "#YGURGL90",
@@ -254,7 +254,19 @@
     "name": "Kingdingeling",
     "th": 19,
     "pos": 8,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#LGU2P98YR",
+      "dn": "SwiftyMini",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 106,
+      "n": 0,
+      "dur": 157
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -1032,7 +1044,7 @@
     }
    }
   ],
-  "snap": "2026-12-30T03:58:34Z"
+  "snap": "2026-12-30T04:03:34Z"
  },
  {
   "id": "war_20261226T064256Z_2YC08VRRP",
