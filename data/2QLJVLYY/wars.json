@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 3,
-   "pct": 5.0,
-   "attacks": 1
+   "stars": 10,
+   "pct": 19.75,
+   "attacks": 4
   },
   "them": {
    "tag": "#209RJYLG",
@@ -164,7 +164,30 @@
     "name": "Super Men",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#829RUUVC",
+      "dn": "leodelan",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 2,
+      "n": 3,
+      "dur": 89
+     },
+     {
+      "d": "#RLUYC90Q",
+      "dn": "⚡⚡⚡BRYCE⚡⚡⚡",
+      "dpos": 4,
+      "dth": 19,
+      "s": 1,
+      "p": 95,
+      "o": 4,
+      "n": 1,
+      "dur": 121
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -188,7 +211,19 @@
     "name": "Разрушитель",
     "th": 18,
     "pos": 13,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8LJJP0RY",
+      "dn": "Cedrac",
+      "dpos": 13,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 3,
+      "n": 3,
+      "dur": 173
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -280,7 +315,7 @@
     }
    }
   ],
-  "snap": "2026-12-30T20:36:34Z"
+  "snap": "2026-12-30T20:41:34Z"
  },
  {
   "id": "war_20261227T202215Z_YCJJUCL0",
