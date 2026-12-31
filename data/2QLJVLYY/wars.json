@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 34,
-   "pct": 59.6,
-   "attacks": 14
+   "stars": 35,
+   "pct": 59.95,
+   "attacks": 15
   },
   "them": {
    "tag": "#209RJYLG",
@@ -90,6 +90,17 @@
       "o": 19,
       "n": 2,
       "dur": 94
+     },
+     {
+      "d": "#R08CCLV8",
+      "dn": "TotaleDefonse",
+      "dpos": 7,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 20,
+      "n": 1,
+      "dur": 149
      }
     ],
     "def": {
@@ -430,7 +441,7 @@
     }
    }
   ],
-  "snap": "2026-12-31T07:03:01Z"
+  "snap": "2026-12-31T07:13:01Z"
  },
  {
   "id": "war_20261227T202215Z_YCJJUCL0",
