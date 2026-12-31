@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 54,
-   "pct": 92.2,
-   "attacks": 26
+   "stars": 57,
+   "pct": 95.6,
+   "attacks": 28
   },
   "them": {
    "tag": "#209RJYLG",
@@ -149,7 +149,30 @@
     "name": "000Sergey000",
     "th": 19,
     "pos": 5,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9RRQRV0G8",
+      "dn": "⭐CORDON BLEU ⭐",
+      "dpos": 14,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 45,
+      "n": 1,
+      "dur": 132
+     },
+     {
+      "d": "#QP0PYPVG",
+      "dn": "☠️rammstein☠️",
+      "dpos": 12,
+      "dth": 19,
+      "s": 2,
+      "p": 67,
+      "o": 46,
+      "n": 2,
+      "dur": 131
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -568,7 +591,7 @@
     }
    }
   ],
-  "snap": "2026-12-31T13:43:48Z"
+  "snap": "2026-12-31T13:48:48Z"
  },
  {
   "id": "war_20261227T202215Z_YCJJUCL0",
