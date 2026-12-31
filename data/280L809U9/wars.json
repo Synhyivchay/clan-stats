@@ -22,9 +22,9 @@
    "name": "Walberhood 53",
    "badge": "https://api-assets.clashofclans.com/badges/200/B9UlTXnQ-p8bo_0gOP-5ULc0-OnilVJIV0qGEI4EY2s.png",
    "level": 15,
-   "stars": 16,
-   "pct": 44.0,
-   "attacks": 7
+   "stars": 19,
+   "pct": 50.67,
+   "attacks": 8
   },
   "members": [
    {
@@ -294,9 +294,9 @@
     "pos": 14,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -312,7 +312,7 @@
     }
    }
   ],
-  "snap": "2026-12-31T06:23:01Z"
+  "snap": "2026-12-31T06:28:01Z"
  },
  {
   "id": "war_20261227T202955Z_2G9L0UQC",
