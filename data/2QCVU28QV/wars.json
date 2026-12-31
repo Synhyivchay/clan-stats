@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 6,
-   "pct": 10.0,
-   "attacks": 2
+   "stars": 9,
+   "pct": 15.0,
+   "attacks": 3
   },
   "them": {
    "tag": "#CY8V9LG",
@@ -67,6 +67,17 @@
       "o": 6,
       "n": 3,
       "dur": 151
+     },
+     {
+      "d": "#9Q08CGULY",
+      "dn": "CESAR11",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 7,
+      "n": 3,
+      "dur": 153
      }
     ],
     "def": {
@@ -292,7 +303,7 @@
     }
    }
   ],
-  "snap": "2026-12-31T21:00:15Z"
+  "snap": "2026-12-31T21:05:15Z"
  },
  {
   "id": "war_20261228T060123Z_YGURGL90",
