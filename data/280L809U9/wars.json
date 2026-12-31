@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 10,
-   "pct": 26.2,
-   "attacks": 4
+   "stars": 16,
+   "pct": 39.53,
+   "attacks": 6
   },
   "them": {
    "tag": "#2J90R99QC",
@@ -210,7 +210,30 @@
     "name": "prime",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#28YRJG0RV",
+      "dn": "MeisterKaio",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 12,
+      "n": 3,
+      "dur": 100
+     },
+     {
+      "d": "#GJCJYYL2V",
+      "dn": "Dirk tree",
+      "dpos": 3,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 13,
+      "n": 3,
+      "dur": 109
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -254,7 +277,7 @@
     }
    }
   ],
-  "snap": "2026-12-31T03:48:01Z"
+  "snap": "2026-12-31T03:53:01Z"
  },
  {
   "id": "war_20261227T202955Z_2G9L0UQC",
