@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 19,
-   "pct": 48.67,
-   "attacks": 9
+   "stars": 22,
+   "pct": 55.33,
+   "attacks": 10
   },
   "them": {
    "tag": "#2J90R99QC",
@@ -43,6 +43,17 @@
       "o": 14,
       "n": 1,
       "dur": 171
+     },
+     {
+      "d": "#9RRCRGVUL",
+      "dn": "HauntedEntity",
+      "dpos": 4,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 18,
+      "n": 3,
+      "dur": 158
      }
     ],
     "def": {
@@ -312,7 +323,7 @@
     }
    }
   ],
-  "snap": "2026-12-31T06:58:01Z"
+  "snap": "2026-12-31T07:03:01Z"
  },
  {
   "id": "war_20261227T202955Z_2G9L0UQC",
