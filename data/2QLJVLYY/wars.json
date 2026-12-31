@@ -15,7 +15,7 @@
    "level": 34,
    "stars": 60,
    "pct": 100.0,
-   "attacks": 34
+   "attacks": 35
   },
   "them": {
    "tag": "#209RJYLG",
@@ -336,7 +336,19 @@
     "name": "Mi4man",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#20G9VRU0Y",
+      "dn": "Fred",
+      "dpos": 1,
+      "dth": 19,
+      "s": 2,
+      "p": 96,
+      "o": 64,
+      "n": 0,
+      "dur": 140
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -660,9 +672,8 @@
     }
    }
   ],
-  "snap": "2026-12-31T20:30:15Z",
-  "partial": true,
-  "result": "tie"
+  "result": "tie",
+  "snap": "2026-12-31T20:30:15Z"
  },
  {
   "id": "war_20261227T202215Z_YCJJUCL0",
