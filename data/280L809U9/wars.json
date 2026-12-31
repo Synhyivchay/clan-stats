@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 29,
-   "pct": 71.53,
-   "attacks": 13
+   "stars": 36,
+   "pct": 84.53,
+   "attacks": 16
   },
   "them": {
    "tag": "#2J90R99QC",
@@ -67,7 +67,19 @@
     "name": "SanixX",
     "th": 18,
     "pos": 2,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8CRU9GLYG",
+      "dn": "Niclas",
+      "dpos": 2,
+      "dth": 19,
+      "s": 2,
+      "p": 75,
+      "o": 23,
+      "n": 1,
+      "dur": 164
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -79,7 +91,30 @@
     "name": "GURU RANDHAWA",
     "th": 18,
     "pos": 3,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#PR2CG8LL2",
+      "dn": "Äch",
+      "dpos": 6,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 24,
+      "n": 3,
+      "dur": 142
+     },
+     {
+      "d": "#8R0CQCC9",
+      "dn": "Tischdecker31",
+      "dpos": 5,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 25,
+      "n": 3,
+      "dur": 117
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -358,7 +393,7 @@
     }
    }
   ],
-  "snap": "2026-12-31T09:13:01Z"
+  "snap": "2026-12-31T10:43:48Z"
  },
  {
   "id": "war_20261227T202955Z_2G9L0UQC",

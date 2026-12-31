@@ -13,18 +13,18 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 47,
-   "pct": 81.55,
-   "attacks": 22
+   "stars": 48,
+   "pct": 82.2,
+   "attacks": 23
   },
   "them": {
    "tag": "#209RJYLG",
    "name": "alsace",
    "badge": "https://api-assets.clashofclans.com/badges/200/fFjFwCQ0ghmHD0800Pzuh2GPdzSF4PAFlYG3U-3H67k.png",
    "level": 33,
-   "stars": 15,
-   "pct": 24.9,
-   "attacks": 6
+   "stars": 25,
+   "pct": 44.4,
+   "attacks": 11
   },
   "members": [
    {
@@ -57,9 +57,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 91
     }
    },
    {
@@ -92,9 +92,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -127,9 +127,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -186,9 +186,9 @@
      }
     ],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 2,
+     "p": 99
     }
    },
    {
@@ -302,7 +302,19 @@
     "name": "sleace",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#UV2Q89UU",
+      "dn": "Antonin",
+      "dpos": 8,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 31,
+      "n": 1,
+      "dur": 122
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -522,7 +534,7 @@
     }
    }
   ],
-  "snap": "2026-12-31T09:13:01Z"
+  "snap": "2026-12-31T10:43:48Z"
  },
  {
   "id": "war_20261227T202215Z_YCJJUCL0",
