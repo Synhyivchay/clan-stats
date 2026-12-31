@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 28,
-   "pct": 68.67,
-   "attacks": 12
+   "stars": 29,
+   "pct": 71.53,
+   "attacks": 13
   },
   "them": {
    "tag": "#2J90R99QC",
@@ -244,6 +244,17 @@
       "o": 20,
       "n": 3,
       "dur": 176
+     },
+     {
+      "d": "#QVJVP09L2",
+      "dn": "MiniKing",
+      "dpos": 12,
+      "dth": 16,
+      "s": 3,
+      "p": 100,
+      "o": 22,
+      "n": 1,
+      "dur": 117
      }
     ],
     "def": {
@@ -347,7 +358,7 @@
     }
    }
   ],
-  "snap": "2026-12-31T08:48:01Z"
+  "snap": "2026-12-31T08:58:01Z"
  },
  {
   "id": "war_20261227T202955Z_2G9L0UQC",
