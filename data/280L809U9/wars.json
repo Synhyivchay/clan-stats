@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 22,
-   "pct": 55.33,
-   "attacks": 10
+   "stars": 25,
+   "pct": 62.0,
+   "attacks": 11
   },
   "them": {
    "tag": "#2J90R99QC",
@@ -127,7 +127,19 @@
     "name": "DimagFM",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GGCQ0U8YY",
+      "dn": "Hövelinho",
+      "dpos": 7,
+      "dth": 18,
+      "s": 3,
+      "p": 100,
+      "o": 19,
+      "n": 3,
+      "dur": 110
+     }
+    ],
     "def": {
      "n": 1,
      "s": 1,
@@ -323,7 +335,7 @@
     }
    }
   ],
-  "snap": "2026-12-31T07:33:01Z"
+  "snap": "2026-12-31T07:43:01Z"
  },
  {
   "id": "war_20261227T202955Z_2G9L0UQC",
