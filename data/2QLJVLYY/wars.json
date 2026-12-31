@@ -22,9 +22,9 @@
    "name": "alsace",
    "badge": "https://api-assets.clashofclans.com/badges/200/fFjFwCQ0ghmHD0800Pzuh2GPdzSF4PAFlYG3U-3H67k.png",
    "level": 33,
-   "stars": 45,
-   "pct": 76.85,
-   "attacks": 19
+   "stars": 48,
+   "pct": 81.85,
+   "attacks": 20
   },
   "members": [
    {
@@ -315,9 +315,9 @@
     "pos": 10,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -626,7 +626,7 @@
     }
    }
   ],
-  "snap": "2026-12-31T16:03:48Z"
+  "snap": "2026-12-31T16:08:48Z"
  },
  {
   "id": "war_20261227T202215Z_YCJJUCL0",
