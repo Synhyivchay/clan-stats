@@ -13,9 +13,9 @@
    "name": "slivki sow",
    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
    "level": 34,
-   "stars": 58,
-   "pct": 97.4,
-   "attacks": 32
+   "stars": 59,
+   "pct": 99.05,
+   "attacks": 33
   },
   "them": {
    "tag": "#209RJYLG",
@@ -137,7 +137,19 @@
     "name": "Pudge",
     "th": 19,
     "pos": 4,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QP0PYPVG",
+      "dn": "☠️rammstein☠️",
+      "dpos": 12,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 62,
+      "n": 1,
+      "dur": 164
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -637,7 +649,7 @@
     }
    }
   ],
-  "snap": "2026-12-31T20:05:15Z"
+  "snap": "2026-12-31T20:10:15Z"
  },
  {
   "id": "war_20261227T202215Z_YCJJUCL0",
