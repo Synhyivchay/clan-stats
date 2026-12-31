@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 36,
-   "pct": 84.53,
-   "attacks": 16
+   "stars": 37,
+   "pct": 88.8,
+   "attacks": 17
   },
   "them": {
    "tag": "#2J90R99QC",
@@ -385,7 +385,19 @@
     "name": "Champ",
     "th": 13,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QCCJ8RQL2",
+      "dn": "Frank Rosin",
+      "dpos": 15,
+      "dth": 14,
+      "s": 1,
+      "p": 64,
+      "o": 35,
+      "n": 1,
+      "dur": 98
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -393,7 +405,7 @@
     }
    }
   ],
-  "snap": "2026-12-31T13:48:48Z"
+  "snap": "2026-12-31T13:53:48Z"
  },
  {
   "id": "war_20261227T202955Z_2G9L0UQC",
