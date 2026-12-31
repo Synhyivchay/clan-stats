@@ -13,9 +13,9 @@
    "name": "Badboys",
    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
    "level": 25,
-   "stars": 5,
-   "pct": 13.27,
-   "attacks": 2
+   "stars": 10,
+   "pct": 26.2,
+   "attacks": 4
   },
   "them": {
    "tag": "#2J90R99QC",
@@ -163,7 +163,30 @@
     "name": "grootich",
     "th": 16,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8RGQCGG9",
+      "dn": "Dogan",
+      "dpos": 13,
+      "dth": 16,
+      "s": 2,
+      "p": 94,
+      "o": 10,
+      "n": 2,
+      "dur": 180
+     },
+     {
+      "d": "#QCYU9G2QQ",
+      "dn": "Monsanto",
+      "dpos": 14,
+      "dth": 15,
+      "s": 3,
+      "p": 100,
+      "o": 11,
+      "n": 3,
+      "dur": 84
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -231,7 +254,7 @@
     }
    }
   ],
-  "snap": "2026-12-31T03:12:47Z"
+  "snap": "2026-12-31T03:17:47Z"
  },
  {
   "id": "war_20261227T202955Z_2G9L0UQC",
