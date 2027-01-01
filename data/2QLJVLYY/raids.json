@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 58078,
+  "loot": 69702,
   "raids": 0,
-  "attacks": 15,
-  "districts": 5,
+  "attacks": 18,
+  "districts": 6,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#LQGGPPC92",
+    "name": "~LuciFer~",
+    "a": 6,
+    "lim": 6,
+    "loot": 23387
+   },
    {
     "tag": "#YRQQ80QQ",
     "name": "nurik",
@@ -24,13 +31,6 @@
     "a": 6,
     "lim": 6,
     "loot": 23060
-   },
-   {
-    "tag": "#LQGGPPC92",
-    "name": "~LuciFer~",
-    "a": 3,
-    "lim": 6,
-    "loot": 11763
    }
   ]
  },
