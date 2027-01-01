@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 25,
-   "pct": 43.75,
-   "attacks": 9
+   "stars": 31,
+   "pct": 53.75,
+   "attacks": 11
   },
   "them": {
    "tag": "#CY8V9LG",
@@ -139,7 +139,30 @@
     "name": "Kingdingeling",
     "th": 19,
     "pos": 7,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#U0UUCCCP",
+      "dn": "piter",
+      "dpos": 9,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 34,
+      "n": 3,
+      "dur": 152
+     },
+     {
+      "d": "#8RY92P29C",
+      "dn": "EL HISPANO",
+      "dpos": 11,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 35,
+      "n": 3,
+      "dur": 136
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -372,7 +395,7 @@
     }
    }
   ],
-  "snap": "2027-01-01T10:20:48Z"
+  "snap": "2027-01-01T10:25:48Z"
  },
  {
   "id": "war_20261228T060123Z_YGURGL90",
