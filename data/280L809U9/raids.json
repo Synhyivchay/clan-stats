@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 170844,
+  "loot": 182699,
   "raids": 1,
-  "attacks": 44,
-  "districts": 13,
+  "attacks": 47,
+  "districts": 14,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -61,18 +61,18 @@
     "loot": 13568
    },
    {
+    "tag": "#LQUJ90PRU",
+    "name": "Champ",
+    "a": 3,
+    "lim": 6,
+    "loot": 11855
+   },
+   {
     "tag": "#G298UUQQL",
     "name": "Қыран) •_•",
     "a": 2,
     "lim": 5,
     "loot": 9095
-   },
-   {
-    "tag": "#LQUJ90PRU",
-    "name": "Champ",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
