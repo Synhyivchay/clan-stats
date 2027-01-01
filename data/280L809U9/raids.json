@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 297332,
+  "loot": 300362,
   "raids": 2,
-  "attacks": 74,
+  "attacks": 75,
   "districts": 26,
   "offReward": 0,
   "defReward": 0,
@@ -101,6 +101,13 @@
     "a": 2,
     "lim": 5,
     "loot": 9095
+   },
+   {
+    "tag": "#2GCLCCURQ",
+    "name": "⚡OSIRIS⚡",
+    "a": 1,
+    "lim": 5,
+    "loot": 3030
    }
   ]
  },
