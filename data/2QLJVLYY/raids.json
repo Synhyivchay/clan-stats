@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 71467,
+  "loot": 76367,
   "raids": 0,
-  "attacks": 19,
+  "attacks": 21,
   "districts": 6,
   "offReward": 0,
   "defReward": 0,
@@ -35,9 +35,9 @@
    {
     "tag": "#GLG2P8PGQ",
     "name": "kirilllretay999",
-    "a": 1,
+    "a": 3,
     "lim": 5,
-    "loot": 1765
+    "loot": 6665
    }
   ]
  },
