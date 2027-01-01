@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 9,
-   "pct": 15.0,
-   "attacks": 3
+   "stars": 15,
+   "pct": 25.0,
+   "attacks": 5
   },
   "them": {
    "tag": "#CY8V9LG",
@@ -247,7 +247,30 @@
     "name": "EZ⚡Mr Tanic²™⚡",
     "th": 19,
     "pos": 16,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#GYRCJ9VU",
+      "dn": "Menchen",
+      "dpos": 4,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 12,
+      "n": 3,
+      "dur": 107
+     },
+     {
+      "d": "#2Y2JQU0RR",
+      "dn": "⚒HAMMER⚒",
+      "dpos": 5,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 13,
+      "n": 3,
+      "dur": 151
+     }
+    ],
     "def": {
      "n": 0,
      "s": null,
@@ -303,7 +326,7 @@
     }
    }
   ],
-  "snap": "2027-01-01T00:47:15Z"
+  "snap": "2027-01-01T00:52:15Z"
  },
  {
   "id": "war_20261228T060123Z_YGURGL90",
