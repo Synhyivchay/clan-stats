@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 34,
-   "pct": 58.75,
-   "attacks": 12
+   "stars": 38,
+   "pct": 64.95,
+   "attacks": 14
   },
   "them": {
    "tag": "#CY8V9LG",
    "name": "LoL RIOJA",
    "badge": "https://api-assets.clashofclans.com/badges/200/aN9JDeDFqtK_y3OxHx97Q4ZDPCE-lUSh_rruG10mxdI.png",
    "level": 36,
-   "stars": 50,
-   "pct": 92.25,
-   "attacks": 24
+   "stars": 52,
+   "pct": 93.3,
+   "attacks": 25
   },
   "members": [
    {
@@ -126,6 +126,17 @@
       "o": 36,
       "n": 3,
       "dur": 128
+     },
+     {
+      "d": "#8GLPYCGU",
+      "dn": "vegas",
+      "dpos": 14,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 37,
+      "n": 3,
+      "dur": 130
      }
     ],
     "def": {
@@ -198,11 +209,23 @@
     "name": "Bigmac's sohn",
     "th": 19,
     "pos": 9,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8RL80CPQ2",
+      "dn": "Yadir 36()",
+      "dpos": 6,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 38,
+      "n": 1,
+      "dur": 114
+     }
+    ],
     "def": {
-     "n": 2,
-     "s": 1,
-     "p": 79
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -407,7 +430,7 @@
     }
    }
   ],
-  "snap": "2027-01-01T10:30:48Z"
+  "snap": "2027-01-01T10:35:48Z"
  },
  {
   "id": "war_20261228T060123Z_YGURGL90",
