@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 39,
-   "pct": 65.0,
-   "attacks": 15
+   "stars": 42,
+   "pct": 70.0,
+   "attacks": 16
   },
   "them": {
    "tag": "#CY8V9LG",
@@ -433,7 +433,19 @@
     "name": "Monkey D. Lorik",
     "th": 19,
     "pos": 20,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#R2QU9YG9",
+      "dn": "HEREDIA",
+      "dpos": 20,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 45,
+      "n": 3,
+      "dur": 114
+     }
+    ],
     "def": {
      "n": 1,
      "s": 2,
@@ -441,7 +453,7 @@
     }
    }
   ],
-  "snap": "2027-01-01T11:30:48Z"
+  "snap": "2027-01-01T11:35:48Z"
  },
  {
   "id": "war_20261228T060123Z_YGURGL90",
