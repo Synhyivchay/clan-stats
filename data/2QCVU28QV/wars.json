@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 17,
-   "pct": 28.8,
-   "attacks": 6
+   "stars": 19,
+   "pct": 33.75,
+   "attacks": 7
   },
   "them": {
    "tag": "#CY8V9LG",
@@ -186,6 +186,17 @@
       "o": 17,
       "n": 2,
       "dur": 82
+     },
+     {
+      "d": "#98VRUYQL0",
+      "dn": "yadir_jose",
+      "dpos": 7,
+      "dth": 19,
+      "s": 2,
+      "p": 99,
+      "o": 18,
+      "n": 2,
+      "dur": 124
      }
     ],
     "def": {
@@ -338,7 +349,7 @@
     }
    }
   ],
-  "snap": "2027-01-01T02:17:15Z"
+  "snap": "2027-01-01T02:22:15Z"
  },
  {
   "id": "war_20261228T060123Z_YGURGL90",
