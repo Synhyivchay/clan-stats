@@ -1185,5 +1185,358 @@
     "th": 18
    }
   ]
+ },
+ "2027-01-01": {
+  "season": "2027-01-01",
+  "wars": {
+   "#8JQC0LQY8": "cwl_20270101T204715Z_J2L9LJU"
+  },
+  "others": {
+   "#8JQC0LL0U": {
+    "round": 1,
+    "state": "preparation",
+    "a": {
+     "tag": "#UJCV2JG",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#2JJVRV8U",
+     "stars": 0,
+     "pct": 0.0
+    }
+   },
+   "#8JQC0L9LP": {
+    "round": 1,
+    "state": "preparation",
+    "a": {
+     "tag": "#9PQUUJLL",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#290JUPPLU",
+     "stars": 0,
+     "pct": 0.0
+    }
+   },
+   "#8JQC0LPJG": {
+    "round": 1,
+    "state": "preparation",
+    "a": {
+     "tag": "#8L8QLUV",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#LLJ0QLG9",
+     "stars": 0,
+     "pct": 0.0
+    }
+   }
+  },
+  "state": "preparation",
+  "clans": [
+   {
+    "tag": "#9PQUUJLL",
+    "name": "takamataké",
+    "badge": "https://api-assets.clashofclans.com/badges/200/dkVSMg8m9hgPQPBDjg8maSyeAfb2-E1FMPC6JASKuds.png",
+    "level": 28
+   },
+   {
+    "tag": "#J2L9LJU",
+    "name": "above&beyond",
+    "badge": "https://api-assets.clashofclans.com/badges/200/cWa1xQByaelSm5nq_gy4szgQlxXr-QzH9TORHuH_HDw.png",
+    "level": 36
+   },
+   {
+    "tag": "#UJCV2JG",
+    "name": "Mabi",
+    "badge": "https://api-assets.clashofclans.com/badges/200/h_9cWt8B11TwWDW55-9dPFX3knMRjBzcuwUrrWXu8Ck.png",
+    "level": 31
+   },
+   {
+    "tag": "#2JJVRV8U",
+    "name": "two pieces",
+    "badge": "https://api-assets.clashofclans.com/badges/200/VQQI0kCGHErjQycWkDe9vayjFK-UjjqhmJ-jznvJWSY.png",
+    "level": 35
+   },
+   {
+    "tag": "#8L8QLUV",
+    "name": "GRANDETURI€UM",
+    "badge": "https://api-assets.clashofclans.com/badges/200/4I3hHCdm6dKjC28IWMtyaLYfy9q33oLGOOhY8ieLRMY.png",
+    "level": 36
+   },
+   {
+    "tag": "#290JUPPLU",
+    "name": "Ikaw at ako",
+    "badge": "https://api-assets.clashofclans.com/badges/200/wgxe9IhWrp7D81vIMOnMDbKd9DihgTsq2uqzmpusn4U.png",
+    "level": 21
+   },
+   {
+    "tag": "#LLJ0QLG9",
+    "name": "TITAN",
+    "badge": "https://api-assets.clashofclans.com/badges/200/tW6a94RFLQE0mnM0Q_lZ36UMbeOmZV7yQEhHql8QOrs.png",
+    "level": 24
+   },
+   {
+    "tag": "#280L809U9",
+    "name": "Badboys",
+    "badge": "https://api-assets.clashofclans.com/badges/200/Cyh5YIZhc-KbrC9TcW7kkawp_4NbLSE8kjhmCoigDEA.png",
+    "level": 25
+   }
+  ],
+  "roster": [
+   {
+    "tag": "#QG29GRYJR",
+    "name": "JEKA",
+    "th": 16
+   },
+   {
+    "tag": "#P0GUJ290P",
+    "name": "алексей3",
+    "th": 17
+   },
+   {
+    "tag": "#G9PUG2CG2",
+    "name": "sanek",
+    "th": 15
+   },
+   {
+    "tag": "#GUPY0JL0C",
+    "name": "салфетка",
+    "th": 17
+   },
+   {
+    "tag": "#GRGRRJLR9",
+    "name": "prime",
+    "th": 19
+   },
+   {
+    "tag": "#GVYYYUG29",
+    "name": "kin",
+    "th": 17
+   },
+   {
+    "tag": "#QQ90VV9L2",
+    "name": "Aviasales",
+    "th": 18
+   },
+   {
+    "tag": "#GC0V2V2Y0",
+    "name": "sgrassi",
+    "th": 16
+   },
+   {
+    "tag": "#GLL20U2Q9",
+    "name": "ㅤㅤㅤㅤ",
+    "th": 18
+   },
+   {
+    "tag": "#LCRQ8QCC0",
+    "name": "Mr Bubblu",
+    "th": 14
+   },
+   {
+    "tag": "#8Q9YGCJYC",
+    "name": "Артур",
+    "th": 13
+   },
+   {
+    "tag": "#LCRPUCU2V",
+    "name": "Хранитель",
+    "th": 19
+   },
+   {
+    "tag": "#GRQC2829L",
+    "name": "ed_sans_123",
+    "th": 17
+   },
+   {
+    "tag": "#G298UUQQL",
+    "name": "Қыран) •_•",
+    "th": 19
+   },
+   {
+    "tag": "#GJ8R8L2C8",
+    "name": "Pavel",
+    "th": 12
+   },
+   {
+    "tag": "#G8UVG8QU8",
+    "name": "Тоҷикистон",
+    "th": 17
+   },
+   {
+    "tag": "#YUUQCGL2J",
+    "name": "SanixX",
+    "th": 18
+   },
+   {
+    "tag": "#2P0JQ09CY",
+    "name": "grootich",
+    "th": 16
+   },
+   {
+    "tag": "#YC9G9Y0YQ",
+    "name": "чёрт",
+    "th": 17
+   },
+   {
+    "tag": "#LRR9VR0CY",
+    "name": "Begbus",
+    "th": 16
+   },
+   {
+    "tag": "#2GCLCCURQ",
+    "name": "⚡OSIRIS⚡",
+    "th": 19
+   },
+   {
+    "tag": "#9LLUUULPG",
+    "name": "F.A.N.T.O.M",
+    "th": 18
+   },
+   {
+    "tag": "#LGRVJULJJ",
+    "name": "DimagFM",
+    "th": 19
+   },
+   {
+    "tag": "#VV02PYVV",
+    "name": "Patrik",
+    "th": 19
+   },
+   {
+    "tag": "#QQULV8JLR",
+    "name": "Darkholl",
+    "th": 13
+   },
+   {
+    "tag": "#PPY2QGJLL",
+    "name": "LifeVirus101",
+    "th": 14
+   },
+   {
+    "tag": "#LC8Y8VP9Y",
+    "name": "тренер боря",
+    "th": 15
+   },
+   {
+    "tag": "#YVP0G0V2G",
+    "name": "Relax",
+    "th": 18
+   },
+   {
+    "tag": "#QU0QU0Q80",
+    "name": "Dream®",
+    "th": 17
+   },
+   {
+    "tag": "#PCUY9YUYU",
+    "name": "OO REEBOK OO",
+    "th": 18
+   },
+   {
+    "tag": "#GGG809VPU",
+    "name": "Ратмир",
+    "th": 12
+   },
+   {
+    "tag": "#LV9VQJ8GP",
+    "name": "Фалирит",
+    "th": 16
+   },
+   {
+    "tag": "#9GYVL8QQJ",
+    "name": "PRO 777",
+    "th": 16
+   },
+   {
+    "tag": "#29QLJ0YY",
+    "name": "ReTrO",
+    "th": 18
+   },
+   {
+    "tag": "#YR9GYYQC2",
+    "name": "Stars",
+    "th": 18
+   },
+   {
+    "tag": "#L2V9L2PUR",
+    "name": "veefy",
+    "th": 12
+   },
+   {
+    "tag": "#PJY8GUQVR",
+    "name": "doe",
+    "th": 16
+   },
+   {
+    "tag": "#YVLY8UJPV",
+    "name": "Ерболат",
+    "th": 19
+   },
+   {
+    "tag": "#L9GQPGPYV",
+    "name": "Johan",
+    "th": 16
+   },
+   {
+    "tag": "#GUPG2L9RL",
+    "name": "XAOC",
+    "th": 17
+   },
+   {
+    "tag": "#QJYVP0JJU",
+    "name": "Partizan",
+    "th": 19
+   },
+   {
+    "tag": "#2Q8JLJGCJ",
+    "name": "Kaktyc",
+    "th": 18
+   },
+   {
+    "tag": "#LJQU0Q0VV",
+    "name": "Azek",
+    "th": 18
+   },
+   {
+    "tag": "#GLCVPCCQ2",
+    "name": "Ragnar",
+    "th": 19
+   },
+   {
+    "tag": "#G0GP90YCL",
+    "name": "Boston",
+    "th": 18
+   },
+   {
+    "tag": "#LQUJ90PRU",
+    "name": "Champ",
+    "th": 13
+   },
+   {
+    "tag": "#Y9YQV8CUR",
+    "name": "GURU RANDHAWA",
+    "th": 18
+   },
+   {
+    "tag": "#8QUG9QQ8G",
+    "name": "ReTrO",
+    "th": 18
+   },
+   {
+    "tag": "#QP8C0GLU0",
+    "name": "ARNKRATOS",
+    "th": 19
+   },
+   {
+    "tag": "#CUQYLPU",
+    "name": "ФЕРЗЬ",
+    "th": 19
+   }
+  ]
  }
 }
