@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 317792,
+  "loot": 333677,
   "raids": 3,
-  "attacks": 82,
-  "districts": 27,
+  "attacks": 86,
+  "districts": 29,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -61,6 +61,13 @@
     "loot": 23880
    },
    {
+    "tag": "#GJ8R8L2C8",
+    "name": "Pavel",
+    "a": 6,
+    "lim": 6,
+    "loot": 23475
+   },
+   {
     "tag": "#LQUJ90PRU",
     "name": "Champ",
     "a": 6,
@@ -108,13 +115,6 @@
     "a": 2,
     "lim": 5,
     "loot": 9095
-   },
-   {
-    "tag": "#GJ8R8L2C8",
-    "name": "Pavel",
-    "a": 2,
-    "lim": 5,
-    "loot": 7590
    }
   ]
  },
