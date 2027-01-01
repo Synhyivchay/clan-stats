@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 76367,
+  "loot": 82983,
   "raids": 0,
-  "attacks": 21,
-  "districts": 6,
+  "attacks": 23,
+  "districts": 7,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -38,6 +38,13 @@
     "a": 3,
     "lim": 5,
     "loot": 6665
+   },
+   {
+    "tag": "#9GV90LCR8",
+    "name": "■◇LEGENDARNIY◇■",
+    "a": 2,
+    "lim": 6,
+    "loot": 6616
    }
   ]
  },
