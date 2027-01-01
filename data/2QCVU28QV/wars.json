@@ -22,9 +22,9 @@
    "name": "LoL RIOJA",
    "badge": "https://api-assets.clashofclans.com/badges/200/aN9JDeDFqtK_y3OxHx97Q4ZDPCE-lUSh_rruG10mxdI.png",
    "level": 36,
-   "stars": 27,
-   "pct": 47.45,
-   "attacks": 11
+   "stars": 28,
+   "pct": 51.7,
+   "attacks": 12
   },
   "members": [
    {
@@ -354,9 +354,9 @@
     "pos": 19,
     "attacks": [],
     "def": {
-     "n": 0,
-     "s": null,
-     "p": null
+     "n": 1,
+     "s": 1,
+     "p": 85
     }
    },
    {
@@ -372,7 +372,7 @@
     }
    }
   ],
-  "snap": "2027-01-01T04:07:15Z"
+  "snap": "2027-01-01T04:12:15Z"
  },
  {
   "id": "war_20261228T060123Z_YGURGL90",
