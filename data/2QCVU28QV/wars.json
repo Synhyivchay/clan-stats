@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 51,
-   "pct": 85.0,
-   "attacks": 19
+   "stars": 54,
+   "pct": 90.0,
+   "attacks": 20
   },
   "them": {
    "tag": "#CY8V9LG",
    "name": "LoL RIOJA",
    "badge": "https://api-assets.clashofclans.com/badges/200/aN9JDeDFqtK_y3OxHx97Q4ZDPCE-lUSh_rruG10mxdI.png",
    "level": 36,
-   "stars": 57,
-   "pct": 98.4,
-   "attacks": 32
+   "stars": 58,
+   "pct": 99.3,
+   "attacks": 33
   },
   "members": [
    {
@@ -199,9 +199,9 @@
     "pos": 8,
     "attacks": [],
     "def": {
-     "n": 2,
-     "s": 2,
-     "p": 82
+     "n": 3,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -338,7 +338,19 @@
     "name": "Ｍ Λ Ｘ",
     "th": 19,
     "pos": 14,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#2P8JGUCLC",
+      "dn": "Mauricio",
+      "dpos": 17,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 53,
+      "n": 3,
+      "dur": 124
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -487,7 +499,7 @@
     }
    }
   ],
-  "snap": "2027-01-01T13:10:48Z"
+  "snap": "2027-01-01T13:20:48Z"
  },
  {
   "id": "war_20261228T060123Z_YGURGL90",
