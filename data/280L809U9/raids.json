@@ -1,5 +1,47 @@
 [
  {
+  "id": "2027-01-01",
+  "state": "ongoing",
+  "start": "2027-01-01T07:00:00Z",
+  "end": "2027-01-04T07:00:00Z",
+  "loot": 86675,
+  "raids": 0,
+  "attacks": 21,
+  "districts": 7,
+  "offReward": 0,
+  "defReward": 0,
+  "members": [
+   {
+    "tag": "#Y9YQV8CUR",
+    "name": "GURU RANDHAWA",
+    "a": 6,
+    "lim": 6,
+    "loot": 31160
+   },
+   {
+    "tag": "#QG29GRYJR",
+    "name": "JEKA",
+    "a": 6,
+    "lim": 6,
+    "loot": 24920
+   },
+   {
+    "tag": "#9LLUUULPG",
+    "name": "F.A.N.T.O.M",
+    "a": 6,
+    "lim": 6,
+    "loot": 24301
+   },
+   {
+    "tag": "#GGG809VPU",
+    "name": "Ратмир",
+    "a": 3,
+    "lim": 6,
+    "loot": 6294
+   }
+  ]
+ },
+ {
   "id": "2026-12-25",
   "state": "ended",
   "start": "2026-12-25T07:00:00Z",
