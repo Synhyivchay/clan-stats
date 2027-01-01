@@ -2,7 +2,7 @@
  {
   "id": "war_20261230T203135Z_CY8V9LG",
   "type": "war",
-  "state": "inWar",
+  "state": "warEnded",
   "prep": "2026-12-30T20:31:35Z",
   "start": "2026-12-31T19:31:35Z",
   "end": "2027-01-01T19:31:35Z",
@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 60,
    "pct": 100.0,
-   "attacks": 35
+   "attacks": 38
   },
   "them": {
    "tag": "#CY8V9LG",
@@ -148,6 +148,17 @@
       "o": 73,
       "n": 0,
       "dur": 7
+     },
+     {
+      "d": "#2CUP0QCC",
+      "dn": "Xapter20",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 36,
+      "o": 74,
+      "n": 0,
+      "dur": 180
      }
     ],
     "def": {
@@ -511,7 +522,30 @@
     "name": "RudiV4",
     "th": 19,
     "pos": 15,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QRQYYJ8",
+      "dn": "Heidi",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 12,
+      "o": 75,
+      "n": 0,
+      "dur": 14
+     },
+     {
+      "d": "#2CUP0QCC",
+      "dn": "Xapter20",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 29,
+      "o": 76,
+      "n": 0,
+      "dur": 28
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -671,6 +705,7 @@
     }
    }
   ],
+  "result": "win",
   "snap": "2027-01-01T19:28:16Z"
  },
  {
