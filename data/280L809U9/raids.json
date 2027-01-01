@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 102719,
-  "raids": 0,
-  "attacks": 26,
-  "districts": 8,
+  "loot": 108624,
+  "raids": 1,
+  "attacks": 28,
+  "districts": 9,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -33,18 +33,18 @@
     "loot": 24301
    },
    {
+    "tag": "#GVYYYUG29",
+    "name": "kin",
+    "a": 4,
+    "lim": 6,
+    "loot": 14675
+   },
+   {
     "tag": "#GGG809VPU",
     "name": "Ратмир",
     "a": 6,
     "lim": 6,
     "loot": 13568
-   },
-   {
-    "tag": "#GVYYYUG29",
-    "name": "kin",
-    "a": 2,
-    "lim": 5,
-    "loot": 8770
    }
   ]
  },
