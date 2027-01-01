@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 44108,
+  "loot": 58749,
   "raids": 1,
-  "attacks": 9,
-  "districts": 5,
+  "attacks": 12,
+  "districts": 6,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -21,9 +21,9 @@
    {
     "tag": "#2GG9VVGQJ",
     "name": "Rudi",
-    "a": 3,
+    "a": 6,
     "lim": 6,
-    "loot": 13632
+    "loot": 28273
    }
   ]
  },
