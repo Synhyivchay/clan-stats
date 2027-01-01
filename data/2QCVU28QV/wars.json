@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 45,
-   "pct": 75.0,
-   "attacks": 17
+   "stars": 48,
+   "pct": 80.0,
+   "attacks": 18
   },
   "them": {
    "tag": "#CY8V9LG",
    "name": "LoL RIOJA",
    "badge": "https://api-assets.clashofclans.com/badges/200/aN9JDeDFqtK_y3OxHx97Q4ZDPCE-lUSh_rruG10mxdI.png",
    "level": 36,
-   "stars": 56,
-   "pct": 96.55,
-   "attacks": 30
+   "stars": 57,
+   "pct": 98.4,
+   "attacks": 31
   },
   "members": [
    {
@@ -421,7 +421,19 @@
     "name": "Noah",
     "th": 19,
     "pos": 19,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#UJV00RV",
+      "dn": "T!c TacTic Town",
+      "dpos": 13,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 48,
+      "n": 3,
+      "dur": 114
+     }
+    ],
     "def": {
      "n": 4,
      "s": 3,
@@ -458,13 +470,13 @@
      }
     ],
     "def": {
-     "n": 1,
-     "s": 2,
-     "p": 63
+     "n": 2,
+     "s": 3,
+     "p": 100
     }
    }
   ],
-  "snap": "2027-01-01T12:35:48Z"
+  "snap": "2027-01-01T12:45:48Z"
  },
  {
   "id": "war_20261228T060123Z_YGURGL90",
