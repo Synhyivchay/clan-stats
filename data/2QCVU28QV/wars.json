@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 42,
-   "pct": 70.0,
-   "attacks": 16
+   "stars": 45,
+   "pct": 75.0,
+   "attacks": 17
   },
   "them": {
    "tag": "#CY8V9LG",
@@ -444,6 +444,17 @@
       "o": 45,
       "n": 3,
       "dur": 114
+     },
+     {
+      "d": "#8R20920Q0",
+      "dn": "EnvidiakotxinA",
+      "dpos": 19,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 46,
+      "n": 3,
+      "dur": 122
      }
     ],
     "def": {
@@ -453,7 +464,7 @@
     }
    }
   ],
-  "snap": "2027-01-01T11:35:48Z"
+  "snap": "2027-01-01T11:40:48Z"
  },
  {
   "id": "war_20261228T060123Z_YGURGL90",
