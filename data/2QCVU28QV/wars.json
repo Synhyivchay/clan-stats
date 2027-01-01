@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 15,
-   "pct": 25.0,
-   "attacks": 5
+   "stars": 17,
+   "pct": 28.8,
+   "attacks": 6
   },
   "them": {
    "tag": "#CY8V9LG",
@@ -175,7 +175,19 @@
     "name": "RudiV3",
     "th": 19,
     "pos": 10,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#8RL80CPQ2",
+      "dn": "Yadir 36()",
+      "dpos": 6,
+      "dth": 19,
+      "s": 2,
+      "p": 76,
+      "o": 17,
+      "n": 2,
+      "dur": 82
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -326,7 +338,7 @@
     }
    }
   ],
-  "snap": "2027-01-01T02:12:15Z"
+  "snap": "2027-01-01T02:17:15Z"
  },
  {
   "id": "war_20261228T060123Z_YGURGL90",
