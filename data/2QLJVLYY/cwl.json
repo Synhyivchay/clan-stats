@@ -1080,5 +1080,273 @@
     "th": 19
    }
   ]
+ },
+ "2027-01-01": {
+  "season": "2027-01-01",
+  "wars": {
+   "#8QUG2PC9C": "cwl_20270101T185843Z_20RQUUCU"
+  },
+  "others": {
+   "#8QUG2PVUY": {
+    "round": 1,
+    "state": "preparation",
+    "a": {
+     "tag": "#2GCVQJYGP",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#J8U0RGRR",
+     "stars": 0,
+     "pct": 0.0
+    }
+   },
+   "#8QUG2Y28R": {
+    "round": 1,
+    "state": "preparation",
+    "a": {
+     "tag": "#9LY8998Y",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#2RV29L2LP",
+     "stars": 0,
+     "pct": 0.0
+    }
+   },
+   "#8QUG2PUG2": {
+    "round": 1,
+    "state": "preparation",
+    "a": {
+     "tag": "#YGQ2CVUJ",
+     "stars": 0,
+     "pct": 0.0
+    },
+    "b": {
+     "tag": "#2YG2CC9R",
+     "stars": 0,
+     "pct": 0.0
+    }
+   }
+  },
+  "state": "preparation",
+  "clans": [
+   {
+    "tag": "#2GCVQJYGP",
+    "name": "Born for win",
+    "badge": "https://api-assets.clashofclans.com/badges/200/4kPB8hltQMXEo53XHwhbDdQzu8Xuu2OcSH8GetxpzFk.png",
+    "level": 23
+   },
+   {
+    "tag": "#9LY8998Y",
+    "name": "Nepali Brothers",
+    "badge": "https://api-assets.clashofclans.com/badges/200/aMhgWKFXVbCT3ee2dSxX8iDoeLXJN-yCld5tK8BhFCM.png",
+    "level": 35
+   },
+   {
+    "tag": "#J8U0RGRR",
+    "name": "Assassins",
+    "badge": "https://api-assets.clashofclans.com/badges/200/wSJHx3yh2UXsZklYJL_p60ji5JEXA0Tj1iy0mKf8GJ0.png",
+    "level": 23
+   },
+   {
+    "tag": "#2RV29L2LP",
+    "name": "كلان العراق",
+    "badge": "https://api-assets.clashofclans.com/badges/200/sqNny3NSaR7ajG6HOlocoVyggknccosSUxho9L2Nt9Q.png",
+    "level": 17
+   },
+   {
+    "tag": "#YGQ2CVUJ",
+    "name": "The BrotherHood",
+    "badge": "https://api-assets.clashofclans.com/badges/200/KWzX25EFImCVdX-9scyr-iiDw1wqh2zoF6_MhUnFDEE.png",
+    "level": 28
+   },
+   {
+    "tag": "#20RQUUCU",
+    "name": "BLACK SCORPIONS",
+    "badge": "https://api-assets.clashofclans.com/badges/200/14mWwD6mGyvQcBj8GThLrujlclEWxi9fKiwgG65cEy8.png",
+    "level": 30
+   },
+   {
+    "tag": "#2YG2CC9R",
+    "name": "دارو دسته مغول",
+    "badge": "https://api-assets.clashofclans.com/badges/200/v9kwrIJpzxRbOMT57ocQZTVRZjmNso2hgokAwMW-9uw.png",
+    "level": 25
+   },
+   {
+    "tag": "#2QLJVLYY",
+    "name": "slivki sow",
+    "badge": "https://api-assets.clashofclans.com/badges/200/JBh_y1H7L0m9kuF31lrYrBUFZkA0doq28Qj6rZb2n5Y.png",
+    "level": 34
+   }
+  ],
+  "roster": [
+   {
+    "tag": "#GJY0R0JCJ",
+    "name": "denchik",
+    "th": 14
+   },
+   {
+    "tag": "#YPR9QR0G8",
+    "name": "hunter",
+    "th": 14
+   },
+   {
+    "tag": "#R2QJQG02P",
+    "name": "Blue",
+    "th": 12
+   },
+   {
+    "tag": "#YRQQ80QQ",
+    "name": "nurik",
+    "th": 14
+   },
+   {
+    "tag": "#YR908CCLC",
+    "name": "sridhar",
+    "th": 13
+   },
+   {
+    "tag": "#Q0P9G2GQ8",
+    "name": "CM|WRT",
+    "th": 14
+   },
+   {
+    "tag": "#QG0URUJ0Y",
+    "name": "SAMURAY",
+    "th": 16
+   },
+   {
+    "tag": "#9J02VCC8J",
+    "name": "Денис",
+    "th": 15
+   },
+   {
+    "tag": "#9GV90LCR8",
+    "name": "■◇LEGENDARNIY◇■",
+    "th": 19
+   },
+   {
+    "tag": "#LLUP8P8L0",
+    "name": "sleace",
+    "th": 19
+   },
+   {
+    "tag": "#28Q8J0RYG",
+    "name": "Mi4man",
+    "th": 19
+   },
+   {
+    "tag": "#LPQJQ2RJP",
+    "name": "Denton",
+    "th": 19
+   },
+   {
+    "tag": "#9P28CV0L0",
+    "name": "0777",
+    "th": 17
+   },
+   {
+    "tag": "#YRYYYGY90",
+    "name": "naik",
+    "th": 19
+   },
+   {
+    "tag": "#PVCPGJL9R",
+    "name": "000Roma000",
+    "th": 19
+   },
+   {
+    "tag": "#YRVR292UG",
+    "name": "Адик",
+    "th": 18
+   },
+   {
+    "tag": "#QUGLJVJP9",
+    "name": "ТЕЛЕПУЗИК",
+    "th": 13
+   },
+   {
+    "tag": "#Q9JRVCUYY",
+    "name": "Melata",
+    "th": 19
+   },
+   {
+    "tag": "#GLG2P8PGQ",
+    "name": "kirilllretay999",
+    "th": 12
+   },
+   {
+    "tag": "#QUULVGRYQ",
+    "name": "MR.KING",
+    "th": 18
+   },
+   {
+    "tag": "#YCU8JR28U",
+    "name": "SHANARA",
+    "th": 19
+   },
+   {
+    "tag": "#G98Y99YU0",
+    "name": "santi14",
+    "th": 14
+   },
+   {
+    "tag": "#89RL09YL9",
+    "name": "Разрушитель",
+    "th": 18
+   },
+   {
+    "tag": "#P8GP20UQR",
+    "name": "LEON",
+    "th": 12
+   },
+   {
+    "tag": "#2QR2RYQ9G",
+    "name": "isma1L_777",
+    "th": 17
+   },
+   {
+    "tag": "#PUCPRP9YV",
+    "name": "малько",
+    "th": 19
+   },
+   {
+    "tag": "#8J09CQQQQ",
+    "name": "о000оо00",
+    "th": 16
+   },
+   {
+    "tag": "#LQGGPPC92",
+    "name": "~LuciFer~",
+    "th": 19
+   },
+   {
+    "tag": "#QL0J0RY8Q",
+    "name": "Pudge",
+    "th": 19
+   },
+   {
+    "tag": "#8GGC8UY08",
+    "name": "Super Men",
+    "th": 19
+   },
+   {
+    "tag": "#2LCGCPR80",
+    "name": "NumTorum",
+    "th": 19
+   },
+   {
+    "tag": "#Y0CPG29L8",
+    "name": "Артем",
+    "th": 18
+   },
+   {
+    "tag": "#P2GULCL8G",
+    "name": "000Sergey000",
+    "th": 19
+   }
+  ]
  }
 }
