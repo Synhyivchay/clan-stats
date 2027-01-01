@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 115280,
+  "loot": 125189,
   "raids": 1,
-  "attacks": 31,
-  "districts": 10,
+  "attacks": 33,
+  "districts": 11,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#8GGC8UY08",
+    "name": "Super Men",
+    "a": 6,
+    "lim": 6,
+    "loot": 27007
+   },
    {
     "tag": "#LQGGPPC92",
     "name": "~LuciFer~",
@@ -38,13 +45,6 @@
     "a": 6,
     "lim": 6,
     "loot": 21815
-   },
-   {
-    "tag": "#8GGC8UY08",
-    "name": "Super Men",
-    "a": 4,
-    "lim": 6,
-    "loot": 17098
    },
    {
     "tag": "#GLG2P8PGQ",
