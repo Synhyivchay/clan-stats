@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 46648,
+  "loot": 58078,
   "raids": 0,
-  "attacks": 12,
-  "districts": 4,
+  "attacks": 15,
+  "districts": 5,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -19,18 +19,18 @@
     "loot": 23255
    },
    {
+    "tag": "#QUGLJVJP9",
+    "name": "ТЕЛЕПУЗИК",
+    "a": 6,
+    "lim": 6,
+    "loot": 23060
+   },
+   {
     "tag": "#LQGGPPC92",
     "name": "~LuciFer~",
     "a": 3,
     "lim": 6,
     "loot": 11763
-   },
-   {
-    "tag": "#QUGLJVJP9",
-    "name": "ТЕЛЕПУЗИК",
-    "a": 3,
-    "lim": 6,
-    "loot": 11630
    }
   ]
  },
