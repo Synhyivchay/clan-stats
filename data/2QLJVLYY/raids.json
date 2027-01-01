@@ -4,13 +4,21 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 0,
+  "loot": 7565,
   "raids": 0,
-  "attacks": 0,
+  "attacks": 2,
   "districts": 0,
   "offReward": 0,
   "defReward": 0,
-  "members": []
+  "members": [
+   {
+    "tag": "#YRQQ80QQ",
+    "name": "nurik",
+    "a": 2,
+    "lim": 5,
+    "loot": 7565
+   }
+  ]
  },
  {
   "id": "2026-12-25",
