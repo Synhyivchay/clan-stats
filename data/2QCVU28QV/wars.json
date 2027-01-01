@@ -13,9 +13,9 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 22,
-   "pct": 38.75,
-   "attacks": 8
+   "stars": 25,
+   "pct": 43.75,
+   "attacks": 9
   },
   "them": {
    "tag": "#CY8V9LG",
@@ -245,6 +245,17 @@
       "o": 19,
       "n": 3,
       "dur": 113
+     },
+     {
+      "d": "#9YURR0GPR",
+      "dn": "Canijoloko",
+      "dpos": 10,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 20,
+      "n": 3,
+      "dur": 130
      }
     ],
     "def": {
@@ -361,7 +372,7 @@
     }
    }
   ],
-  "snap": "2027-01-01T02:47:15Z"
+  "snap": "2027-01-01T02:52:15Z"
  },
  {
   "id": "war_20261228T060123Z_YGURGL90",
