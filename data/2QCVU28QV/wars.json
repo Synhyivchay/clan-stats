@@ -13,18 +13,18 @@
    "name": "! ELITE !",
    "badge": "https://api-assets.clashofclans.com/badges/200/1bheGiyfJRhqIiwh72SrvOrun7IsnUGc18xPrNVVNHI.png",
    "level": 27,
-   "stars": 57,
-   "pct": 95.0,
-   "attacks": 21
+   "stars": 60,
+   "pct": 100.0,
+   "attacks": 24
   },
   "them": {
    "tag": "#CY8V9LG",
    "name": "LoL RIOJA",
    "badge": "https://api-assets.clashofclans.com/badges/200/aN9JDeDFqtK_y3OxHx97Q4ZDPCE-lUSh_rruG10mxdI.png",
    "level": 36,
-   "stars": 58,
-   "pct": 99.3,
-   "attacks": 34
+   "stars": 59,
+   "pct": 99.7,
+   "attacks": 38
   },
   "members": [
    {
@@ -43,10 +43,21 @@
       "o": 1,
       "n": 3,
       "dur": 89
+     },
+     {
+      "d": "#2CUP0QCC",
+      "dn": "Xapter20",
+      "dpos": 2,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 62,
+      "n": 0,
+      "dur": 102
      }
     ],
     "def": {
-     "n": 1,
+     "n": 2,
      "s": 3,
      "p": 100
     }
@@ -81,9 +92,9 @@
      }
     ],
     "def": {
-     "n": 2,
+     "n": 4,
      "s": 2,
-     "p": 89
+     "p": 94
     }
    },
    {
@@ -105,9 +116,9 @@
     "pos": 4,
     "attacks": [],
     "def": {
-     "n": 3,
-     "s": 2,
-     "p": 97
+     "n": 4,
+     "s": 3,
+     "p": 100
     }
    },
    {
@@ -279,7 +290,30 @@
     "name": "Evil Kruemel",
     "th": 19,
     "pos": 11,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#9CRPQL00R",
+      "dn": "erika",
+      "dpos": 16,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 60,
+      "n": 3,
+      "dur": 150
+     },
+     {
+      "d": "#QRQYYJ8",
+      "dn": "Heidi",
+      "dpos": 1,
+      "dth": 19,
+      "s": 3,
+      "p": 100,
+      "o": 61,
+      "n": 0,
+      "dur": 127
+     }
+    ],
     "def": {
      "n": 1,
      "s": 3,
@@ -510,7 +544,7 @@
     }
    }
   ],
-  "snap": "2027-01-01T13:45:48Z"
+  "snap": "2027-01-01T16:38:16Z"
  },
  {
   "id": "war_20261228T060123Z_YGURGL90",

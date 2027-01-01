@@ -4,19 +4,40 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 191643,
-  "raids": 1,
-  "attacks": 49,
-  "districts": 15,
+  "loot": 297332,
+  "raids": 2,
+  "attacks": 74,
+  "districts": 26,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#LRR9VR0CY",
+    "name": "Begbus",
+    "a": 6,
+    "lim": 6,
+    "loot": 31734
+   },
    {
     "tag": "#Y9YQV8CUR",
     "name": "GURU RANDHAWA",
     "a": 6,
     "lim": 6,
     "loot": 31160
+   },
+   {
+    "tag": "#LC8Y8VP9Y",
+    "name": "тренер боря",
+    "a": 6,
+    "lim": 6,
+    "loot": 27239
+   },
+   {
+    "tag": "#2Q8JLJGCJ",
+    "name": "Kaktyc",
+    "a": 6,
+    "lim": 6,
+    "loot": 24965
    },
    {
     "tag": "#QG29GRYJR",
@@ -40,6 +61,13 @@
     "loot": 23880
    },
    {
+    "tag": "#LQUJ90PRU",
+    "name": "Champ",
+    "a": 6,
+    "lim": 6,
+    "loot": 22819
+   },
+   {
     "tag": "#VV02PYVV",
     "name": "Patrik",
     "a": 6,
@@ -54,11 +82,11 @@
     "loot": 21712
    },
    {
-    "tag": "#LQUJ90PRU",
-    "name": "Champ",
-    "a": 5,
+    "tag": "#GRQC2829L",
+    "name": "ed_sans_123",
+    "a": 6,
     "lim": 6,
-    "loot": 20799
+    "loot": 19731
    },
    {
     "tag": "#GGG809VPU",
