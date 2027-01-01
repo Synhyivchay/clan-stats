@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 108624,
+  "loot": 117829,
   "raids": 1,
-  "attacks": 28,
-  "districts": 9,
+  "attacks": 30,
+  "districts": 10,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -35,9 +35,9 @@
    {
     "tag": "#GVYYYUG29",
     "name": "kin",
-    "a": 4,
+    "a": 6,
     "lim": 6,
-    "loot": 14675
+    "loot": 23880
    },
    {
     "tag": "#GGG809VPU",
