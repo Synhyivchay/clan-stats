@@ -15,7 +15,7 @@
    "level": 27,
    "stars": 60,
    "pct": 100.0,
-   "attacks": 24
+   "attacks": 26
   },
   "them": {
    "tag": "#CY8V9LG",
@@ -325,7 +325,30 @@
     "name": "xXDamage",
     "th": 19,
     "pos": 12,
-    "attacks": [],
+    "attacks": [
+     {
+      "d": "#QRQYYJ8",
+      "dn": "Heidi",
+      "dpos": 1,
+      "dth": 19,
+      "s": 1,
+      "p": 27,
+      "o": 63,
+      "n": 0,
+      "dur": 7
+     },
+     {
+      "d": "#2CUP0QCC",
+      "dn": "Xapter20",
+      "dpos": 2,
+      "dth": 19,
+      "s": 1,
+      "p": 31,
+      "o": 64,
+      "n": 0,
+      "dur": 19
+     }
+    ],
     "def": {
      "n": 2,
      "s": 3,
@@ -544,7 +567,7 @@
     }
    }
   ],
-  "snap": "2027-01-01T17:38:16Z"
+  "snap": "2027-01-01T17:48:16Z"
  },
  {
   "id": "war_20261228T060123Z_YGURGL90",
