@@ -4,10 +4,10 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 277440,
-  "raids": 2,
-  "attacks": 65,
-  "districts": 26,
+  "loot": 289033,
+  "raids": 3,
+  "attacks": 68,
+  "districts": 27,
   "offReward": 0,
   "defReward": 0,
   "members": [
@@ -82,6 +82,13 @@
     "loot": 21815
    },
    {
+    "tag": "#YR908CCLC",
+    "name": "sridhar",
+    "a": 3,
+    "lim": 6,
+    "loot": 11593
+   },
+   {
     "tag": "#YRYYYGY90",
     "name": "naik",
     "a": 2,
@@ -94,13 +101,6 @@
     "a": 3,
     "lim": 5,
     "loot": 6665
-   },
-   {
-    "tag": "#YR908CCLC",
-    "name": "sridhar",
-    "a": 0,
-    "lim": 5,
-    "loot": 0
    }
   ]
  },
