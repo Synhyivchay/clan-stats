@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 311803,
+  "loot": 316963,
   "raids": 3,
-  "attacks": 73,
+  "attacks": 74,
   "districts": 29,
   "offReward": 0,
   "defReward": 0,
@@ -89,18 +89,18 @@
     "loot": 21815
    },
    {
+    "tag": "#9J02VCC8J",
+    "name": "Денис",
+    "a": 3,
+    "lim": 6,
+    "loot": 16299
+   },
+   {
     "tag": "#YRYYYGY90",
     "name": "naik",
     "a": 2,
     "lim": 6,
     "loot": 11266
-   },
-   {
-    "tag": "#9J02VCC8J",
-    "name": "Денис",
-    "a": 2,
-    "lim": 6,
-    "loot": 11139
    },
    {
     "tag": "#GLG2P8PGQ",
