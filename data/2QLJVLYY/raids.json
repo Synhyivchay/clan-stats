@@ -4,13 +4,20 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 326183,
+  "loot": 333825,
   "raids": 3,
-  "attacks": 76,
-  "districts": 29,
+  "attacks": 77,
+  "districts": 30,
   "offReward": 0,
   "defReward": 0,
   "members": [
+   {
+    "tag": "#9J02VCC8J",
+    "name": "Денис",
+    "a": 6,
+    "lim": 6,
+    "loot": 33161
+   },
    {
     "tag": "#89RL09YL9",
     "name": "Разрушитель",
@@ -45,13 +52,6 @@
     "a": 6,
     "lim": 6,
     "loot": 26703
-   },
-   {
-    "tag": "#9J02VCC8J",
-    "name": "Денис",
-    "a": 5,
-    "lim": 6,
-    "loot": 25519
    },
    {
     "tag": "#LQGGPPC92",
