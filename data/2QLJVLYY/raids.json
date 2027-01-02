@@ -4,9 +4,9 @@
   "state": "ongoing",
   "start": "2027-01-01T07:00:00Z",
   "end": "2027-01-04T07:00:00Z",
-  "loot": 289033,
+  "loot": 297328,
   "raids": 3,
-  "attacks": 68,
+  "attacks": 70,
   "districts": 27,
   "offReward": 0,
   "defReward": 0,
@@ -84,9 +84,9 @@
    {
     "tag": "#YR908CCLC",
     "name": "sridhar",
-    "a": 3,
+    "a": 5,
     "lim": 6,
-    "loot": 11593
+    "loot": 19888
    },
    {
     "tag": "#YRYYYGY90",
